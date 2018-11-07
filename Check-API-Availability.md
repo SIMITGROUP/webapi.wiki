@@ -4,4 +4,10 @@ This API used for identify server and api availability.
 
 The result of API as below:
 
-`{"status":"OK","msg":"API ready","version":2}`
+```json
+{
+"status":"OK",
+"msg":"API ready",
+"version":2
+}
+```

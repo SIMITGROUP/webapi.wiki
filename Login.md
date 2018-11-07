@@ -2,8 +2,7 @@ Simbiz API required 1 time authentication via user name and secret key (You can 
 
 Since Simbiz break most of the data by organization, to authenticate specific user we need to submit uid, secret, and org 3 parameter too.
 
-http(s)://simbiz_system_url/api.php?action=login&module=system&uid=__username__&secret=__secret__&org=__ORG__
-
+[http(s)://simbiz_system_url/api.php?action=login&module=system&uid=__username__&secret=__secret__&org=__ORG__](http(s)://simbiz_system_url/api.php?action=login&module=system&uid=__username__&secret=__secret__&org=__ORG__)
 Which is:
 user = user name in simbiz
 secret = secret key generated in simbiz

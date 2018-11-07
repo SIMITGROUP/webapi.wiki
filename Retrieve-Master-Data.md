@@ -1,6 +1,6 @@
 After you login the api, you can use the api token to fetch master list from simbiz. The sample nvp (name-value pair) api url as below:
 
-http(s)://simbiz_system_url/api.php?uid=__uid__&module=__accounting__&action=__getcurrencies__&token=__apitoken__
+`http(s)://simbiz_system_url/api.php?uid=__uid__&module=__accounting__&action=__getcurrencies__&token=__apitoken__`
 
 
 The sample result as below:

@@ -8,20 +8,20 @@ http(s)://simbiz_system_url/api.php?uid=__uid__&module=__accounting__&action=__p
 sample __jsondata__ as below:
 ```json
 {
-  organization_code: "DEMO_ORG",
-  branch_code: 'DEMO_BRANCH',
-  $country_code: 'MY',
-  headerarr:{
-         date:'2018-01-01',
-         document_prepareby:'user1',
-         title:'sample JE',
-         debitamt:10000,
-         creditamt:100.00,
-         hyperlink: 'you link'
+  "organization_code": "DEMO_ORG",
+  "branch_code": "DEMO_BRANCH",
+  "country_code": "MY",
+  "headerarr":{
+         "date":"2018-01-01",
+         "document_prepareby": "user1",
+         "title": "sample JE",
+         "debitamt": 100.00,
+         "creditamt": 100.00,
+         "hyperlink": "you link"
      },
-  linearr:  [
-         {__line1arr__},
-         {__line2arr__}
+  "linearr":  [
+         {"__line1arr__"},
+         {"__line2arr__"}
       ]
 }
 ```

@@ -6,4 +6,7 @@ All API return result in JSON form.
 ## System
 1. [Check API Availability](./Check-API-Availability)
 2. [Login](./Login)
-3. Use real user/password to login
+
+## Retrieve Available Records
+1. Retrieve Master Data
+

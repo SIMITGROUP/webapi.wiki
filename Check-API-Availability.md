@@ -1,0 +1,1 @@
+Check api and server availability

@@ -8,7 +8,7 @@ http(s)://simbiz_system_url/api.php?uid=__uid__&module=__accounting__&action=__p
 sample __jsondata__ as below:
 ```json
 {
-  'organization_code': 'DEMO_ORG',
+  organization_code: "DEMO_ORG",
   branch_code: 'DEMO_BRANCH',
   $country_code: 'MY',
   headerarr:{

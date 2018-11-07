@@ -12,5 +12,10 @@ org = Valid organization code in simbiz, which current user have authority to ac
 The authenticate result as something below:
 
 ```json
-{"status":"OK","msg":"Authenticated successfully","token":"simit_xxxxxxxxx-xxxx","expireddate":"2028-11-07 09:48:50"}
+{
+  "status":"OK",
+  "msg":"Authenticated successfully",
+   "token":"simit_xxxxxxxxx-xxxx",
+   "expireddate":"2028-11-07 09:48:50"
+}
 ```

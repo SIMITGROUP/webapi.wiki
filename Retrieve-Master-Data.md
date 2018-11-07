@@ -36,3 +36,5 @@ To retrieve others info, we can substitute module and action to others parameter
 |inventory|getuoms|Get list of unit of measurement|
 |inventory|getlocations|Get list of inventory location|
 |inventory|getitems|Get list of product & services|
+
+Depends on situation, some API may change, and some API might required special authority which is management by simbiz. Check with customer service if you notice some API cannot retrieve required data.

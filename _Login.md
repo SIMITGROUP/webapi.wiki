@@ -1,1 +1,0 @@
-http://app.simitgroup.com/office6/simit/simbiz/api.php?action=checkconnection&module=system

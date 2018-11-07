@@ -26,6 +26,14 @@ sample __jsondata__ as below:
 }
 ```
 
+Result as below:
+```json
+{
+ "status": "OK",
+  "document_id": "xxxx",
+  "document_no" : "JE-xxxxx"
+}
+```
 __line1arr__ and __line2arr__ we not provide at the moment due to some changes in api, this documentation will update after it finalize. 
 
 

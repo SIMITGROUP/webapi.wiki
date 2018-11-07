@@ -12,5 +12,5 @@ Below is some guide line for our API:
 2. [Login](./Login)
 
 ## Retrieve Available Records
-1. Retrieve Master Data
+1. [Retrieve Master Data](.//Retrieve-Master-Data)
 

@@ -30,7 +30,9 @@ To retrieve others info, we can substitute module and action to others parameter
 |bpartner|getSupplierList|Get list of suppliers|
 |bpartner|getindustries|Get list of industries|
 |bpartner|getgroups|Get list of group for business partner|
-|bpartner|getcountries|Get list of countries|
-|accounting|getcountries|Get list of countries|
-|accounting|getcountries|Get list of countries|
-|accounting|getcountries|Get list of countries|
+|inventory|getcategories|Get list of item category|
+|inventory|getbrands|Get list of brand|
+|inventory|gettypes|Get list of item type|
+|inventory|getuoms|Get list of unit of measurement|
+|inventory|getlocations|Get list of inventory location|
+|inventory|getitems|Get list of product & services|

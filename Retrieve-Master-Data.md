@@ -18,3 +18,9 @@ The sample result as below:
     }
 }
 ```
+
+To retrieve others info, we can substitute module and action to others parameter as below table:
+
+|module|action|description|
+|---|---|---|
+|accounting|getcountries|Get list of countries|

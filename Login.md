@@ -1,0 +1,1 @@
+http://simbiz_eco_url/api.php?action=login&module=system&uid=__username__&secret=__secret__&org=__ORG__

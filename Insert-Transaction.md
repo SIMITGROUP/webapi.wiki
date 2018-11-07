@@ -1,6 +1,6 @@
 This category of API impact data integrity, it require carefully evaluation.
 
-#Generate Journal Entry
+# Generate Journal Entry
 Beside submit standard uid, token, module,action, you required to submit additional json parameter __data__
 
 http(s)://simbiz_system_url/api.php?uid=__uid__&module=__accounting__&action=__postToJE__&token=__apitoken__&data=__jsondata__
@@ -37,20 +37,20 @@ Result as below:
 __line1arr__ and __line2arr__ we not provide at the moment due to some changes in api, this documentation will update after it finalize. 
 
 
-#Generate AR Invoice
+## Generate AR Invoice
 coming soon
 
-#Generate AP Invoice
+## Generate AP Invoice
 coming soon
 
-#Generate PV
+## Generate PV
 coming soon
 
-#Generate Cash Sales
+## Generate Cash Sales
 coming soon
 
-#Generate Official Receipt (Knock Off Invoice)
+## Generate Official Receipt (Knock Off Invoice)
 coming soon
 
-#Generate PV (Knock Off)
+## Generate PV (Knock Off)
 coming soon

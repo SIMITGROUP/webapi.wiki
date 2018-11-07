@@ -24,3 +24,13 @@ To retrieve others info, we can substitute module and action to others parameter
 |module|action|description|
 |---|---|---|
 |accounting|getcountries|Get list of countries|
+|accounting|getaccounts|Get list of Accounts (Account Ledger)|
+|bpartner|getBpartnerList|Get list of customers & suppliers|
+|bpartner|getCustomerList|Get list of customers|
+|bpartner|getSupplierList|Get list of suppliers|
+|bpartner|getindustries|Get list of industries|
+|bpartner|getgroups|Get list of group for business partner|
+|bpartner|getcountries|Get list of countries|
+|accounting|getcountries|Get list of countries|
+|accounting|getcountries|Get list of countries|
+|accounting|getcountries|Get list of countries|

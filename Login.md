@@ -8,4 +8,5 @@ secret = secret key generated in simbiz
 org = Valid organization code in simbiz, which current user have authority to access.
 
 The authenticate result as something below:
+
 `{"status":"OK","msg":"Authenticated successfully","token":"simit_xxxxxxxxx-xxxx","expireddate":"2028-11-07 09:48:50"}`

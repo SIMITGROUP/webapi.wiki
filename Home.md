@@ -1,7 +1,11 @@
 # Introduction
 Welcome to the webapi wiki, you can find up to date web api for simbiz business management system here.
+Below is some guide line for our API:
 
-All API return result in JSON form. 
+1. All API return result in JSON form. 
+2. All API required parameter __module__ and __action__
+3. To access sensitive data, you required to authenticate into specific organization, specific token will provide to you. All subsequent API you shall use supply __module__, __action__, __uid__,__token__ to access the resources.
+4. Each token have expired date (refer [Login](./Login))
 
 ## System
 1. [Check API Availability](./Check-API-Availability)

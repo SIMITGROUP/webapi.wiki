@@ -7,7 +7,7 @@ Below is some guide line for our API:
 3. To access sensitive data, you required to authenticate into specific organization, specific token will provide to you. All subsequent API you shall use supply __module__, __action__, __uid__,__token__ to access the resources.
 4. Each token have expired date (refer [Login](./Login))
 
-## System
+## System API (Before Authenticate)
 1. [Check API Availability](./Check-API-Availability)
 2. [Login](./Login)
 

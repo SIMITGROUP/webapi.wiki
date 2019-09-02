@@ -201,3 +201,195 @@
 | 21                                   | Track4 Value                  | varchar(200)       |          | Knock off's Track 4 Name                                                                                                                 |
 | 22                                   | Track5                        | varchar(50) NULL   |          | Knock off's Track 5 ID                                                                                                                   |
 | 23                                   | Track5 Value                  | varchar(200)       |          | Knock off's Track 5 Name                                                                                                                 |
+
+**Sample Data**
+
+[getOfficialReceiptData] => Array
+        (
+            [status] => OK
+            [msg] => OK
+            [data] => Array
+                (
+                    [0] => Array
+                        (
+                            [Header] => Array
+                                (
+                                    [Document No] => RC001
+                                    [Document Type] => RC
+                                    [Document Reference No] => 
+                                    [Document Date] => 2019-01-31
+                                    [Document Status] => CO
+                                    [Document PreparedBy] => simit
+                                    [Document Description] => 
+                                    [Document Note] => 
+                                    [Document Reason] => 
+                                    [Document GLMemo] => 
+                                    [Cheque No] => 
+                                    [Payment Method] => IBG
+                                    [Cheque Collected Date] => 0000-00-00
+                                    [BPartner Name] => SIMIT SDN BHD
+                                    [Payee Type] => bpartner
+                                    [Paid From To] => 
+                                    [Accounts ID] => 1-1-443
+                                    [Accounts Code] => 3001/001
+                                    [Accounts Name] => RHB Bank
+                                    [Bill Contacts Name] => 
+                                    [Bill Contacts HP] => 
+                                    [Bill Address] => 
+                                    [Ship Address] => 
+                                    [Ship Contacts Name] => 
+                                    [Ship Contacts HP] => 
+                                    [Total Amount] => 360.00
+                                    [Total Amount Local] => 360.00
+                                    [Total Tax Amount] => 0.00
+                                    [Total Tax Amount Local] => 0.00
+                                    [Total Nett Amount] => 360.00
+                                    [Total Nett Amount Local] => 360.00
+                                    [Sales Agent] => 
+                                    [Currency Code] => MYR
+                                    [Currency Rate] => 1.00000000
+                                    [Track1] => 
+                                    [Track1 Value] => 005
+                                    [Track2] => 
+                                    [Track2 Value] => 
+                                    [Track3] => 
+                                    [Track3 Value] => 
+                                    [Track4] => 
+                                    [Track4 Value] => 
+                                    [Track5] => 
+                                    [Track5 Value] => 
+                                    [Draw ID] => 
+                                    [Track Date] => 0000-00-00
+                                    [Track Type] => 
+                                    [Track Remark] => 
+                                    [Track Updated] => 0000-00-00 00:00:00
+                                    [Track Updated_By] => 
+                                    [Is Print] => 0
+                                    [Is OP] => 0
+                                    [Is Deposit] => 0
+                                    [Is Refund] => 0
+                                    [Is Knock_Off] => 0
+                                    [Knock Off ID] => 
+                                    [Revision From] => 
+                                    [From Opportunity] => 
+                                    [From Invoice] => 
+                                    [Duty Daily Rate] => 0.0000
+                                    [Filling Date] => 0.0000
+                                    [Filling Date Last Change] => 
+                                    [Created] => 2019-05-15 14:20:20
+                                    [Created By] => simit
+                                    [Updated] => 2019-05-30 12:50:37
+                                    [Updated By] => simit
+                                    [Organization] => SIMIT SDN BHD
+                                    [Branch] => 
+                                    [isautoexchangegainloss] => 
+                                    [Exchange Gain Loss Account ID] => 
+                                    [Exchange Gain Loss Tax ID] => 
+                                    [BPartner Debtor Account] => DEBTOR ACCOUNT
+                                    [Rounding Account ID] => 
+                                    [Rounding Amount] => 0.00
+                                    [Is Show All Tax] => 0
+                                    [Document Tracking Sent Date] => 
+                                    [Document Tracking Type] => 
+                                    [Document Tracking Remark] => 
+                                    [Document Tracking Updated] => 
+                                    [Document Tracking Updated By] => 
+                                    [Table No] => 
+                                    [From Branch] => 
+                                    [Discount] => 0
+                                    [Overall Discount] => 0.00
+                                    [Bounce Cheque JE ID] => 
+                                    [Discount Accounts ID] => 
+                                )
+
+                            [LineDetail] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [DocumentLine ID] => 1-1-7824-1557901220408
+                                            [Documentline Seq] => 0
+                                            [Description] => 
+                                            [Credit Reason] => 
+                                            [Item Id] => 1-1-208
+                                            [Item Code] => ITEM 001
+                                            [Item Name] => ITEM A
+                                            [Quantity] => 1.00000000
+                                            [Base Quantity] => 1.00000000
+                                            [Unit Price] => 360.0000
+                                            [Unit Price Local] => 360.0000
+                                            [Discount] => 0
+                                            [Discount Amount] => 0.00
+                                            [Amount Sub] => 360.00
+                                            [Amount Sub Local] => 360.00
+                                            [Amount Tax] => 0.00
+                                            [Amount Tax Local] => 0.00
+                                            [Amount Netttotal] => 360.00
+                                            [Amount Netttotal Local] => 360.00
+                                            [Is Inclusive] => 0
+                                            [Tax ID] => 
+                                            [Tax Name] => 
+                                            [Tax Rate] => 0.0000
+                                            [Tax Acc ID] => 
+                                            [Tax Acc Code] => 
+                                            [Tax Acc Name] => 
+                                            [Msic ID] => 
+                                            [Msic Code] => 
+                                            [Serial No] => 
+                                            [Batch No] => 
+                                            [Lot No] => 
+                                            [Location ID] => 0-0-0
+                                            [Acc ID] => 1-1-529
+                                            [Acc Code] => 7006/005
+                                            [Acc Name] => MATERIAL
+                                            [Bpartner ID] => 
+                                            [Track1] => 1-1-10
+                                            [Track2] => 
+                                            [Track3] => 
+                                            [Track4] => 
+                                            [Track5] => 
+                                            [Customfield1] => 
+                                            [Customfield2] => 
+                                            [Customfield3] => 
+                                            [Created] => 2019-05-15 14:20:20
+                                            [Created By] => simit
+                                            [Updated] => 2019-05-30 12:50:37
+                                            [Updated By] => simit
+                                            [Invoice ID] => 
+                                            [Order ID] => 
+                                            [BpartnerAccounts ID] => 
+                                            [Product ID] => 
+                                            [Trans ID] => 
+                                            [RejectInvoiceline ID] => 
+                                            [RejectOrderline ID] => 
+                                            [HeadPaymentLine ID] => 
+                                            [Invoice NO] => 
+                                            [From Oppo Doc Line] => 
+                                            [Remark] => 0
+                                            [Syscalgstamt] => 0.00
+                                            [From Order ID] => 
+                                            [From Order Line ID] => 
+                                            [Taxable Amount] => 0.00
+                                            [Tax Updated By] => 
+                                            [Inventory Debit Acc ID] => 
+                                            [Inventory Credit Acc ID] => 
+                                            [Inventory Cost] => 0.00
+                                            [From Staff Claim ID] => 
+                                            [From Staff Claim Line ID] => 
+                                            [From Branch ID] => 
+                                            [HS Code ID] => 
+                                            [HS Code Code] => 
+                                            [Promotion ID] => 
+                                            [Is Promotion Line] => 0
+                                        )
+
+                                )
+
+                            [KnockOffDetails] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+        )

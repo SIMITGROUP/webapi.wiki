@@ -204,9 +204,9 @@
 
 ### **Sample Data**
 
-   "status": "OK",
-    "msg": "OK",
-    "data": [
+"status": "OK",
+"msg": "OK",
+"data": [
 ***
 
         {
@@ -379,3 +379,4 @@
             "KnockOffDetails": []
         }
     ]
+}

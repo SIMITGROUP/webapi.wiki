@@ -14,3 +14,6 @@ Below is some guide line for our API:
 ## Retrieve Available Records
 1. [Retrieve Master Data](./Retrieve-Master-Data)
 2. [Insert Transaction](./Insert-Transaction)
+
+## API Data Documentation
+1. [Get Data]

@@ -16,4 +16,4 @@ Below is some guide line for our API:
 2. [Insert Transaction](./Insert-Transaction)
 
 ## API Data Documentation
-1. [Get Data](./Insert-Transaction)
+1. [Get Data](./Get-Data-Documentation)

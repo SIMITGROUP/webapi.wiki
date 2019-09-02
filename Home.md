@@ -20,4 +20,5 @@ Below is some guide line for our API:
 2. [Get Data - Invoice](./Get-Data-Documentation---Invoice)
 3. [Create Data - Invoice](./Create-Data-Documentation---Invoice)
 4. [Get Data - Business Partner](./Get-Data-Documentation---Business-Partner)
-5. [Get Data - Item](./Get-Data-Documentation---Item)
+5. [Create Data - Business Partner](./Create-Data-Documentation---Business-Partner)
+6. [Get Data - Item](./Get-Data-Documentation---Item)

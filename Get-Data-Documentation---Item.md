@@ -209,6 +209,8 @@
 
 ### **Sample Data**
 
+***
+
    [getStockItemData] => {
     "status": "OK",
     "msg": "OK",
@@ -270,6 +272,9 @@
                 "POS Given Point Per Quantity": "0.0000",
                 "POS Given Point Per Amount": "0.0000"
             },
+
+***
+
 ***
 
             "Line Details": {

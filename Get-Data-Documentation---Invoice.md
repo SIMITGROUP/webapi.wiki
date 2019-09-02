@@ -152,29 +152,30 @@
 
 **### Sample Data**
 
-[getSalesInvoiceData] => {
+***
+
     "status": "OK",
     "msg": "OK",
     "data": [
         {
             "Sales Invoice Header": {
                 "Document ID": "1-1-5363",
-                "Document No": "JPA515",
+                "Document No": "SI001",
                 "Document Type": "SI",
                 "Document Reference No": "",
                 "Document Date": "2019-07-15",
                 "Document Status": "CO",
-                "Document Prepared By": "shalfikah",
-                "Document Description": "FRENCH  MATRICULATION (FM)\nIFR04 - FRE20 INTAKE MAY 2019",
+                "Document Prepared By": "admin",
+                "Document Description": "SIMIT SALES INVOICE",
                 "Document Note": "",
                 "Document Reason": "",
                 "Document GLMemo": "",
-                "BPartner Name": "JABATAN PERKHIDMATAN AWAM",
-                "BPartner Account": "JABATAN PERKHIDMATAN AWAM (JPA)",
+                "BPartner Name": "SIMIT SDN BHD",
+                "BPartner Account": "A-001",
                 "Bill Contact Name": "",
                 "Bill Conatct HP": "",
-                "Bill Address": "UNIT PEMBANGUNAN SEBELUM PERKHIDMATAN, (LUAR NEGARA 2), BAHAGIAN PEMBANGUNAN MODAL INSAN, ARAS 5, BLOK C1, KOMPLEKS C, PUSAT PENTADBIRAN KERAJAAN PERSEKUTUAN, 62510, PUTRAJAYA, ",
-                "Ship Address": "UNIT PEMBANGUNAN SEBELUM PERKHIDMATAN(LUAR NEGARA 2), BAHAGIAN PEMBANGUNAN MODAL INSAN, JABATAN PERKHIDMATAN AWAM MALAYSIA, ARAS 5, BLOK C1, KOMPLEKS C, PUSAT PENTADBIRAN KERAJAAN PERSEKUTUAN, 62510, PUTRAJAYA, ",
+                "Bill Address": "20, Jalan Ekoperniagaan 2/5, Taman Ekoperniagaan, 81100 Johor Bahru, Johor",
+                "Ship Address": "20, Jalan Ekoperniagaan 2/5, Taman Ekoperniagaan, 81100 Johor Bahru, Johor",
                 "Shipping Info": "",
                 "Ship Contact Name": "",
                 "Ship Contact HP": "",
@@ -214,7 +215,7 @@
                 "From Order": null,
                 "Revision From": "",
                 "Filling Date": "2019-07-15",
-                "Filling Date Last Change": "shalfikah",
+                "Filling Date Last Change": "admin",
                 "Baddebtrelief Batch ID": "",
                 "IT Sent Date": "0000-00-00",
                 "IT Type": "",
@@ -222,10 +223,10 @@
                 "IT Updated": "0000-00-00 00:00:00",
                 "IT Updated By": "",
                 "Created": "2019-07-15 21:59:26",
-                "Created By": "shalfikah",
+                "Created By": "admin",
                 "Updated": "2019-08-01 21:09:08",
-                "Updated By": "shalfikah",
-                "Organization": "UITM PRIVATE EDUCATION SDN BHD",
+                "Updated By": "admin",
+                "Organization": "SIMIT SDN BHD",
                 "Branch": "HQ",
                 "Rounding Account ID": null,
                 "Rounding Amount": "0.00",
@@ -237,10 +238,10 @@
                 {
                     "Document Line ID": "1-1-5363-1563199166053",
                     "Line Seq No": "10",
-                    "Line Description": "FRENCH  MATRICULATION (FM)\nIFR04 - FRE20 INTAKE MAY 2019",
+                    "Line Description": "SIMIT SALES INVOICE LINE",
                     "Line Promise Date": "0000-00-00",
                     "Item Code": "",
-                    "Item Name": "FRE20",
+                    "Item Name": "ITEM 001",
                     "Quantity": "24.00000000",
                     "Base Quantity": "24.00000000",
                     "UOM": "Unit(s)",
@@ -258,13 +259,13 @@
                     "Is Inclusive": "0",
                     "Tax Name": "",
                     "Tax Rate": "0.0000",
-                    "Tax Account": "DEFERRED REVENUE - FOUNDATION",
+                    "Tax Account": "DEFERRED REVENUE",
                     "MSIC": null,
                     "Serial No": "",
                     "Batch No": "",
                     "Lot No": "",
                     "Location Name": null,
-                    "Account": "DEFERRED REVENUE - FOUNDATION",
+                    "Account": "DEFERRED REVENUE",
                     "Track 1": "Foundation Centre",
                     "Track 2": null,
                     "Track 3": null,
@@ -279,9 +280,9 @@
                     "Knock Off": "",
                     "PR_Tranfer_Line": "",
                     "Created": "2019-07-15 21:59:26",
-                    "Created By": "shalfikah",
+                    "Created By": "admin",
                     "Updated": "2019-08-01 21:09:08",
-                    "Updated By": "shalfikah",
+                    "Updated By": "admin",
                     "Is Print": "0",
                     "Is Remark": "0",
                     "Is Tax Variance": "0",
@@ -301,4 +302,3 @@
             ]
         }
     ]
-}

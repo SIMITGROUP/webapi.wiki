@@ -210,8 +210,6 @@
 ### **Sample Data**
 
 ***
-
-   [getStockItemData] => {
     "status": "OK",
     "msg": "OK",
     "data": [
@@ -272,11 +270,6 @@
                 "POS Given Point Per Quantity": "0.0000",
                 "POS Given Point Per Amount": "0.0000"
             },
-
-***
-
-***
-
             "Line Details": {
                 "Item Line ID": "1-1-208-1547611342787",
                 "Base UOM": "Unit(s)",
@@ -478,4 +471,3 @@
             ]
         }
     ]
-}

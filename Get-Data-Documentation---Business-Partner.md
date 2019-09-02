@@ -147,16 +147,17 @@
 
 ### **Sample Data**
 
-[getBpartnerData] => {
+***
+
     "status": "OK",
     "msg": "OK",
     "data": {
         "Business Partner Profile": {
             "Business Partner ID": "1-1-2332",
-            "Business Partner No": "1711171137",
-            "Business Partner Name": "AFIRA ELINA BT AZRIN ESMADY",
+            "Business Partner No": "BP-001",
+            "Business Partner Name": "SIMIT SDN BHD",
             "URL": "",
-            "Business Partner Group": "A-Level Programme",
+            "Business Partner Group": "GROUP A",
             "Industry": null,
             "Bank": "",
             "Account No": "",
@@ -185,8 +186,6 @@
             "Giro Bank": "",
             "Giro Account No": ""
         },
-***
-
         "Business Partner Line Detail": {
             "Business Partner Line ID": "1-1-2332-1549527858715",
             "Currency Code": "MYR",
@@ -200,10 +199,10 @@
             "Outstanding_FromDebtor": "7822.50",
             "Is Creditor": "1",
             "Outstanding_FromCreditor": "0.00",
-            "Debtor Account": "PRIVATE DEBTOR STUDENTS",
+            "Debtor Account": "DEBTOR ACCOUNT",
             "Debtor Account ID": "1-1-411",
             "Debtor Account Code": "3000\/P00",
-            "Creditor Account": "CREDITOR - STUDENT",
+            "Creditor Account": "CREDITOR",
             "Creditor Account ID": "1-1-1006",
             "Creditor Account Code": "4000\/002",
             "Sales Agent": null,
@@ -216,8 +215,8 @@
             "Created": "2019-02-07 16:24:18",
             "Created By": "admin",
             "Updated": "2019-04-26 11:50:05",
-            "Updated By": "diyana",
-            "Organization": "UITM PRIVATE EDUCATION SDN BHD",
+            "Updated By": "admin",
+            "Organization": "SIMIT SDN BHD",
             "Branch": "HQ",
             "Sell Price List": "",
             "Purchase Price List": "",
@@ -285,4 +284,3 @@
             }
         ]
     }
-}

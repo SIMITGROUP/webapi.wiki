@@ -205,7 +205,7 @@
 ### **Sample Data**
 
 [getOfficialReceiptData] => {
-    "status": "OK",
+   "status": "OK",
     "msg": "OK",
     "data": [
         {
@@ -227,8 +227,8 @@
                 "Payee Type": "bpartner",
                 "Paid From To": "",
                 "Accounts ID": "1-1-443",
-                "Accounts Code": "3005\/002",
-                "Accounts Name": "BANK ISLAM- 03584",
+                "Accounts Code": "3005-002",
+                "Accounts Name": "BANK ISLAM-03584",
                 "Bill Contacts Name": "",
                 "Bill Contacts HP": "",
                 "Bill Address": "",
@@ -297,6 +297,8 @@
                 "Bounce Cheque JE ID": "",
                 "Discount Accounts ID": ""
             },
+***
+
             "LineDetail": [
                 {
                     "DocumentLine ID": "1-1-7824-1557901220408",

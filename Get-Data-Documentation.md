@@ -204,18 +204,19 @@
 
 ### **Sample Data**
 
-[getOfficialReceiptData] => {
    "status": "OK",
     "msg": "OK",
     "data": [
+***
+
         {
             "Header": {
-                "Document No": "DCR19010637",
+                "Document No": "RC-001",
                 "Document Type": "RC",
                 "Document Reference No": "",
                 "Document Date": "2019-01-31",
                 "Document Status": "CO",
-                "Document PreparedBy": "sariah",
+                "Document PreparedBy": "admin",
                 "Document Description": "",
                 "Document Note": "",
                 "Document Reason": "",
@@ -223,12 +224,12 @@
                 "Cheque No": "",
                 "Payment Method": "IBG",
                 "Cheque Collected Date": "0000-00-00",
-                "BPartner Name": "AFIRA ELINA BT AZRIN ESMADY",
+                "BPartner Name": "SIMIT SDN BHD",
                 "Payee Type": "bpartner",
                 "Paid From To": "",
                 "Accounts ID": "1-1-443",
                 "Accounts Code": "3005-002",
-                "Accounts Name": "BANK ISLAM-03584",
+                "Accounts Name": "RHB BANK-03584",
                 "Bill Contacts Name": "",
                 "Bill Contacts HP": "",
                 "Bill Address": "",
@@ -273,15 +274,15 @@
                 "Filling Date": "0.0000",
                 "Filling Date Last Change": "",
                 "Created": "2019-05-15 14:20:20",
-                "Created By": "sariah",
+                "Created By": "admin",
                 "Updated": "2019-05-30 12:50:37",
-                "Updated By": "sariah",
-                "Organization": "UITM PRIVATE EDUCATION SDN BHD",
+                "Updated By": "admin",
+                "Organization": "SIMIT SDN BHD",
                 "Branch": null,
                 "isautoexchangegainloss": null,
                 "Exchange Gain Loss Account ID": "",
                 "Exchange Gain Loss Tax ID": "",
-                "BPartner Debtor Account": "PRIVATE DEBTOR STUDENTS",
+                "BPartner Debtor Account": "DEBTOR ACCOUNT",
                 "Rounding Account ID": "",
                 "Rounding Amount": "0.00",
                 "Is Show All Tax": "0",
@@ -297,8 +298,6 @@
                 "Bounce Cheque JE ID": "",
                 "Discount Accounts ID": ""
             },
-***
-
             "LineDetail": [
                 {
                     "DocumentLine ID": "1-1-7824-1557901220408",
@@ -306,8 +305,8 @@
                     "Description": "",
                     "Credit Reason": "",
                     "Item Id": "1-1-208",
-                    "Item Code": "CAMBRIDGE",
-                    "Item Name": "CAMBRIDGE ASESSMENT",
+                    "Item Code": "A0001",
+                    "Item Name": "ITEM A",
                     "Quantity": "1.00000000",
                     "Base Quantity": "1.00000000",
                     "Unit Price": "360.0000",
@@ -335,7 +334,7 @@
                     "Location ID": "0-0-0",
                     "Acc ID": "1-1-529",
                     "Acc Code": "7006\/005",
-                    "Acc Name": "PENERBITAN & PERCETAKAN",
+                    "Acc Name": "ACCOUNT A",
                     "Bpartner ID": "",
                     "Track1": "1-1-10",
                     "Track2": "",
@@ -346,9 +345,9 @@
                     "Customfield2": "",
                     "Customfield3": "",
                     "Created": "2019-05-15 14:20:20",
-                    "Created By": "sariah",
+                    "Created By": "admin",
                     "Updated": "2019-05-30 12:50:37",
-                    "Updated By": "sariah",
+                    "Updated By": "admin",
                     "Invoice ID": "",
                     "Order ID": "",
                     "BpartnerAccounts ID": "",
@@ -380,4 +379,3 @@
             "KnockOffDetails": []
         }
     ]
-}

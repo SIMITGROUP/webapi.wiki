@@ -18,5 +18,6 @@ Below is some guide line for our API:
 ## API Data Documentation
 1. [Get Data - Official Receipt](./Get-Data-Documentation)
 2. [Get Data - Invoice](./Get-Data-Documentation---Invoice)
-3. [Get Data - Business Partner](./Get-Data-Documentation---Business-Partner)
-4. [Get Data - Item](./Get-Data-Documentation---Item)
+3. [Create Data - Invoice](./Create-Data-Documentation---Invoice)
+4. [Get Data - Business Partner](./Get-Data-Documentation---Business-Partner)
+5. [Get Data - Item](./Get-Data-Documentation---Item)

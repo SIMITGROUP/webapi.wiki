@@ -147,157 +147,142 @@
 
 ### **Sample Data**
 
-[getBpartnerData] => Array
-        (
-            [status] => OK
-            [msg] => OK
-            [data] => Array
-                (
-                    [Business Partner Profile] => Array
-                        (
-                            [Business Partner ID] => 1-1-2332
-                            [Business Partner No] => 1711171137
-                            [Business Partner Name] => SIMIT SDN BHD
-                            [URL] => 
-                            [Business Partner Group] => SYSTEM PROVIDER
-                            [Industry] => 
-                            [Bank] => 
-                            [Account No] => 
-                            [Account Name] => 
-                            [Alternate Name] => 
-                            [Company No] => 
-                            [Remarks] => 
-                            [Description] => 
-                            [Tool Tips] => 
-                            [GST No] => 
-                            [Total Number of Employee] => 0
-                            [Registered Date] => 0000-00-00
-                            [Document Date] => 0000-00-00
-                            [Username] => 
-                            [Pass] => 
-                            [In Charge Person] => 
-                            [Seq No] => 0
-                            [Is Active] => 1
-                            [Created] => 2019-02-07 16:24:18
-                            [Created By] => admin
-                            [Updated] => 2019-04-26 11:50:05
-                            [Updated By] => admin
-                            [Business Partner Logo] => 
-                            [Business Partner IC] => 
-                            [Member Group] => 
-                            [Giro Bank] => 
-                            [Giro Account No] => 
-                        )
+[getBpartnerData] => {
+    "status": "OK",
+    "msg": "OK",
+    "data": {
+        "Business Partner Profile": {
+            "Business Partner ID": "1-1-2332",
+            "Business Partner No": "1711171137",
+            "Business Partner Name": "AFIRA ELINA BT AZRIN ESMADY",
+            "URL": "",
+            "Business Partner Group": "A-Level Programme",
+            "Industry": null,
+            "Bank": "",
+            "Account No": "",
+            "Account Name": "",
+            "Alternate Name": "",
+            "Company No": "",
+            "Remarks": "",
+            "Description": "",
+            "Tool Tips": "",
+            "GST No": "",
+            "Total Number of Employee": "0",
+            "Registered Date": "0000-00-00",
+            "Document Date": "0000-00-00",
+            "Username": "",
+            "Pass": "",
+            "In Charge Person": "",
+            "Seq No": "0",
+            "Is Active": "1",
+            "Created": "2019-02-07 16:24:18",
+            "Created By": "admin",
+            "Updated": "2019-04-26 11:50:05",
+            "Updated By": "diyana",
+            "Business Partner Logo": "",
+            "Business Partner IC": "",
+            "Member Group": null,
+            "Giro Bank": "",
+            "Giro Account No": ""
+        },
+***
 
-                    [Business Partner Line Detail] => Array
-                        (
-                            [Business Partner Line ID] => 1-1-2332-1549527858715
-                            [Currency Code] => MYR
-                            [Delivery Term] => 
-                            [Tax] => 
-                            [Sales Term] => 
-                            [Purchase Term] => 
-                            [Sales Price Tag] => 
-                            [Purchase Price Tag] => 
-                            [Is Debtor] => 1
-                            [Outstanding_FromDebtor] => 7822.50
-                            [Is Creditor] => 1
-                            [Outstanding_FromCreditor] => 0.00
-                            [Debtor Account] => DEBTOR - PROVIDER
-                            [Debtor Account ID] => 1-1-411
-                            [Debtor Account Code] => 3000/P00
-                            [Creditor Account] => CREDITOR - PROVIDER
-                            [Creditor Account ID] => 1-1-1006
-                            [Creditor Account Code] => 4000/002
-                            [Sales Agent] => 
-                            [Is Transporter] => 
-                            [Is Prospect] => 
-                            [Is Dealer] => 
-                            [Term Control] => 
-                            [Link Organization] => 
-                            [Link Branch] => 
-                            [Created] => 2019-02-07 16:24:18
-                            [Created By] => admin
-                            [Updated] => 2019-04-26 11:50:05
-                            [Updated By] => admin
-                            [Organization] => SIMIT SDN BHD
-                            [Branch] => HQ
-                            [Sell Price List] => 
-                            [Purchase Price List] => 
-                            [Purchase Limit] => 0.00
-                            [Sales Limit] => 0.00
-                            [Is Control Sales Limit] => 0
-                            [Is Control Sales Term] => 0
-                            [Is Control Purchase Limit] => 0
-                            [Is Control Purchase Term] => 0
-                        )
-
-                    
-[Business Partner Address] => Array
-                        (
-                            [0] => Array
-                                (
-                                    [Address ID] => 1-1-1
-                                    [Address Name] => SIMIT HQ
-                                    [Seq No] => 10
-                                    [Address] => 20, Jalan Ekoperniagaan 2/5, Taman Ekoperniagaan, 81100 Johor Bahru, Johor
-                                    [Tel 1] => 019-777 1234
-                                    [Tel 2] => 
-                                    [Fax] => 
-                                    [Description] => IT PROVIDER
-                                    [Sales Agent] => 
-                                    [Is Shipment] => 
-                                    [Is Invoice] => 
-                                    [Is Active] => 1
-                                    [Created] => 2019-02-07 16:24:18
-                       [Created By] => admin
-                       [Updated] => 2019-04-26 11:50:05
-                       [Updated By] => admin
-
-                                )
-
-                        )
-
-                    [Business Partner Contacts] => Array
-                        (
-                            [0] => Array
-                                (
-                                    [Contact ID] => 1-1-1
-                                    [Contact Code] => SIMIT 
-                                    [Contact Name] => SIMIT SUPPORT
-                                    [Alternate Name] => 
-                                    [Description] => SIMIT SUPPORT DEPARTMENT
-                                    [Greeting] => 
-                                    [Email] => 
-                                    [HP No] => 019-777 1234
-                                    [HP No 2] => 
-                                    [Fax] => 
-                                    [Position] => 
-                                    [Department] => SUPPORT DEPARTMENT
-                                    [User ID] => 
-                                    [Join Date] => 
-                                    [Expired Date] => 
-                                    [IC No] => 
-                                    [Race] => 
-                                    [City] => JOHOR BAHRU
-                                    [Street] => 
-                                    [Post Code] => 81100
-                                    [Country] => MALAYSIA
-                                    [Gender] => 
-                                    [Language] => 
-                                    [Date of Birth] => 
-                                    [Last Transaction Date] => 
-                                    [Current Point] => 
-                                    [Created] => 2019-02-07 16:24:18
-                       [Created By] => admin
-                       [Updated] => 2019-04-26 11:50:05
-                       [Updated By] => admin
-                                    [Seq No] => 10
-                                    [Is Active] => 1
-                                )
-
-                        )
-
-                )
-
-        )
+        "Business Partner Line Detail": {
+            "Business Partner Line ID": "1-1-2332-1549527858715",
+            "Currency Code": "MYR",
+            "Delivery Term": null,
+            "Tax": null,
+            "Sales Term": null,
+            "Purchase Term": null,
+            "Sales Price Tag": null,
+            "Purchase Price Tag": null,
+            "Is Debtor": "1",
+            "Outstanding_FromDebtor": "7822.50",
+            "Is Creditor": "1",
+            "Outstanding_FromCreditor": "0.00",
+            "Debtor Account": "PRIVATE DEBTOR STUDENTS",
+            "Debtor Account ID": "1-1-411",
+            "Debtor Account Code": "3000\/P00",
+            "Creditor Account": "CREDITOR - STUDENT",
+            "Creditor Account ID": "1-1-1006",
+            "Creditor Account Code": "4000\/002",
+            "Sales Agent": null,
+            "Is Transporter": null,
+            "Is Prospect": null,
+            "Is Dealer": null,
+            "Term Control": "",
+            "Link Organization": null,
+            "Link Branch": null,
+            "Created": "2019-02-07 16:24:18",
+            "Created By": "admin",
+            "Updated": "2019-04-26 11:50:05",
+            "Updated By": "diyana",
+            "Organization": "UITM PRIVATE EDUCATION SDN BHD",
+            "Branch": "HQ",
+            "Sell Price List": "",
+            "Purchase Price List": "",
+            "Purchase Limit": "0.00",
+            "Sales Limit": "0.00",
+            "Is Control Sales Limit": "0",
+            "Is Control Sales Term": "0",
+            "Is Control Purchase Limit": "0",
+            "Is Control Purchase Term": "0"
+        },
+        "Business Partner Address": [
+            {
+                "Address ID": null,
+                "Address Name": null,
+                "Seq No": null,
+                "Address": null,
+                "Tel 1": null,
+                "Tel 2": null,
+                "Fax": null,
+                "Description": null,
+                "Sales Agent": null,
+                "Is Shipment": null,
+                "Is Invoice": null,
+                "Is Active": null,
+                "Created": null,
+                "Created By": null,
+                "Updated": null,
+                "Updated By": null
+            }
+        ],
+        "Business Partner Contacts": [
+            {
+                "Contact ID": null,
+                "Contact Code": null,
+                "Contact Name": null,
+                "Alternate Name": null,
+                "Description": null,
+                "Greeting": null,
+                "Email": null,
+                "HP No": null,
+                "HP No 2": null,
+                "Fax": null,
+                "Position": null,
+                "Department": null,
+                "User ID": null,
+                "Join Date": null,
+                "Expired Date": null,
+                "IC No": null,
+                "Race": null,
+                "City": null,
+                "Street": null,
+                "Post Code": null,
+                "Country": null,
+                "Gender": null,
+                "Language": null,
+                "Date of Birth": null,
+                "Last Transaction Date": null,
+                "Current Point": null,
+                "Created": null,
+                "Created By": null,
+                "Updated": null,
+                "Updated By": null,
+                "Seq No": null,
+                "Is Active": null
+            }
+        ]
+    }
+}

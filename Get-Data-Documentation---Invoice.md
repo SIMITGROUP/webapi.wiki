@@ -150,166 +150,153 @@
 | 61                             | HS Code                        | varchar(50)        |          | Sales Invoice's line item HS code id                                                                                                  |
 | 62                             | HS Code Name                   | varchar(50)        |          | Sales Invoice's line item HS code name                                                                                                |
 
-Sample Data
+**### Sample Data**
 
-[getSalesInvoiceData] => Array
-        (
-            [status] => OK
-            [msg] => OK
-            [data] => Array
-                (
-                    [0] => Array
-                        (
-                            [Sales Invoice Header] => Array
-                                (
-                                    [Document ID] => 1-1-5363
-                                    [Document No] => SI 001
-                                    [Document Type] => SI
-                                    [Document Reference No] => 
-                                    [Document Date] => 2019-07-15
-                                    [Document Status] => CO
-                                    [Document Prepared By] => simit
-                                    [Document Description] => DOCUMENT DESCRIPTION
-                                    [Document Note] => 
-                                    [Document Reason] => 
-                                    [Document GLMemo] => 
-                                    [BPartner Name] => SIMIT SDN BHD
-                                    [BPartner Account] => RHB Bank - 001
-                                    [Bill Contact Name] => 
-                                    [Bill Conatct HP] => 
-                                    [Bill Address] => 20, Jalan Ekoperniagaan 2/5, Taman Ekoperniagaan, 81100 Johor Bahru, Johor
-                                    [Ship Address] => 20, Jalan Ekoperniagaan 2/5, Taman Ekoperniagaan, 81100 Johor Bahru, Johor
-                                    [Shipping Info] => 
-                                    [Ship Contact Name] => 
-                                    [Ship Contact HP] => 
-                                    [Delivery Method] => 
-                                    [Delivery Term] => 
-                                    [Total Amount] => 150360.00
-                                    [Total Amount Local] => 150360.00
-                                    [Total Tax Amount] => 0.00
-                                    [Total Tax Amount Local] => 0.00
-                                    [Total Nett Amount] => 150360.00
-                                    [Total Nett Amount Local] => 150360.00
-                                    [Sales Agent] => 
-                                    [Terms Name] => 30 Days
-                                    [Terms Day] => 30
-                                    [Currency Code] => MYR
-                                    [Currency Rate] => 1.00000000
-                                    [Track Date] => 0000-00-00
-                                    [Track Type] => 
-                                    [Track Remark] => 
-                                    [Track Updated] => 0000-00-00 00:00:00
-                                    [Track Updated By] => 
-                                    [Track 1] => Foundation Centre
-                                    [Track 1 Value] => 008
-                                    [Track 2] => 
-                                    [Track 2 Value] => 
-                                    [Track 3] => 
-                                    [Track 3 Value] => 
-                                    [Track 4] => 
-                                    [Track 4 Value] => 
-                                    [Track 5] => 
-                                    [Track 5 Value] => 
-                                    [Is Print] => 0
-                                    [Is OP] => 0
-                                    [Is Import] => 0
-                                    [Import Declaration No] => 
-                                    [Import Declaration Description] => 
-                                    [From Order] => 
-                                    [Revision From] => 
-                                    [Filling Date] => 2019-07-15
-                                    [Filling Date Last Change] => simit
-                                    [Baddebtrelief Batch ID] => 
-                                    [IT Sent Date] => 0000-00-00
-                                    [IT Type] => 
-                                    [IT Remark] => 
-                                    [IT Updated] => 0000-00-00 00:00:00
-                                    [IT Updated By] => 
-                                    [Created] => 2019-07-15 21:59:26
-                                    [Created By] => simit
-                                    [Updated] => 2019-08-01 21:09:08
-                                    [Updated By] => simit
-                                    [Organization] => SIMIT SDN BHD
-                                    [Branch] => HQ
-                                    [Rounding Account ID] => 
-                                    [Rounding Amount] => 0.00
-                                    [Outstanding] => 150360.00
-                                )
-
-                            
-[Sales Invoice Line Details] => Array
-                                (
-                                    [0] => Array
-                                        (
-                                            [Document Line ID] => 1-1-5363-1563199166053
-                                            [Line Seq No] => 10
-                                            [Line Description] => DOCUMENT LINE DESCRIPTION
-                                            [Line Promise Date] => 0000-00-00
-                                            [Item Code] => 
-                                            [Item Name] => ITEM B
-                                            [Quantity] => 24.00000000
-                                            [Base Quantity] => 24.00000000
-                                            [UOM] => Unit(s)
-                                            [Base UOM] => Unit(s)
-                                            [Unit Price] => 6265.0000
-                                            [Unit Price Local] => 6265.0000
-                                            [Discount] => 
-                                            [Discount Amount] => 0.00
-                                            [Sub Amount] => 150360.00
-                                            [Sub Amount Local] => 150360.00
-                                            [Tax Amount] => 0.00
-                                            [Tax Amount Local] => 0.00
-                                            [Nett Total] => 150360.00
-                                            [Nett Total Local] => 150360.00
-                                            [Is Inclusive] => 0
-                                            [Tax Name] => 
-                                            [Tax Rate] => 0.0000
-                                            [Tax Account] => DEFERRED REVENUE
-                                            [MSIC] => 
-                                            [Serial No] => 
-                                            [Batch No] => 
-                                            [Lot No] => 
-                                            [Location Name] => 
-                                            [Account] => DEFERRED REVENUE
-                                            [Track 1] => Foundation Centre
-                                            [Track 2] => 
-                                            [Track 3] => 
-                                            [Track 4] => 
-                                            [Track 5] => 
-                                            [Custom Field 1] => 
-                                            [Custom Field 2] => 
-                                            [Custom Field 3] => 
-                                            [From Order] => 
-                                            [From Order Line] => 
-                                            [From Parent] => 
-                                            [Knock Off] => 
-                                            [PR_Tranfer_Line] => 
-                                            [Created] => 2019-07-15 21:59:26
-                                            [Created By] => simit
-                                            [Updated] => 2019-08-01 21:09:08
-                                            [Updated By] => simit
-                                            [Is Print] => 0
-                                            [Is Remark] => 0
-                                            [Is Tax Variance] => 0
-                                            [Is DO 21 Days] => 0
-                                            [Line Document No] => 
-                                            [Head Document Line ID] => 
-                                            [Inventory Debit Account] => 
-                                            [Inventory Credit Account] => 
-                                            [GST Amount] => 0.00
-                                            [IM Tax Able Amount] => 0.00
-                                            [Tax Updated By] => 
-                                            [Inventory Cost] => 0.00
-                                            [Landed Cost] => 0.00
-                                            [HS Code] => 
-                                            [HS Code Name] => 
-                                        )
-
-                                )
-
-                        )
-
-                )
-
-        )
-
+[getSalesInvoiceData] => {
+    "status": "OK",
+    "msg": "OK",
+    "data": [
+        {
+            "Sales Invoice Header": {
+                "Document ID": "1-1-5363",
+                "Document No": "JPA515",
+                "Document Type": "SI",
+                "Document Reference No": "",
+                "Document Date": "2019-07-15",
+                "Document Status": "CO",
+                "Document Prepared By": "shalfikah",
+                "Document Description": "FRENCH  MATRICULATION (FM)\nIFR04 - FRE20 INTAKE MAY 2019",
+                "Document Note": "",
+                "Document Reason": "",
+                "Document GLMemo": "",
+                "BPartner Name": "JABATAN PERKHIDMATAN AWAM",
+                "BPartner Account": "JABATAN PERKHIDMATAN AWAM (JPA)",
+                "Bill Contact Name": "",
+                "Bill Conatct HP": "",
+                "Bill Address": "UNIT PEMBANGUNAN SEBELUM PERKHIDMATAN, (LUAR NEGARA 2), BAHAGIAN PEMBANGUNAN MODAL INSAN, ARAS 5, BLOK C1, KOMPLEKS C, PUSAT PENTADBIRAN KERAJAAN PERSEKUTUAN, 62510, PUTRAJAYA, ",
+                "Ship Address": "UNIT PEMBANGUNAN SEBELUM PERKHIDMATAN(LUAR NEGARA 2), BAHAGIAN PEMBANGUNAN MODAL INSAN, JABATAN PERKHIDMATAN AWAM MALAYSIA, ARAS 5, BLOK C1, KOMPLEKS C, PUSAT PENTADBIRAN KERAJAAN PERSEKUTUAN, 62510, PUTRAJAYA, ",
+                "Shipping Info": "",
+                "Ship Contact Name": "",
+                "Ship Contact HP": "",
+                "Delivery Method": null,
+                "Delivery Term": null,
+                "Total Amount": "150360.00",
+                "Total Amount Local": "150360.00",
+                "Total Tax Amount": "0.00",
+                "Total Tax Amount Local": "0.00",
+                "Total Nett Amount": "150360.00",
+                "Total Nett Amount Local": "150360.00",
+                "Sales Agent": null,
+                "Terms Name": "30 Days",
+                "Terms Day": "30",
+                "Currency Code": "MYR",
+                "Currency Rate": "1.00000000",
+                "Track Date": "0000-00-00",
+                "Track Type": "",
+                "Track Remark": "",
+                "Track Updated": "0000-00-00 00:00:00",
+                "Track Updated By": "",
+                "Track 1": "Foundation Centre",
+                "Track 1 Value": "008",
+                "Track 2": null,
+                "Track 2 Value": "",
+                "Track 3": null,
+                "Track 3 Value": "",
+                "Track 4": null,
+                "Track 4 Value": "",
+                "Track 5": null,
+                "Track 5 Value": "",
+                "Is Print": "0",
+                "Is OP": "0",
+                "Is Import": "0",
+                "Import Declaration No": "",
+                "Import Declaration Description": "",
+                "From Order": null,
+                "Revision From": "",
+                "Filling Date": "2019-07-15",
+                "Filling Date Last Change": "shalfikah",
+                "Baddebtrelief Batch ID": "",
+                "IT Sent Date": "0000-00-00",
+                "IT Type": "",
+                "IT Remark": "",
+                "IT Updated": "0000-00-00 00:00:00",
+                "IT Updated By": "",
+                "Created": "2019-07-15 21:59:26",
+                "Created By": "shalfikah",
+                "Updated": "2019-08-01 21:09:08",
+                "Updated By": "shalfikah",
+                "Organization": "UITM PRIVATE EDUCATION SDN BHD",
+                "Branch": "HQ",
+                "Rounding Account ID": null,
+                "Rounding Amount": "0.00",
+                "Outstanding": "150360.00"
+            },
+            "Sales Invoice Line Details": [
+                {
+                    "Document Line ID": "1-1-5363-1563199166053",
+                    "Line Seq No": "10",
+                    "Line Description": "FRENCH  MATRICULATION (FM)\nIFR04 - FRE20 INTAKE MAY 2019",
+                    "Line Promise Date": "0000-00-00",
+                    "Item Code": "",
+                    "Item Name": "FRE20",
+                    "Quantity": "24.00000000",
+                    "Base Quantity": "24.00000000",
+                    "UOM": "Unit(s)",
+                    "Base UOM": "Unit(s)",
+                    "Unit Price": "6265.0000",
+                    "Unit Price Local": "6265.0000",
+                    "Discount": "",
+                    "Discount Amount": "0.00",
+                    "Sub Amount": "150360.00",
+                    "Sub Amount Local": "150360.00",
+                    "Tax Amount": "0.00",
+                    "Tax Amount Local": "0.00",
+                    "Nett Total": "150360.00",
+                    "Nett Total Local": "150360.00",
+                    "Is Inclusive": "0",
+                    "Tax Name": "",
+                    "Tax Rate": "0.0000",
+                    "Tax Account": "DEFERRED REVENUE - FOUNDATION",
+                    "MSIC": null,
+                    "Serial No": "",
+                    "Batch No": "",
+                    "Lot No": "",
+                    "Location Name": null,
+                    "Account": "DEFERRED REVENUE - FOUNDATION",
+                    "Track 1": "Foundation Centre",
+                    "Track 2": null,
+                    "Track 3": null,
+                    "Track 4": null,
+                    "Track 5": null,
+                    "Custom Field 1": "",
+                    "Custom Field 2": "",
+                    "Custom Field 3": "",
+                    "From Order": null,
+                    "From Order Line": "",
+                    "From Parent": "",
+                    "Knock Off": "",
+                    "PR_Tranfer_Line": "",
+                    "Created": "2019-07-15 21:59:26",
+                    "Created By": "shalfikah",
+                    "Updated": "2019-08-01 21:09:08",
+                    "Updated By": "shalfikah",
+                    "Is Print": "0",
+                    "Is Remark": "0",
+                    "Is Tax Variance": "0",
+                    "Is DO 21 Days": "0",
+                    "Line Document No": "",
+                    "Head Document Line ID": "",
+                    "Inventory Debit Account": null,
+                    "Inventory Credit Account": null,
+                    "GST Amount": "0.00",
+                    "IM Tax Able Amount": "0.00",
+                    "Tax Updated By": "",
+                    "Inventory Cost": "0.00",
+                    "Landed Cost": "0.00",
+                    "HS Code": "",
+                    "HS Code Name": null
+                }
+            ]
+        }
+    ]
+}

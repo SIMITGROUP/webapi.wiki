@@ -204,6 +204,7 @@
 
 **Sample Data**
 
+
 [getOfficialReceiptData] => Array
         (
             [status] => OK

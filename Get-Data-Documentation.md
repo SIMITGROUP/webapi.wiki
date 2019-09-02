@@ -1,4 +1,4 @@
-| Required field for calling API       |                               |                    |          |                                                                                                                                          |
+Required field for calling API                                                                                                                                         |
 |--------------------------------------|-------------------------------|--------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------|
 | No                                   | Field Name                    | Data Type (Size)   | Required | Description                                                                                                                              |
 | 1                                    | document_id                   | varchar(50)        | Y        | Backend ID for the official receipt (* will pick either one between document_id and document_no, document_id will be the first priority) |

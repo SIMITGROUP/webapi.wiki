@@ -20,3 +20,5 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 ' \
 https://simbiz_system_url/simbiz/api.php
 ```
+
+The token will be used in various API related action. So user need to retrieve the token before any API calling action.

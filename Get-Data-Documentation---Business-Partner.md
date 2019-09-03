@@ -1,9 +1,11 @@
 ## **GET Business Partner Data**
 
-data
+Using CURL in terminal console to retrieve the Business Partner data.
+```
+curl --header "Content-Type: application/x-www-form-urlencoded" \
+--request POST \
+--data '
 {
-***
-
 	"action":"getBpartnerData",
 	"module":"bpartner",
 	"token":"simit_5d6c867398a91-75539",
@@ -16,6 +18,10 @@ data
 		"bpartner_no":"1711171137"
 	}
 }
+' \
+https://simbiz_system_url/simbiz/api.php
+```
+The available field for retrieve Business Partner Data
 
 | Required field for calling API |                           |                    |          |                                                                                                                                          |
 |--------------------------------|---------------------------|--------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------|
@@ -164,8 +170,7 @@ data
 
 ### **Sample Data**
 
-***
-
+```
     "status": "OK",
     "msg": "OK",
     "data": {
@@ -301,3 +306,4 @@ data
             }
         ]
     }
+```

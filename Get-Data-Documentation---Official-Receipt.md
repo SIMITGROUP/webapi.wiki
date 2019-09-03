@@ -1,9 +1,12 @@
 ## **GET Official Receipt Data**
 
- data
- {
-***
+Using CURL in terminal console to retrieve the Official Receipt data.
 
+```
+curl --header "Content-Type: application/x-www-form-urlencoded" \
+--request POST \
+--data '
+{
 	"action":"getOfficialReceiptData",
 	"module":"accounting",
 	"token":"simit_5d6c867398a91-75539",
@@ -19,7 +22,12 @@
 		"date_from":"",
 		"date_to":""
 	}
- }
+}
+' \
+https://simbiz_system_url/simbiz/api.php
+```
+
+The available field for retrieve Official Receipt Data
 
 | Required field for calling API       |                               |                    |          |                                                                                                                                          |
 |--------------------------------------|-------------------------------|--------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------|
@@ -224,13 +232,11 @@
 | 23                                   | Track5 Value                  | varchar(200)       |          | Knock off's Track 5 Name                                                                                                                 |
 
 ### **Sample Data**
-
+```
 "status": "OK",
 "msg": "OK",
 "data": [
-***
-
-        {
+       {
             "Header": {
                 "Document No": "RC-001",
                 "Document Type": "RC",
@@ -401,3 +407,4 @@
         }
     ]
 }
+```

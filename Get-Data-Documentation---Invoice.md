@@ -1,5 +1,26 @@
 ## **GET Invoice Data**
 
+data
+{
+***
+
+	"action":"getSalesInvoiceData",
+	"module":"sales",
+	"token":"simit_5d6c867398a91-75539",
+	"uid":"admin",
+	"org":"INTEC",
+	"branch":"HQ",
+	"data":
+	{
+		"document_id":"",
+		"document_no":"JPA515",
+		"bpartner_id":"",
+		"bpartner_no":"",
+		"date_from":"",
+		"date_to":""
+	}
+}
+
 | Required field for calling API |                                |                    |          |                                                                                                                                       |
 |--------------------------------|--------------------------------|--------------------|----------|---------------------------------------------------------------------------------------------------------------------------------------|
 | No                             | Field Name                     | Data Type (Size)   | Required | Description                                                                                                                           |

@@ -16,10 +16,11 @@ Below is some guide line for our API:
 2. [Insert Transaction](./Insert-Transaction)
 
 ## API Data Documentation
-1. [Get Data - Official Receipt](Get-Data-Documentation---Official-Receipt)
-2. [Get Data - Invoice](./Get-Data-Documentation---Invoice)
-3. [Create Data - Invoice](./Create-Data-Documentation-Invoice)
-4. [Get Data - Business Partner](./Get-Data-Documentation---Business-Partner)
-5. [Create Data - Business Partner](./Create-Data-Documentation---Business-Partner)
-6. [Update Data - Business Partner](./Update-Data-Documentation---Business-Partner)
-7. [Get Data - Item](./Get-Data-Documentation---Item)
+1. [Get Token](./Get-Data-Documentation---Official-Receipt)
+2. [Get Data - Official Receipt](./Get-Data-Documentation---Official-Receipt)
+3. [Get Data - Invoice](./Get-Data-Documentation---Invoice)
+4. [Create Data - Invoice](./Create-Data-Documentation-Invoice)
+5. [Get Data - Business Partner](./Get-Data-Documentation---Business-Partner)
+6. [Create Data - Business Partner](./Create-Data-Documentation---Business-Partner)
+7. [Update Data - Business Partner](./Update-Data-Documentation---Business-Partner)
+8. [Get Data - Item](./Get-Data-Documentation---Item)

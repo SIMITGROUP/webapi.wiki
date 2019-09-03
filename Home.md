@@ -16,7 +16,7 @@ Below is some guide line for our API:
 2. [Insert Transaction](./Insert-Transaction)
 
 ## API Data Documentation
-1. [Get Token](./Get-Data-Documentation---Official-Receipt)
+1. [Get Token]()
 2. [Get Data - Official Receipt](./Get-Data-Documentation---Official-Receipt)
 3. [Get Data - Invoice](./Get-Data-Documentation---Invoice)
 4. [Create Data - Invoice](./Create-Data-Documentation-Invoice)

@@ -24,7 +24,7 @@
 | 21                           | pass                   | varchar(255)       |          |                                                                                                                          |
 | 22                           | inchargeperson         | varchar(50)        |          | Business Partner's In charge person                                                                                      |
 | 23                           | seqno                  | int(11)            |          | Sequence Number                                                                                                          |
-| 24                           | isactive               | smallint(1)        |          | Active/ Non Active                                                                                                       |
+| 24                           | isactive               | smallint(1)        |          | Active [1]/ Not Active [0]                                                                                               |
 | 25                           | updated                | datetime           |          | Business Partner's last updated date                                                                                     |
 | 26                           | updatedby              | varchar(50)        |          | Business Partner's last updated user                                                                                     |
 | 27                           | organization_id        | int(11)            |          | Business Partner was created under which organization                                                                    |
@@ -44,8 +44,8 @@
 | 5                            | purchaseterms_id       | varchar(255)       |          | Business Partner's preferred purchase term                                                                               |
 | 6                            | salespricetag_id       | varchar(255)       |          |                                                                                                                          |
 | 7                            | purchasepricetag_id    | varchar(255)       |          |                                                                                                                          |
-| 8                            | isdebtor               | varchar(255)       |          | Debtor / Non Debtor                                                                                                      |
-| 9                            | iscreditor             | varchar(255)       |          | Creditor / Non Creditor                                                                                                  |
+| 8                            | isdebtor               | varchar(255)       |          | is debtor? (yes[1]/no[0])                                                                                                |
+| 9                            | iscreditor             | varchar(255)       |          | is creditor? (yes[1]/no[0])                                                                                              |
 | 10                           | debtoraccounts_id      | varchar(255)       |          | Business Partner's Debtor account                                                                                        |
 | 11                           | creditoraccounts_id    | varchar(255)       |          | Business Partner's Creditor account                                                                                      |
 | 12                           | salesagent_id          | varchar(255)       |          | Sales person who bring in the business partner                                                                           |
@@ -64,9 +64,9 @@
 | 25                           | purchase_pricelist     | varchar(255)       |          | Purchase price list that assign to the business partner                                                                  |
 | 26                           | purchaselimit          | decimal(12,2) NULL |          | Purchase limit set on the business partner                                                                               |
 | 27                           | saleslimit             | decimal(12,2) NULL |          | Sales limit set on the business partner                                                                                  |
-| 28                           | iscontrolsaleslimit    | smallint(1) NULL   |          | Yes / No                                                                                                                 |
-| 29                           | iscontrolsalesterm     | smallint(1) NULL   |          | Yes / No                                                                                                                 |
-| 30                           | iscontrolpurchaselimit | smallint(1) NULL   |          | Yes / No                                                                                                                 |
-| 31                           | iscontrolpurchaseterm  | smallint(1) NULL   |          | Yes / No                                                                                                                 |
+| 28                           | iscontrolsaleslimit    | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                         |
+| 29                           | iscontrolsalesterm     | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                         |
+| 30                           | iscontrolpurchaselimit | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                         |
+| 31                           | iscontrolpurchaseterm  | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                         |
 | 32                           | currentsalesamt        | decimal(12,2) NULL |          | Business Partner's current sales amount                                                                                  |
 | 33                           | currentpurchaseamt     | decimal(12,2) NULL |          | Business Partner's current purchase amount                                                                               |

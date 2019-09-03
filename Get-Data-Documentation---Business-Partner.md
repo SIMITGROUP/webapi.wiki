@@ -1,5 +1,22 @@
 ## **GET Business Partner Data**
 
+data
+{
+***
+
+	"action":"getBpartnerData",
+	"module":"bpartner",
+	"token":"simit_5d6c867398a91-75539",
+	"uid":"admin",
+	"org":"INTEC",
+	"branch":"HQ",
+	"data":
+	{
+		"bpartner_id":"",
+		"bpartner_no":"1711171137"
+	}
+}
+
 | Required field for calling API |                           |                    |          |                                                                                                                                          |
 |--------------------------------|---------------------------|--------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------|
 | No                             | Field Name                | Data Type (Size)   | Required | Description                                                                                                                              |

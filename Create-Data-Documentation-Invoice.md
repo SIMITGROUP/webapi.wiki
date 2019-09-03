@@ -1,9 +1,11 @@
 ## **Create Invoice Data**
 
-data
+Using CURL in terminal console to insert the Invoice data.
+```
+curl --header "Content-Type: application/x-www-form-urlencoded" \
+--request POST \
+--data '
 {
-***
-
     "action": "createSalesInvoice",
     "module": "sales",
     "token": "simit_5d6ce44404688-30487",
@@ -185,6 +187,10 @@ data
         ]
     }
 }
+' \
+https://simbiz_system_url/simbiz/api.php
+```
+The available field for insert Invoice Data
 
 | Sales Invoice Header Data |                            |                    |          |                                                             |
 |---------------------------|----------------------------|--------------------|----------|-------------------------------------------------------------|

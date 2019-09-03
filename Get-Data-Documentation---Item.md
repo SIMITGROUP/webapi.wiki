@@ -1,5 +1,26 @@
 ## **GET Item Data**
 
+data
+{
+
+***
+	"action":"getStockItemData",
+	"module":"inventory",
+	"token":"simit_5d6c867398a91-75539",
+	"uid":"admin",
+	"org":"INTEC",
+	"branch":"HQ",
+	"data":
+	{
+		"item_id":"",
+		"item_code":"CAMBRIDGE",
+		"item_barcode":"",
+		"category_code":"",
+		"type_code":"",
+		"brand_code":""
+	}
+}
+
 | Required field for calling API |                              |                   |          |                                                                                                                    |
 |--------------------------------|------------------------------|-------------------|----------|--------------------------------------------------------------------------------------------------------------------|
 | No                             | Field Name                   | Data Type (Size)  | Required | Description                                                                                                        |

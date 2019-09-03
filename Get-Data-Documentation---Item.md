@@ -1,9 +1,11 @@
 ## **GET Item Data**
 
-data
+Using CURL in terminal console to retrieve the Item data.
+```
+curl --header "Content-Type: application/x-www-form-urlencoded" \
+--request POST \
+--data '
 {
-
-***
 	"action":"getStockItemData",
 	"module":"inventory",
 	"token":"simit_5d6c867398a91-75539",
@@ -20,6 +22,10 @@ data
 		"brand_code":""
 	}
 }
+' \
+https://simbiz_system_url/simbiz/api.php
+```
+The available field for retrieve Item Data
 
 | Required field for calling API |                              |                   |          |                                                                                                                    |
 |--------------------------------|------------------------------|-------------------|----------|--------------------------------------------------------------------------------------------------------------------|
@@ -230,8 +236,7 @@ data
 
 ### **Sample Data**
 
-***
-
+```
     "status": "OK",
 	"msg": "OK",
 	"data": [
@@ -492,3 +497,4 @@ data
 	        ]
 	    }
 	}
+```

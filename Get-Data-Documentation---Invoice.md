@@ -1,9 +1,11 @@
 ## **GET Invoice Data**
 
-data
+Using CURL in terminal console to retrieve the Invoice data.
+```
+curl --header "Content-Type: application/x-www-form-urlencoded" \
+--request POST \
+--data '
 {
-***
-
 	"action":"getSalesInvoiceData",
 	"module":"sales",
 	"token":"simit_5d6c867398a91-75539",
@@ -20,6 +22,9 @@ data
 		"date_to":""
 	}
 }
+' \
+https://simbiz_system_url/simbiz/api.php
+```
 
 | Required field for calling API |                                |                    |          |                                                                                                                                       |
 |--------------------------------|--------------------------------|--------------------|----------|---------------------------------------------------------------------------------------------------------------------------------------|
@@ -173,8 +178,7 @@ data
 
 **### Sample Data**
 
-***
-
+```
     "status": "OK",
     "msg": "OK",
     "data": [
@@ -323,3 +327,4 @@ data
             ]
         }
     ]
+```

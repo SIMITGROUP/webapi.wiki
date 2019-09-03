@@ -1,5 +1,26 @@
 ## **GET Official Receipt Data**
 
+ data
+ {
+***
+
+	"action":"getOfficialReceiptData",
+	"module":"accounting",
+	"token":"simit_5d6c867398a91-75539",
+	"uid":"admin",
+	"org":"INTEC",
+	"branch":"HQ",
+	"data":
+	{
+		"document_id":"",
+		"document_no":"DCR19010637",
+		"bpartner_id":"",
+		"bpartner_no":"",
+		"date_from":"",
+		"date_to":""
+	}
+ }
+
 | Required field for calling API       |                               |                    |          |                                                                                                                                          |
 |--------------------------------------|-------------------------------|--------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------|
 | No                                   | Field Name                    | Data Type (Size)   | Required | Description                                                                                                                              |

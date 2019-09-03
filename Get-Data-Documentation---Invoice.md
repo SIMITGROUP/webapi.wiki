@@ -26,6 +26,7 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 https://simbiz_system_url/simbiz/api.php
 ```
 The available field for retrieve Invoice Data
+
 | Required field for calling API |                                |                    |          |                                                                                                                                       |
 |--------------------------------|--------------------------------|--------------------|----------|---------------------------------------------------------------------------------------------------------------------------------------|
 | No                             | Field Name                     | Data Type (Size)   | Required | Description                                                                                                                           |

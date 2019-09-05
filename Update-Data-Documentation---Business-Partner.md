@@ -1,3 +1,98 @@
+## **Update Business Partner Data**
+
+Using CURL in the terminal console to update the Business Partner data. (* If there is no data in the data column, user may direct remove the column from the update data array.)
+
+```
+curl --header "Content-Type: application/x-www-form-urlencoded" \
+--request POST \
+--data '
+{
+	"action": "updateBpartner",
+	"module":"sales",
+	"token":"simit_5d6c867398a91-75539",
+	"uid":"admin",
+	"org":"INTEC",
+	"branch":"HQ",
+	"data": {
+        "header": {
+            "bpartner_id": "1-1-165",
+            "bpartner_no": "abc",
+            "bpartner_name": "abc",
+            "bpartner_url": "www.abc.com",
+            "group_id": "",
+            "group_code": "",
+            "industry_id": "",
+            "industry_code": "",
+            "bankname": "ABC BANK",
+            "bankaccountno": "123123123123",
+            "bankaccountname": "",
+            "alalternatenameter": "",
+            "companyno": "",
+            "shortremarks": "",
+            "description": "",
+            "tooltips": "",
+            "gstno": "",
+            "registered_date": "0000-00-00",
+            "docdate": "2019-07-18",
+            "uname": "abc",
+            "pass": "abc123",
+            "inchargeperson": "ABCDEF",
+            "seqno": "0",
+            "isactive": "1",
+            "bp_logo": "",
+            "bpartner_ic": "",
+            "membergroup_id": "",
+            "membergroup_code": "",
+            "bp_girobankname": "HONGLEONG",
+            "bp_girobankaccountno": "123123123123"
+        },
+        "line": {
+            "currency_code": "SGD",
+            "deliveryterm_id": "",
+            "deliveryterm_code": "",
+            "tax_id": "",
+            "tax_code": "",
+            "salesterms_id": "1-1-1",
+            "salesterms_code": "",
+            "purchaseterms_id": "",
+            "purchaseterms_code": "",
+            "salespricetag_id": "",
+            "salespricetag_code": "",
+            "purchasepricetag_id": "",
+            "purchasepricetag_code": "",
+            "isdebtor": "0",
+            "iscreditor": "1",
+            "debtoraccounts_id": "",
+            "debtoraccounts_code": "",
+            "creditoraccounts_id": "1-1-18",
+            "creditoraccounts_code": "",
+            "salesagent_id": "",
+            "salesagent_code": "",
+            "istransporter": "",
+            "isprospect": "",
+            "isdealer": "",
+            "termcontrol": "",
+            "linkorganization_id": "",
+            "linkorganization_code": "",
+            "linkbranch_id": "",
+            "linkbranch_code": "",
+            "sell_pricelist": "",
+            "sell_pricelist_no": "",
+            "purchase_pricelist": "",
+            "purchase_pricelist_no": "",
+            "purchaselimit": "",
+            "saleslimit": "",
+            "iscontrolsaleslimit": "",
+            "iscontrolsalesterm": "",
+            "iscontrolpurchaselimit": "",
+            "iscontrolpurchaseterm": ""
+        }
+    }
+}
+' \
+https://simbiz_system_url/simbiz/api.php
+```
+
 | Business Partner Header Data |                        |                    |          |                                                                                                                          |
 |------------------------------|------------------------|--------------------|----------|--------------------------------------------------------------------------------------------------------------------------|
 | No                           | Field Name             | Data Type (Size)   | Required | Description                                                                                                              |

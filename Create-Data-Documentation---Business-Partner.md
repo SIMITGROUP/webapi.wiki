@@ -1,5 +1,144 @@
 ## **Create Business Partner Data**
 
+Using CURL in terminal console to retrieve the Invoice data.
+```
+curl --header "Content-Type: application/x-www-form-urlencoded" \
+--request POST \
+--data '
+{
+	"action": "createBpartner",
+	"module":"sales",
+	"token":"simit_5d6c867398a91-75539",
+	"uid":"admin",
+	"org":"INTEC",
+	"branch":"HQ",
+	"data": {
+        "header": {
+            "bpartner_no": "12345abc",
+            "bpartner_name": "ABCDEF",
+            "bpartner_url": "www.abc.com",
+            "group_id": "",
+            "group_code": "",
+            "industry_id": "",
+            "industry_code": "",
+            "bankname": "abc bank",
+            "bankaccountno": "233287489",
+            "bankaccountname": "abcdef",
+            "alternatename": "ABC",
+            "companyno": "143243",
+            "shortremarks": "wdsdzvzfgzdg",
+            "description": "zgczbhzrfd",
+            "tooltips": "",
+            "gstno": "243243",
+            "registered_date": "2000-01-01",
+            "document_date": "2019-07-18",
+            "uname": "abc",
+            "pass": "abc123",
+            "inchargeperson": "ABCDEF",
+            "seqno": "1",
+            "isactive": "1",
+            "bp_logo": "",
+            "bpartner_ic": "1424354323123134",
+            "membergroup_id": "",
+            "membergroup_code": "",
+            "bp_girobankname": "aaa bank",
+            "bp_girobankaccountno": "7576757467457"
+        },
+        "line": {
+            "currency_code": "MYR",
+            "deliveryterm_id": "",
+            "deliveryterm_code": "",
+            "tax_id": "",
+            "tax_code": "",
+            "salesterms_id": "1-1-1",
+            "salesterms_code": "",
+            "purchaseterms_id": "",
+            "purchaseterms_code": "",
+            "salespricetag_id": "",
+            "salespricetag_code": "",
+            "purchasepricetag_id": "",
+            "purchasepricetag_code": "",
+            "isdebtor": "1",
+            "iscreditor": "0",
+            "debtoraccounts_id": "1-1-3",
+            "debtoraccounts_code": "",
+            "creditoraccounts_id": "",
+            "creditoraccounts_code": "",
+            "salesagent_id": "",
+            "salesagent_code": "",
+            "istransporter": "",
+            "isprospect": "",
+            "isdealer": "",
+            "termcontrol": "",
+            "linkorganization_id": "",
+            "linkorganization_code": "",
+            "linkbranch_id": "",
+            "linkbranch_code": "",
+            "sell_pricelist": "",
+            "sell_pricelist_no": "",
+            "purchase_pricelist": "",
+            "purchase_pricelist_no": "",
+            "purchaselimit": "0.00",
+            "saleslimit": "0.00",
+            "iscontrolsaleslimit": "0",
+            "iscontrolsalesterm": "0",
+            "iscontrolpurchaselimit": "0",
+            "iscontrolpurchaseterm": "0"
+        },
+        "address": [
+            {
+                "addname": "daede",
+                "addseq": "1",
+                "addstreet1": "sss1",
+                "addstreet2": "sss2",
+                "addstreet3": "sss3",
+                "addstreet4": "sss4",
+                "addpostcode": "ssspc",
+                "addcity": "ssscity",
+                "addarea": "sssarea",
+                "addcountry": "ssscountry",
+                "addtel1": "037248923",
+                "addtel2": "473865433",
+                "addfax": "978926911",
+                "adddesc": "ckdjaidshbvjkbv\/zhzdhasd vzxcbva",
+                "addagent": "",
+                "addshipment": "",
+                "addinv": "",
+                "addactive": "1",
+                "adddeliveryterm": ""
+            }
+        ],
+        "contact": [
+            {
+                "contacts_code": "bcccbc",
+                "contacts_name": "bcccccc",
+                "alternatename": "bc",
+                "description": "agrgbsbabrfv afsdfsf",
+                "greeting": "mr",
+                "email": "fdsz@sdfs.com",
+                "hpno": "326863265",
+                "hpno2": "526537246439",
+                "tel_1": "2456538",
+                "tel_2": "5463266",
+                "fax": "54046513",
+                "department": "dsfer",
+                "uid": "vdafb",
+                "ic_no": "12568687453",
+                "races_id": "",
+                "races_code": "",
+                "gender": "m",
+                "language": "eng",
+                "dateofbirth": "0000-00-00",
+                "seqno": "1",
+                "isactive": "1"
+            }
+        ]
+    }
+}
+' \
+https://simbiz_system_url/simbiz/api.php
+```
+
 | Business Partner Header Data   |                        |                    |          |                                                                                                                          |
 |--------------------------------|------------------------|--------------------|----------|--------------------------------------------------------------------------------------------------------------------------|
 | No                             | Field Name             | Data Type (Size)   | Required | Description                                                                                                              |

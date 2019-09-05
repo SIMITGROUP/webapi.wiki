@@ -1,6 +1,6 @@
 ## **Create Business Partner Data**
 
-Using CURL in terminal console to retrieve the Invoice data.
+Using CURL in terminal console to retrieve the Invoice data. (* If there is no data insert into the column, user may direct remove column)
 ```
 curl --header "Content-Type: application/x-www-form-urlencoded" \
 --request POST \

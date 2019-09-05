@@ -1,6 +1,6 @@
 ## **GET Official Receipt Data**
 
-Using CURL in terminal console to retrieve the Official Receipt data.
+Using CURL in terminal console to retrieve the Official Receipt data. (* If there is no data in the data column, user may direct remove the column from the get data array.)
 
 ```
 curl --header "Content-Type: application/x-www-form-urlencoded" \

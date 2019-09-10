@@ -25,3 +25,5 @@ Below is some guide line for our API:
 7. [Create Data - Business Partner](./Create-Data-Documentation---Business-Partner)
 8. [Update Data - Business Partner](./Update-Data-Documentation---Business-Partner)
 9. [Get Data - Item](./Get-Data-Documentation---Item)
+10. [Create Data - Item](./Create-Data-Documentation-Item)
+11. [Update Data - Item](./Update-Data-Documentation---Item)

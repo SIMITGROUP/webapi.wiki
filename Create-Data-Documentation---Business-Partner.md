@@ -7,7 +7,7 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 --data '
 {
 	"action": "createBpartner",
-	"module":"sales",
+	"module":"bpartner",
 	"token":"simit_5d6c867398a91-75539",
 	"uid":"admin",
 	"org":"INTEC",

@@ -9,7 +9,7 @@ Below is some guide line for our API:
 
 ## System API (Before Authenticate)
 1. [Check API Availability](./Check-API-Availability)
-2. [Login](./Login)
+2. [Login/Obtain Token](./Login-Obtain-Token)
 
 ## Retrieve Available Records
 1. [Retrieve Master Data](./Retrieve-Master-Data)

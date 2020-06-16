@@ -14,6 +14,7 @@ Below is some guide line for our API:
 ## Retrieve Available Records
 1. [Retrieve Master Data](./Retrieve-Master-Data)
 2. [Insert Transaction](./Insert-Transaction)
+3. [Get Available Stocks] (./Get-Data-Documentation-Stock-Quantity-By-Location)
 
 ## API Data Documentation
 1. [Get Data - Official Receipt](./Get-Data-Documentation---Official-Receipt)

@@ -2,7 +2,6 @@
 
 When wish to retrieve data from SIMBIZ system. Will require a token to go though the API. There are two way to retrieve token in SIMBIZ system by API as shown at below.
 1. [Login](https://github.com/SIMITGROUP/webapi/wiki/Login)
-2. [Get-Token](https://github.com/SIMITGROUP/webapi/wiki/Get-Token)
 
 After get the token. You are ready to use the token to start getting stock quantity by location.
 

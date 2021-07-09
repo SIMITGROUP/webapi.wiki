@@ -308,8 +308,8 @@ Office Receipt Line Data
 |40  |updatedby|   varchar(50)|     |Office Receipt's line last updated user|
 |41  |isprint| smallint(1) [1]|     |Office Receipt's line is allow print out in the print format? (Yes[1]/No[0])|
 |42  |isremark|    int(11)|     |Is remark? (Yes[1]/No[0])|
-|43  |inventorydebitacc_id|    |varchar(50)|     ||
-|44  |inventorycreditacc_id|  |varchar(50)|     ||
+|43  |inventorydebitacc_id|    varchar(50)|     |||
+|44  |inventorycreditacc_id|  varchar(50)|     |||
 |45  |syscalgstamt |   decimal(14,2)|       ||
 |46  |taxupdatedby|    varchar(50)|     ||
 |47  |inventorycost|   decimal(22,2)| NULL      |Office Receipt's line item's inventory cost|

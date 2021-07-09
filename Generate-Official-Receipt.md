@@ -262,3 +262,56 @@ Office Receipt Header Data
 |63  |updatedby|   varchar(50)|     |Office Receipt last updated user|
 |64  |organization_code|   varchar(10)|     |Office Receipt was created under which organization|
 |65  |branch_code| varchar(40)|     |Office Receipt was created under which branch|
+
+Office Receipt Line Data                
+|No  |Field Name  |Data Type (Size)    |Required    |Description|
+| --- | --- | --- | --- | --- |
+|1   |documentline_seq|    smallint(6)|     |Office Receipt's document line Sequence No|
+|2   |documentline_desc|   text|        |Office Receipt's Line description|
+|3   |documentline_promisedate|    date|        |Office Receipt's line promise date|
+|4   |item_code|   varchar(255)|        |Office Receipt's line item code|
+|5   |item_name|   varchar(255)|        |Office Receipt's line item name|
+|6   |quantity|    decimal(28,8)|       |Office Receipt's line item quantity|
+|7   |basequantity|    decimal(28,8)|       |Office Receipt's line item base quantity|
+|8   |uom_code|    varchar(255)|        |Office Receipt's line item UOM|
+|9   |baseuom_code|    varchar(255)|        |Office Receipt's line item base UOM|
+|10  |accounts_code|   varchar(50)| Y   |Office Receipt's line item account code|
+|11  |unitprice|   decimal(24,4)|       |Office Receipt's line item unit price|
+|12  |unitprice_local| decimal(24,4)|       |Office Receipt's line item unit price in local currency|
+|13  |discount|    varchar(255)|        |Office Receipt's line item discount percentage|
+|14  |discount_amt|    decimal(24,2)|       |Office Receipt's line item discount amount|
+|15  |amount_sub|  decimal(22,2)|       |Office Receipt's line sub amount (unitprice * quantity)|
+|16  |amount_sub_local|    decimal(22,2)|       |Office Receipt's line sub amount in local currency|
+|17  |amount_tax|  decimal(22,2)|       |Office Receipt's line tax amount|
+|18  |amount_tax_local|    decimal(22,2)|       |Office Receipt's line tax amount in local currency|
+|19  |amount_netttotal|    decimal(22,2)|       |Office Receipt's line net total (sub amount + tax amount)|
+|20  |amount_netttotal_local|  decimal(22,2)|       |Office Receipt's line net total in local currency|
+|21  |isinclusive| smallint(11)|        |Is Inclusive tax? (Yes[1]/No[0])|
+|22  |tax_name |   varchar(255)|        |Office Receipt's line tax name|
+|23  |tax_rate |   decimal(10,4)|       |Office Receipt's line tax rate|
+|24  |taxaccounts_id|  varchar(50)|     |Office Receipt's line tax account|
+|25  |msic_code|   varchar(30)|     |Office Receipt's line MSIC code|
+|26  |serialno|    text| NULL       |Office Receipt's line item's serial number|
+|27  |batchno| varchar(255)|        |Office Receipt's line item's batch number|
+|28  |lotno|   varchar(255)|        |Office Receipt's line item's lot number|
+|29  |track1_code| varchar(255)|        |Office Receipt's line track 1 code|
+|30  |track2_code| varchar(255)|        |Office Receipt's line track 2 code|
+|31  |track3_code| varchar(255)|        |Office Receipt's line track 3 code|
+|32  |track4_code| varchar(255)|        |Office Receipt's line track 4 code|
+|33  |track5_code| varchar(255)|        |Office Receipt's line track 5 code|
+|34  |customfield1|    varchar(255)|        |Office Receipt's line custom field 1|
+|35  |customfield2|    varchar(255)|        |Office Receipt's line custom field 2|
+|36  |customfield3|    varchar(255)|        |Office Receipt's line custom field 3|
+|37  |created| datetime|        |Office Receipt's line created date in the system|
+|38  |createdby|   varchar(50)|     |Office Receipt's line creator|
+|39  |updated| datetime|        |Office Receipt's line last updated date|
+|40  |updatedby|   varchar(50)|     |Office Receipt's line last updated user|
+|41  |isprint| smallint(1) [1]|     |Office Receipt's line is allow print out in the print format? (Yes[1]/No[0])|
+|42  |isremark|    int(11)|     |Is remark? (Yes[1]/No[0])|
+|43  |inventorydebitacc_id|    |varchar(50)|     ||
+|44  |inventorycreditacc_id|  |varchar(50)|     ||
+|45  |syscalgstamt |   decimal(14,2)|       ||
+|46  |taxupdatedby|    varchar(50)|     ||
+|47  |inventorycost|   decimal(22,2)| NULL      |Office Receipt's line item's inventory cost|
+|48  |othercost|   decimal(22,2)| NULL      |Office Receipt's line item's landing cost|
+|49  |hscode_code| varchar(50)|     |Office Receipt's line item's HS code|

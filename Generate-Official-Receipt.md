@@ -206,3 +206,59 @@ Office Receipt Header Data
 |7   |document_note|   text|        |Office Receipt document note|
 |8   |document_reason| varchar(255)|        |Office Receipt Void reason|
 |9   |document_glmemo| varchar(255)|        |Office Receipt document GL memo|
+|10  |accounts_code|   varchar(50)| Y   |Office Receipt Account Code|
+|11  |bpartner_no| varchar(50)|     |Office Receipt business partner number|
+|12  |bpartner_name|   varchar(255)|        |Office Receipt business partner name|
+|13  |billcontacts_name|   varchar(255)|        |Office Receipt Bill Contact Name|
+|14  |billcontacts_hp| varchar(255)|       |Office Receipt bill contact handphone number|
+|15  |billaddress_street1| varchar(255)|        |Office Receipt bill address street 1|
+|16  |billaddress_street2| varchar(255)|        |Office Receipt bill address street 2|
+|17  |billaddress_street3| varchar(255)|        |Office Receipt bill address street 3|
+|18  |billaddress_street4| varchar(255)|        |Office Receipt bill address street 4|
+|19  |billaddress_postcode|    varchar(50)|     |Office Receipt bill address postcode|
+|20  |billaddress_city|    varchar(50)|     |Office Receipt bill address city|
+|21  |billaddress_area|    varchar(50)|     |Office Receipt bill address area|
+|22  |billaddress_country| varchar(50)|     |Office Receipt bill address country|
+|23  |shipaddress_street1| varchar(255)|        |Office Receipt ship address street 1|
+|24  |shipaddress_street2| varchar(255)|       |Office Receipt ship address street 2|
+|25  |shipaddress_street3| varchar(255)|       |Office Receipt ship address street 3|
+|26  |shipaddress_street4| varchar(255)|       |Office Receipt ship address street 4|
+|27  |shipaddress_postcode|    varchar(50)|     |Office Receipt ship address postcode|
+|28  |shipaddress_city|    varchar(50)|     |Office Receipt ship address city|
+|29  |shipaddress_area|    varchar(50)|     |Office Receipt ship address area|
+|30  |shipaddress_country| varchar(50)|     |Office Receipt ship address country|
+|31  |shippinginfo|    varchar(255)|        |Office Receipt shipping info|
+|32  |shipcontacts_name|   varchar(255)|        |Office Receipt shipping contact name|
+|33  |shipcontacts_hp| varchar(50)|     |Office Receipt shipping contact handphone|
+|34  |totalamt|    decimal(22,2)|       |Office Receipt total amount|
+|35  |totalamt_local|  decimal(22,2)|       |Office Receipt total amount in local currency|
+|36  |totaltaxamt| decimal(22,2)|       |Office Receipt total tax amount|
+|37  |totaltaxamt_local|   decimal(22,2)|       |Office Receipt total tax amount in local currency|
+|38  |totalnetamt| decimal(22,2)|       |Office Receipt total net amount (amt + tax)|
+|39  |totalnetamt_local|   decimal(22,2)|       |Office Receipt total net amount in local currency|
+|40  |salesagent_name| varchar(255)|        |Office Receipt sales agent|
+|41  |terms_name|  varchar(255)|        |Office Receipt term name|
+|42  |terms_day|   int(11)|     |Office Receipt term day|
+|43  |currency_code|   varchar(255)|        |Office Receipt currency code|
+|44  |currency_rate|   decimal(14,8)| NULL      |Office Receipt currency rate|
+|45  |document_trackdate|  date [1970-01-01]|       |Office Receipt track date|
+|46  |document_tracktype|  varchar(100)|        |Office Receipt track type|
+|47  |document_trackremark|    text|        |Office Receipt track remark|
+|48  |document_trackupdated|   datetime |       |Office Receipt track last update date time|
+|49  |document_trackupdatedby| varchar(50)|     |Office Receipt track last update by|
+|50  |track1_code| varchar(255)|        |Office Receipt track 1 code|
+|51  |track2_code| varchar(255)|        |Office Receipt track 2 code|
+|52  |track3_code| varchar(255)|        |Office Receipt track 3 code|
+|53  |track4_code| varchar(255)|        |Office Receipt track 4 code|
+|54  |track5_code| varchar(255)|        |Office Receipt track 5 code|
+|55  |isprinted|   smallint(1)|     |Office Receipt is allow print out in the print format|
+|56  |isop|    smallint(1) [0]|     | |
+|57  |isimport|    smallint(1)|     | |
+|58  |filling_date|    date|        |Office Receipt filling Date|
+|59  |filingdatelastchangebyuser|  varchar(50)|     |Office Receipt filling Date last updated user|
+|60  |created| datetime|        |Office Receipt created date in the system|
+|61  |createdby|   varchar(50)|     |Office Receipt creator|
+|62  |updated| datetime|        |Office Receipt last updated date|
+|63  |updatedby|   varchar(50)|     |Office Receipt last updated user|
+|64  |organization_code|   varchar(10)|     |Office Receipt was created under which organization|
+|65  |branch_code| varchar(40)|     |Office Receipt was created under which branch|

@@ -26,3 +26,6 @@ Below is some guide line for our API:
 7. [Get Data - Item](./Get-Data-Documentation---Item)
 8. [Create Data - Item](./Create-Data-Documentation-Item)
 9. [Update Data - Item](./Update-Data-Documentation---Item)
+10. [Create Data - Official Receipt](./Create-Official-Receipt)
+11. [Create Data - Debtor Debit Note](./Create-Debtor-Debit-Note)
+12. [Create Data - Debtor Credit Note](./Create-Debtor-Credit-Note)

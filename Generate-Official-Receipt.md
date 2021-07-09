@@ -1,5 +1,6 @@
 Using CURL in terminal console to insert the Office Receipt data.(* If there is no data in the data column, user may direct remove the column from the insert data array.)
 
+```
 curl --header "Content-Type: application/x-www-form-urlencoded" \
 --request POST \
 --data '
@@ -189,3 +190,4 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 }
 ' \
 https://simbiz_system_url/simbiz/api.php
+```

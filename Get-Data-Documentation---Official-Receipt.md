@@ -407,3 +407,16 @@ The available field for retrieve Official Receipt Data
     ]
 }
 ```
+
+Office Receipt Header Data              
+|No  |Field Name  |Data Type (Size)    |Required    |Description|
+| --- | --- | --- | --- | --- |
+|1   |document_no| varchar(255)|    Y   |Office Receipt document number|
+|2   |document_refno|  varchar(255)|        |Office Receipt reference number|
+|3   |document_date|   date|        |Office Receipt document date|
+|4   |document_status| varchar(30)|     |Office Receipt document status|
+|5   |document_prepareby|  varchar(50)|     |Preparer of the document|
+|6   |document_desc|   text|        |Office Receipt description|
+|7   |document_note|   text|        |Office Receipt document note|
+|8   |document_reason| varchar(255)|        |Office Receipt Void reason|
+|9   |document_glmemo| varchar(255)|        |Office Receipt document GL memo|

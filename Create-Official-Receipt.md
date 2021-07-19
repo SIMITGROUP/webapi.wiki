@@ -262,6 +262,7 @@ Office Receipt Header Data
 | 63 | updatedby                  | varchar(50)        |          | Office Receipt last updated user                      |
 | 64 | organization_code          | varchar(10)        |          | Office Receipt was created under which organization   |
 | 65 | branch_code                | varchar(40)        |          | Office Receipt was created under which branch         |
+| 66 | process_auto_knockoff      | smallint(1)        |          | Option to procress auto knockoff with FIFO method     |
 
 Office Receipt Line Data                
 | No | Field Name               | Data Type (Size)   | Required | Description                                                                  |

@@ -31,103 +31,75 @@ The available field for retrieve Official Receipt Data
 
 | Required field for calling API       |                               |                    |          |                                                                                                                                          |
 |--------------------------------------|-------------------------------|--------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------|
-| No                                   | Field Name                    | Data Type (Size)   | Required | Description                                                                                                                              |
-| 1                                    | document_id                   | varchar(50)        | Y        | Backend ID for the official receipt (* will pick either one between document_id and document_no, document_id will be the first priority) |
-| 2                                    | document_no                   | varchar(255)       | Y        | Document Number (* will pick either one between document_id and document_no, document_id will be the first priority)                     |
-| 3                                    | bpartner_id                   | varchar(50)        |          | Business Partner ID                                                                                                                      |
-| 4                                    | bpartner_no                   | varchar(50)        |          | Business Partner No                                                                                                                      |
-| 5                                    | date_from                     | date               |          | Official Receipt date from (document_date)                                                                                               |
-| 6                                    | date_to                       | date               |          | Offiical Receipt date to (document_date)                                                                                                 |
-|                                      |                               |                    |          |                                                                                                                                          |
-| Official Receipt Header Data         |                               |                    |          |                                                                                                                                          |
-| No                                   | Field Name                    | Data Type (Size)   | Required | Description                                                                                                                              |
-| 1                                    | Document No                   | varchar(255)       |          | Official Receipt's document number                                                                                                       |
-| 2                                    | Document Type                 | varchar(10)        |          | IN : PV,ARCN; OUT : OR,APDN,CB                                                                                                           |
-| 3                                    | Document Reference No         | varchar(255)       |          | Official Receipt's reference number                                                                                                      |
-| 4                                    | Document Date                 | date               |          | Official Receipt's document date                                                                                                         |
-| 5                                    | Document Status               | varchar(30)        |          | D : Draft; CO : Confirm;                                                                                                                 |
-| 6                                    | Document PreparedBy           | varchar(50)        |          | Official Receipt's prepare user                                                                                                          |
-| 7                                    | Document Description          | text               |          | Official Receipt's description                                                                                                           |
-| 8                                    | Document Note                 | text               |          | Official Receipt's Note                                                                                                                  |
-| 9                                    | Document Reason               | varchar(255)       |          | Official Receipt's void reason                                                                                                           |
-| 10                                   | Document GLMemo               | varchar(255)       |          | Official Receipt's GL Memo                                                                                                               |
-| 11                                   | Cheque No                     | varchar(255)       |          | Official Receipt's cheque number                                                                                                         |
-| 12                                   | Payment Method                | varchar(50) []     |          | Official Receipt's payment method                                                                                                        |
-| 13                                   | Cheque Collected Date         | date               |          | Official Receipt's cheque collected date                                                                                                 |
-| 14                                   | BPartner Name                 | varchar(50)        |          | Official Receipt's business partner name                                                                                                 |
-| 15                                   | Payee Type                    | varchar(50)        |          | Business Partner (bpartner) or others (others)                                                                                           |
-| 16                                   | Paid From To                  | varchar(255)       |          | Paid to customer name (others)                                                                                                           |
-| 17                                   | Accounts ID                   | varchar(50)        |          | Official Receipt's account ID                                                                                                            |
-| 18                                   | Accounts Code                 | varchar(50)        |          | Official Receipt's account code                                                                                                          |
-| 19                                   | Accounts Name                 | varchar(200)       |          | Official Receipt's account name                                                                                                          |
-| 20                                   | Bill Contacts Name            | varchar(255)       |          | Official Receipt's bill contact name                                                                                                     |
-| 21                                   | Bill Contacts HP              | varchar(255)       |          | Official Receipt's bill contact handphone number                                                                                         |
-| 22                                   | Bill Address                  |                    |          | Combination of all the bill contact address data                                                                                         |
-| 23                                   | Ship Address                  |                    |          | Combination of all the ship contact address data                                                                                         |
-| 24                                   | Ship Contacts Name            | varchar(255)       |          | Official Receipt's shipping contact name                                                                                                 |
-| 25                                   | Ship Contacts HP              | varchar(255)       |          | Official Receipt's shipping contact handphone number                                                                                     |
-| 26                                   | Total Amount                  | decimal(22,2)      |          | Official Receipt's total amount                                                                                                          |
-| 27                                   | Total Amount Local            | decimal(22,2)      |          | Official Receipt's total amount in local currency                                                                                        |
-| 28                                   | Total Tax Amount              | decimal(22,2)      |          | Official Receipt's total tax amount                                                                                                      |
-| 29                                   | Total Tax Amount Local        | decimal(22,2)      |          | Official Receipt's total tax amount in local currency                                                                                    |
-| 30                                   | Total Nett Amount             | decimal(22,2)      |          | Official Receipt's total net amount (total amount + tax amount)                                                                          |
-| 31                                   | Total Nett Amount Local       | decimal(22,2)      |          | Official Receipt's total net amount in local currency                                                                                    |
-| 32                                   | Sales Agent                   | varchar(255)       |          | Official Receipt's sales agent                                                                                                           |
-| 33                                   | Currency Code                 | varchar(255)       |          | Official Receipt's currency code                                                                                                         |
-| 34                                   | Currency Rate                 | decimal(14,8)      |          | Official Receipt's currency rate                                                                                                         |
-| 35                                   | Track1                        | varchar(50)        |          | Official Receipt's Track 1 ID                                                                                                            |
-| 36                                   | Track1 Value                  | varchar(200)       |          | Official Receipt's Track 1 Name                                                                                                          |
-| 37                                   | Track2                        | varchar(50)        |          | Official Receipt's Track 2 ID                                                                                                            |
-| 38                                   | Track2 Value                  | varchar(200)       |          | Official Receipt's Track 2 Name                                                                                                          |
-| 39                                   | Track3                        | varchar(50)        |          | Official Receipt's Track 3 ID                                                                                                            |
-| 40                                   | Track3 Value                  | varchar(200)       |          | Official Receipt's Track 3 Name                                                                                                          |
-| 41                                   | Track4                        | varchar(50)        |          | Official Receipt's Track 4 ID                                                                                                            |
-| 42                                   | Track4 Value                  | varchar(200)       |          | Official Receipt's Track 4 Name                                                                                                          |
-| 43                                   | Track5                        | varchar(50)        |          | Official Receipt's Track 5 ID                                                                                                            |
-| 44                                   | Track5 Value                  | varchar(200)       |          | Official Receipt's Track 5 Name                                                                                                          |
-| 45                                   | Draw ID                       | varchar(50)        |          | Signature ID                                                                                                                             |
-| 46                                   | Track Date                    | date               |          | Official Receipt's track date                                                                                                            |
-| 47                                   | Track Type                    | varchar(100)       |          | Official Receipt's track type                                                                                                            |
-| 48                                   | Track Remark                  | text               |          | Official Receipt's track remark                                                                                                          |
-| 49                                   | Track Updated                 | datetime NULL      |          | Official Receipt's track last updated date                                                                                               |
-| 50                                   | Track Updated_By              | varchar(50)        |          | Official Receipt's track last updated user                                                                                               |
-| 51                                   | Is Print                      | int(11)            |          | Official Receipt's is allow print out in the print format (yes[1]/no[0])                                                                 |
-| 52                                   | Is OP                         | smallint(1)        |          |                                                                                                                                          |
-| 53                                   | Is Deposit                    | int(11)            |          |                                                                                                                                          |
-| 54                                   | Is Refund                     | int(11)            |          |                                                                                                                                          |
-| 55                                   | Is Knock_Off                  | smallint(1) [0]    |          | Is the document knock off (yes[1]/no[0])                                                                                                 |
-| 56                                   | Knock Off ID                  | varchar(50) NULL   |          | Knock off ID (if any)                                                                                                                    |
-| 57                                   | Revision From                 | varchar(50)        |          |                                                                                                                                          |
-| 58                                   | From Opportunity              | varchar(50)        |          | The official receipt is from which opportunity                                                                                           |
-| 59                                   | From Invoice                  | varchar(50)        |          | Official Receipt's generate from invoice                                                                                                 |
-| 60                                   | Duty Daily Rate               | decimal(12,4)      |          |                                                                                                                                          |
-| 61                                   | Filling Date                  | date               |          | Official Receipt's filling Date                                                                                                          |
-| 62                                   | Filling Date Last Change      | varchar(50)        |          | Official Receipt's filling Date last updated user                                                                                        |
-| 63                                   | Created                       | datetime           |          | Official Receipt's created date in the system                                                                                            |
-| 64                                   | Created By                    | varchar(50)        |          | Official Receipt's creator                                                                                                               |
-| 65                                   | Updated                       | datetime           |          | Official Receipt's last updated date                                                                                                     |
-| 66                                   | Updated By                    | varchar(50)        |          | Official Receipt's last updated user                                                                                                     |
-| 67                                   | Organization                  | int(11)            |          | Official Receipt was created under which organization                                                                                    |
-| 68                                   | Branch                        | int(11)            |          | Official Receipt was created under which branch                                                                                          |
-| 69                                   | isautoexchangegainloss        | smallint(1)        |          | is the document using auto exchange gain loss? (yes[1]/no[0])                                                                            |
-| 70                                   | Exchange Gain Loss Account ID | varchar(50)        |          | Auto exchange gain loss account ID                                                                                                       |
-| 71                                   | Exchange Gain Loss Tax ID     | varchar(50)        |          | Auto exchange gain loss tax ID                                                                                                           |
-| 72                                   | BPartner Debtor Account       | varchar(50)        |          | Business Partner's debtor account                                                                                                        |
-| 73                                   | Rounding Account ID           | varchar(50)        |          | Official Receipt's rounding account ID                                                                                                   |
-| 74                                   | Rounding Amount               | decimal(22,2)      |          | Official Receipt's rounding amount                                                                                                       |
-| 75                                   | Is Show All Tax               | smallint(1) NULL   |          |                                                                                                                                          |
-| 76                                   | Document Tracking Sent Date   | date               |          | Official Receipt's document tracking's sent date                                                                                         |
-| 77                                   | Document Tracking Type        | varchar(60)        |          | Official Receipt's document tracking type                                                                                                |
-| 78                                   | Document Tracking Remark      | text               |          | Official Receipt's document tracking remoark                                                                                             |
-| 79                                   | Document Tracking Updated     | datetime           |          | Official Receipt's document tracking last update date time                                                                               |
-| 80                                   | Document Tracking Updated By  | varchar(50)        |          | Official Receipt's document tracking last update by                                                                                      |
-| 81                                   | Table No                      | varchar(10)        |          | Customer's table number (POS)                                                                                                            |
-| 82                                   | From Branch                   | int(11)            |          |                                                                                                                                          |
-| 83                                   | Discount                      | varchar(100)       |          | Official Receipt's discount rate                                                                                                         |
-| 84                                   | Overall Discount              | decimal(22,2)      |          | Official Receipt's overall discount                                                                                                      |
-| 85                                   | Bounce Cheque JE ID           | varchar(100)       |          | Official Receipt's bounce cheque JE's document ID                                                                                        |
-| 86                                   | Discount Accounts ID          | varchar(50)        |          | Official Receipt's discount account ID                                                                                                   |
-|                                      |                               |                    |          |                                                                                                                                          |
+| No | Field Name                 | Data Type (Size)   | Required | Description                                           |
+|----|----------------------------|--------------------|----------|-------------------------------------------------------|
+|  1 | document_no                | varchar(255)       | Y        | Office Receipt document number                        |
+|  2 | document_refno             | varchar(255)       |          | Office Receipt reference number                       |
+|  3 | document_date              | date               |          | Office Receipt document date                          |
+|  4 | document_status            | varchar(30)        |          | Office Receipt document status                        |
+|  5 | document_prepareby         | varchar(50)        |          | Preparer of the document                              |
+|  6 | document_desc              | text               |          | Office Receipt description                            |
+|  7 | document_note              | text               |          | Office Receipt document note                          |
+|  8 | document_reason            | varchar(255)       |          | Office Receipt Void reason                            |
+|  9 | document_glmemo            | varchar(255)       |          | Office Receipt document GL memo                       |
+| 10 | accounts_code              | varchar(50)        | Y        | Office Receipt Account Code                           |
+| 11 | bpartner_no                | varchar(50)        |          | Office Receipt business partner number                |
+| 12 | bpartner_name              | varchar(255)       |          | Office Receipt business partner name                  |
+| 13 | billcontacts_name          | varchar(255)       |          | Office Receipt Bill Contact Name                      |
+| 14 | billcontacts_hp            | varchar(255)       |          | Office Receipt bill contact handphone number          |
+| 15 | billaddress_street1        | varchar(255)       |          | Office Receipt bill address street 1                  |
+| 16 | billaddress_street2        | varchar(255)       |          | Office Receipt bill address street 2                  |
+| 17 | billaddress_street3        | varchar(255)       |          | Office Receipt bill address street 3                  |
+| 18 | billaddress_street4        | varchar(255)       |          | Office Receipt bill address street 4                  |
+| 19 | billaddress_postcode       | varchar(50)        |          | Office Receipt bill address postcode                  |
+| 20 | billaddress_city           | varchar(50)        |          | Office Receipt bill address city                      |
+| 21 | billaddress_area           | varchar(50)        |          | Office Receipt bill address area                      |
+| 22 | billaddress_country        | varchar(50)        |          | Office Receipt bill address country                   |
+| 23 | shipaddress_street1        | varchar(255)       |          | Office Receipt ship address street 1                  |
+| 24 | shipaddress_street2        | varchar(255)       |          | Office Receipt ship address street 2                  |
+| 25 | shipaddress_street3        | varchar(255)       |          | Office Receipt ship address street 3                  |
+| 26 | shipaddress_street4        | varchar(255)       |          | Office Receipt ship address street 4                  |
+| 27 | shipaddress_postcode       | varchar(50)        |          | Office Receipt ship address postcode                  |
+| 28 | shipaddress_city           | varchar(50)        |          | Office Receipt ship address city                      |
+| 29 | shipaddress_area           | varchar(50)        |          | Office Receipt ship address area                      |
+| 30 | shipaddress_country        | varchar(50)        |          | Office Receipt ship address country                   |
+| 31 | shippinginfo               | varchar(255)       |          | Office Receipt shipping info                          |
+| 32 | shipcontacts_name          | varchar(255)       |          | Office Receipt shipping contact name                  |
+| 33 | shipcontacts_hp            | varchar(50)        |          | Office Receipt shipping contact handphone             |
+| 34 | totalamt                   | decimal(22,2)      |          | Office Receipt total amount                           |
+| 35 | totalamt_local             | decimal(22,2)      |          | Office Receipt total amount in local currency         |
+| 36 | totaltaxamt                | decimal(22,2)      |          | Office Receipt total tax amount                       |
+| 37 | totaltaxamt_local          | decimal(22,2)      |          | Office Receipt total tax amount in local currency     |
+| 38 | totalnetamt                | decimal(22,2)      |          | Office Receipt total net amount (amt + tax)           |
+| 39 | totalnetamt_local          | decimal(22,2)      |          | Office Receipt total net amount in local currency     |
+| 40 | salesagent_name            | varchar(255)       |          | Office Receipt sales agent                            |
+| 41 | terms_name                 | varchar(255)       |          | Office Receipt term name                              |
+| 42 | terms_day                  | int(11)            |          | Office Receipt term day                               |
+| 43 | currency_code              | varchar(255)       |          | Office Receipt currency code                          |
+| 44 | currency_rate              | decimal(14,8) NULL |          | Office Receipt currency rate                          |
+| 45 | document_trackdate         | date [1970-01-01]  |          | Office Receipt track date                             |
+| 46 | document_tracktype         | varchar(100)       |          | Office Receipt track type                             |
+| 47 | document_trackremark       | text               |          | Office Receipt track remark                           |
+| 48 | document_trackupdated      | datetime           |          | Office Receipt track last update date time            |
+| 49 | document_trackupdatedby    | varchar(50)        |          | Office Receipt track last update by                   |
+| 50 | track1_code                | varchar(255)       |          | Office Receipt track 1 code                           |
+| 51 | track2_code                | varchar(255)       |          | Office Receipt track 2 code                           |
+| 52 | track3_code                | varchar(255)       |          | Office Receipt track 3 code                           |
+| 53 | track4_code                | varchar(255)       |          | Office Receipt track 4 code                           |
+| 54 | track5_code                | varchar(255)       |          | Office Receipt track 5 code                           |
+| 55 | isprinted                  | smallint(1)        |          | Office Receipt is allow print out in the print format |
+| 56 | isop                       | smallint(1) [0]    |          |                                                       |
+| 57 | isimport                   | smallint(1)        |          |                                                       |
+| 58 | filling_date               | date               |          | Office Receipt filling Date                           |
+| 59 | filingdatelastchangebyuser | varchar(50)        |          | Office Receipt filling Date last updated user         |
+| 60 | created                    | datetime           |          | Office Receipt created date in the system             |
+| 61 | createdby                  | varchar(50)        |          | Office Receipt creator                                |
+| 62 | updated                    | datetime           |          | Office Receipt last updated date                      |
+| 63 | updatedby                  | varchar(50)        |          | Office Receipt last updated user                      |
+| 64 | organization_code          | varchar(10)        |          | Office Receipt was created under which organization   |
+| 65 | branch_code                | varchar(40)        |          | Office Receipt was created under which branch         |
+| 66 | process_auto_knockoff      | smallint(1)        |          | Option to procress auto knockoff with FIFO method     |
+
 | Official Receipt line data           |                               |                    |          |                                                                                                                                          |
 | No                                   | Field Name                    | Data Type (Size)   | Required | Description                                                                                                                              |
 | 1                                    | DocumentLine ID               | varchar(50)        | Y        | Official Receipt's document line ID                                                                                                      |

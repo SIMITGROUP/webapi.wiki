@@ -13,7 +13,7 @@ Below is some guide line for our API:
 
 ## Retrieve Available Records
 1. [Retrieve Master Data](./Retrieve-Master-Data)
-2. [Insert Transaction](./Insert-Transaction)
+2. [Insert Transaction](./Insert-Transaction)https://github.com/SIMITGROUP/webapi/wiki/_new
 3. [Get Available Stocks](./Get-Data-Documentation-Stock-Quantity-By-Location)
 
 ## API Data Documentation
@@ -27,7 +27,7 @@ Below is some guide line for our API:
 8. [Get Data - Item](./Get-Data-Documentation---Item)
 9. [Create Data - Item](./Create-Data-Documentation-Item)
 10. [Update Data - Item](./Update-Data-Documentation---Item)
-11.[Get Data - Debtor Debit Note](./Get-Debtor-Debit-Note-Data)
+11. [Get Data - Debtor Debit Note](./Get-Debtor-Debit-Note-Data)
 12. [Create Data - Debtor Debit Note](./Create-Debtor-Debit-Note)
 13. [Get Data - Debtor Credit Note](./Get-Debtor-Credit-Note-Data)
 14. [Create Data - Debtor Credit Note](./Create-Debtor-Credit-Note)

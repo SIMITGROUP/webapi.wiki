@@ -29,8 +29,7 @@ https://simbiz_system_url/simbiz/api.php
 
 The available field for retrieve Official Receipt Data
 
-| Required field for calling API       |                               |                    |          |                                                                                                                                          |
-|--------------------------------------|-------------------------------|--------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------|
+Required field for calling API                                                                                                                                       
 | No | Field Name                 | Data Type (Size)   | Required | Description                                           |
 |----|----------------------------|--------------------|----------|-------------------------------------------------------|
 |  1 | document_no                | varchar(255)       | Y        | Office Receipt document number                        |
@@ -100,7 +99,7 @@ The available field for retrieve Official Receipt Data
 | 65 | branch_code                | varchar(40)        |          | Office Receipt was created under which branch         |
 | 66 | process_auto_knockoff      | smallint(1)        |          | Option to procress auto knockoff with FIFO method     |
 
-| Official Receipt line data           |                               |                    |          |                                                                                                                                          |
+Official Receipt line data
 | No                                   | Field Name                    | Data Type (Size)   | Required | Description                                                                                                                              |
 | 1                                    | DocumentLine ID               | varchar(50)        | Y        | Official Receipt's document line ID                                                                                                      |
 | 2                                    | Documentline Seq              | smallint(6)        |          | Official Receipt's document line sequence number                                                                                         |

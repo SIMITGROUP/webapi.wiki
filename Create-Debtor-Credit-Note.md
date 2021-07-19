@@ -262,6 +262,7 @@ Debtor Credit Note Header Data
 | 63 | updatedby                  | varchar(50)        |          | Debtor Credit Note last updated user                      |
 | 64 | organization_code          | varchar(10)        |          | Debtor Credit Note was created under which organization   |
 | 65 | branch_code                | varchar(40)        |          | Debtor Credit Note was created under which branch         |
+| 66 | process_auto_knockoff      | smallint(1)        |          | Option to procress auto knockoff with FIFO method         |
 
 Debtor Credit Note Line Data
 | No | Field Name               | Data Type (Size)   | Required | Description                                                                      |

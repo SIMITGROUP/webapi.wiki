@@ -29,8 +29,6 @@ https://simbiz_system_url/simbiz/api.php
 
 The available field for retrieve Official Receipt Data
 
-| Required field for calling API       |                               |                    |          |                                                                                                                                          |
-|--------------------------------------|-------------------------------|--------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------|
 | No | Field Name                 | Data Type (Size)   | Required | Description                                           |
 |----|----------------------------|--------------------|----------|-------------------------------------------------------|
 |  1 | document_no                | varchar(255)       | Y        | Office Receipt document number                        |
@@ -100,108 +98,59 @@ The available field for retrieve Official Receipt Data
 | 65 | branch_code                | varchar(40)        |          | Office Receipt was created under which branch         |
 | 66 | process_auto_knockoff      | smallint(1)        |          | Option to procress auto knockoff with FIFO method     |
 
-| Official Receipt line data           |                               |                    |          |                                                                                                                                          |
-| No                                   | Field Name                    | Data Type (Size)   | Required | Description                                                                                                                              |
-| 1                                    | DocumentLine ID               | varchar(50)        | Y        | Official Receipt's document line ID                                                                                                      |
-| 2                                    | Documentline Seq              | smallint(6)        |          | Official Receipt's document line sequence number                                                                                         |
-| 3                                    | Description                   | text               |          | Official Receipt's document line description                                                                                             |
-| 4                                    | Credit Reason                 | text               |          |                                                                                                                                          |
-| 5                                    | Item Id                       | varchar(50)        |          | document line item ID                                                                                                                    |
-| 6                                    | Item Code                     | varchar(255)       |          | document line item code                                                                                                                  |
-| 7                                    | Item Name                     | varchar(255)       |          | document line item name                                                                                                                  |
-| 8                                    | Quantity                      | decimal(28,8)      |          | document line item quantity                                                                                                              |
-| 9                                    | Base Quantity                 | decimal(28,8)      |          | document line item base quantity                                                                                                         |
-| 10                                   | Unit Price                    | decimal(24,4)      |          | document line item unit price                                                                                                            |
-| 11                                   | Unit Price Local              | decimal(24,4)      |          | document line item unit price in local currency                                                                                          |
-| 12                                   | Discount                      | varchar(255)       |          | document line item discount rate                                                                                                         |
-| 13                                   | Discount Amount               | decimal(24,2)      |          | document line item discount amount                                                                                                       |
-| 14                                   | Amount Sub                    | decimal(22,2)      |          | document line sub amount                                                                                                                 |
-| 15                                   | Amount Sub Local              | decimal(22,2)      |          | document line sub amount in local currency                                                                                               |
-| 16                                   | Amount Tax                    | decimal(22,2)      |          | document line tax amount                                                                                                                 |
-| 17                                   | Amount Tax Local              | decimal(22,2)      |          | document line tax amount in local currency                                                                                               |
-| 18                                   | Amount Netttotal              | decimal(22,2)      |          | document line net total amount                                                                                                           |
-| 19                                   | Amount Netttotal Local        | decimal(22,2)      |          | document line net total amount in local currency                                                                                         |
-| 20                                   | Is Inclusive                  | int(1)             |          | is the item inclusive tax (yes[1]/no[0])                                                                                                 |
-| 21                                   | Tax ID                        | varchar(50)        |          | document line item tax ID                                                                                                                |
-| 22                                   | Tax Name                      | varchar(255)       |          | document line item tax name                                                                                                              |
-| 23                                   | Tax Rate                      | decimal(10,4)      |          | document line item tax rate                                                                                                              |
-| 24                                   | Tax Acc ID                    | varchar(50)        |          | document line item tax account Id                                                                                                        |
-| 25                                   | Tax Acc Code                  | varchar(100)       |          | document line item tax code                                                                                                              |
-| 26                                   | Tax Acc Name                  | varchar(50)        |          | document line item tax name                                                                                                              |
-| 27                                   | Msic ID                       | varchar(50)        |          | document line item MSIC ID                                                                                                               |
-| 28                                   | Msic Code                     | varchar(30)        |          | document line item MSIC code                                                                                                             |
-| 29                                   | Serial No                     | text               |          | document line item serial number                                                                                                         |
-| 30                                   | Batch No                      | varchar(255)       |          | document line item batch number                                                                                                          |
-| 31                                   | Lot No                        | varchar(255)       |          | document line item lot number                                                                                                            |
-| 32                                   | Location ID                   | varchar(50)        |          | document line item location ID                                                                                                           |
-| 33                                   | Acc ID                        | varchar(50) [0]    |          | document line item account ID                                                                                                            |
-| 34                                   | Acc Code                      | varchar(100)       |          | document line item account code                                                                                                          |
-| 35                                   | Acc Name                      | varchar(50)        |          | document line item account name                                                                                                          |
-| 36                                   | Bpartner ID                   | varchar(50) [0]    |          | document line business partner ID                                                                                                        |
-| 37                                   | Track1                        | varchar(50)        |          | document line track 1                                                                                                                    |
-| 38                                   | Track2                        | varchar(50)        |          | document line track 2                                                                                                                    |
-| 39                                   | Track3                        | varchar(50)        |          | document line track 3                                                                                                                    |
-| 40                                   | Track4                        | varchar(50)        |          | document line track 4                                                                                                                    |
-| 41                                   | Track5                        | varchar(50)        |          | document line track 5                                                                                                                    |
-| 42                                   | Customfield1                  | varchar(255)       |          | document line custom field 1                                                                                                             |
-| 43                                   | Customfield2                  | varchar(255)       |          | document line custom field 2                                                                                                             |
-| 44                                   | Customfield3                  | varchar(255)       |          | document line custom field 3                                                                                                             |
-| 45                                   | Created                       | datetime           |          | document line created date in the system                                                                                                 |
-| 46                                   | Created By                    | varchar(50)        |          | document line creator                                                                                                                    |
-| 47                                   | Updated                       | datetime           |          | document line last updated date                                                                                                          |
-| 48                                   | Updated By                    | varchar(50)        |          | document line last updated user                                                                                                          |
-| 49                                   | Invoice ID                    | varchar(50)        |          | document line from invoice ID                                                                                                            |
-| 50                                   | Order ID                      | varchar(50)        |          | document line from order ID                                                                                                              |
-| 51                                   | BpartnerAccounts ID           | varchar(50)        |          | document line business partner account ID                                                                                                |
-| 52                                   | Product ID                    | varchar(50)        |          | document line product ID                                                                                                                 |
-| 53                                   | Trans ID                      | varchar(50)        |          | document line transaction ID                                                                                                             |
-| 54                                   | RejectInvoiceline ID          | varchar(50)        |          | Rejected Invoice line ID                                                                                                                 |
-| 55                                   | RejectOrderline ID            | varchar(50)        |          | Rejected Order line ID                                                                                                                   |
-| 56                                   | HeadPaymentLine ID            | varchar(50)        |          | Rejected payment line ID                                                                                                                 |
-| 57                                   | Invoice NO                    | varchar(50)        |          | document line invoice number                                                                                                             |
-| 58                                   | From Oppo Doc Line            | varchar(50)        |          | document line from opening ID                                                                                                            |
-| 59                                   | Remark                        | int(11)            |          | document line remark                                                                                                                     |
-| 60                                   | Syscalgstamt                  | decimal(22,2)      |          | System calculate's GST amount                                                                                                            |
-| 61                                   | From Order ID                 | varchar(255)       |          | document line from order ID                                                                                                              |
-| 62                                   | From Order Line ID            | varchar(255)       |          | document line from order line ID                                                                                                         |
-| 63                                   | Taxable Amount                | decimal(22,2)      |          | document line taxable amount                                                                                                             |
-| 64                                   | Tax Updated By                | varchar(50)        |          | document line tax last update by                                                                                                         |
-| 65                                   | Inventory Debit Acc ID        | varchar(50)        |          | document line inventory debit account ID                                                                                                 |
-| 66                                   | Inventory Credit Acc ID       | varchar(50)        |          | document line inventory credit account ID                                                                                                |
-| 67                                   | Inventory Cost                | decimal(14,2) NULL |          | document line inventory cost                                                                                                             |
-| 68                                   | From Staff Claim ID           | varchar(50)        |          | document line generate from which staff claim ID                                                                                         |
-| 69                                   | From Staff Claim Line ID      | varchar(50)        |          | document line generate from which staff claim line ID                                                                                    |
-| 70                                   | From Branch ID                | int(11)            |          | document line generate from which branch                                                                                                 |
-| 71                                   | HS Code ID                    | varchar(50)        |          | document line item HS code ID                                                                                                            |
-| 72                                   | HS Code Code                  | varchar(50)        |          | document line item HS code Code                                                                                                          |
-| 73                                   | Promotion ID                  | varchar(50)        |          | document line promotion ID (POS)                                                                                                         |
-| 74                                   | Is Promotion Line             | smallint(1)        |          | is the document line for promotion? (yes[1]/no[0]) (POS)                                                                                 |
-|                                      |                               |                    |          |                                                                                                                                          |
-| Official Receipt line knock off data |                               |                    |          |                                                                                                                                          |
-| No                                   | Field Name                    | Data Type (Size)   | Required | Description                                                                                                                              |
-| 1                                    | Paymentline Knockoff ID       | varchar(255)       |          | Payment Knockoff document ID                                                                                                             |
-| 2                                    | Paymentline ID                | varchar(255)       |          | Knock off to payment's line ID                                                                                                           |
-| 3                                    | Knock Doc Type                | varchar(255)       |          | Knock off to which document type                                                                                                         |
-| 4                                    | Knock Doc ID                  | varchar(255)       |          | Knock off to which document ID                                                                                                           |
-| 5                                    | Knock Doc No                  | varchar(50)        |          | Knock off to which document Number                                                                                                       |
-| 6                                    | Knock Amt                     | decimal(14,2)      |          | Knock off's amount                                                                                                                       |
-| 7                                    | Knock Amt Local               | decimal(14,2)      |          | Knock off's amount in local currency                                                                                                     |
-| 8                                    | Description                   | text               |          | Knock offs' description                                                                                                                  |
-| 9                                    | Created                       | datetime           |          | Knock off's created date in the system                                                                                                   |
-| 10                                   | Created By                    | varchar(255)       |          | Knock off's creator                                                                                                                      |
-| 11                                   | Updated                       | datetime           |          | Knock off's last updated date                                                                                                            |
-| 12                                   | Updated By                    | varchar(255)       |          | Knock off's last updated user                                                                                                            |
-| 13                                   | Exchange Gain Loss Amount     | decimal(22,2)      |          | Knock off's exchange gain loss amount                                                                                                    |
-| 14                                   | Track1                        | varchar(50) NULL   |          | Knock off's Track 1 ID                                                                                                                   |
-| 15                                   | Track1 Value                  | varchar(200)       |          | Knock off's Track 1 Name                                                                                                                 |
-| 16                                   | Track2                        | varchar(50) NULL   |          | Knock off's Track 2 ID                                                                                                                   |
-| 17                                   | Track2 Value                  | varchar(200)       |          | Knock off's Track 2 Name                                                                                                                 |
-| 18                                   | Track3                        | varchar(50) NULL   |          | Knock off's Track 3 ID                                                                                                                   |
-| 19                                   | Track3 Value                  | varchar(200)       |          | Knock off's Track 3 Name                                                                                                                 |
-| 20                                   | Track4                        | varchar(50) NULL   |          | Knock off's Track 4 ID                                                                                                                   |
-| 21                                   | Track4 Value                  | varchar(200)       |          | Knock off's Track 4 Name                                                                                                                 |
-| 22                                   | Track5                        | varchar(50) NULL   |          | Knock off's Track 5 ID                                                                                                                   |
-| 23                                   | Track5 Value                  | varchar(200)       |          | Knock off's Track 5 Name                                                                                                                 |
+Office Receipt Line Data
+| No | Field Name               | Data Type (Size)   | Required | Description                                                                  |
+|----|--------------------------|--------------------|----------|------------------------------------------------------------------------------|
+|  1 | documentline_seq         | smallint(6)        |          | Office Receipt's document line Sequence No                                   |
+|  2 | documentline_desc        | text               |          | Office Receipt's Line description                                            |
+|  3 | documentline_promisedate | date               |          | Office Receipt's line promise date                                           |
+|  4 | item_code                | varchar(255)       |          | Office Receipt's line item code                                              |
+|  5 | item_name                | varchar(255)       |          | Office Receipt's line item name                                              |
+|  6 | quantity                 | decimal(28,8)      |          | Office Receipt's line item quantity                                          |
+|  7 | basequantity             | decimal(28,8)      |          | Office Receipt's line item base quantity                                     |
+|  8 | uom_code                 | varchar(255)       |          | Office Receipt's line item UOM                                               |
+|  9 | baseuom_code             | varchar(255)       |          | Office Receipt's line item base UOM                                          |
+| 10 | accounts_code            | varchar(50)        | Y        | Office Receipt's line item account code                                      |
+| 11 | unitprice                | decimal(24,4)      |          | Office Receipt's line item unit price                                        |
+| 12 | unitprice_local          | decimal(24,4)      |          | Office Receipt's line item unit price in local currency                      |
+| 13 | discount                 | varchar(255)       |          | Office Receipt's line item discount percentage                               |
+| 14 | discount_amt             | decimal(24,2)      |          | Office Receipt's line item discount amount                                   |
+| 15 | amount_sub               | decimal(22,2)      |          | Office Receipt's line sub amount (unitprice * quantity)                      |
+| 16 | amount_sub_local         | decimal(22,2)      |          | Office Receipt's line sub amount in local currency                           |
+| 17 | amount_tax               | decimal(22,2)      |          | Office Receipt's line tax amount                                             |
+| 18 | amount_tax_local         | decimal(22,2)      |          | Office Receipt's line tax amount in local currency                           |
+| 19 | amount_netttotal         | decimal(22,2)      |          | Office Receipt's line net total (sub amount + tax amount)                    |
+| 20 | amount_netttotal_local   | decimal(22,2)      |          | Office Receipt's line net total in local currency                            |
+| 21 | isinclusive              | smallint(11)       |          | Is Inclusive tax? (Yes[1]/No[0])                                             |
+| 22 | tax_name                 | varchar(255)       |          | Office Receipt's line tax name                                               |
+| 23 | tax_rate                 | decimal(10,4)      |          | Office Receipt's line tax rate                                               |
+| 24 | taxaccounts_id           | varchar(50)        |          | Office Receipt's line tax account                                            |
+| 25 | msic_code                | varchar(30)        |          | Office Receipt's line MSIC code                                              |
+| 26 | serialno                 | text NULL          |          | Office Receipt's line item's serial number                                   |
+| 27 | batchno                  | varchar(255)       |          | Office Receipt's line item's batch number                                    |
+| 28 | lotno                    | varchar(255)       |          | Office Receipt's line item's lot number                                      |
+| 29 | track1_code              | varchar(255)       |          | Office Receipt's line track 1 code                                           |
+| 30 | track2_code              | varchar(255)       |          | Office Receipt's line track 2 code                                           |
+| 31 | track3_code              | varchar(255)       |          | Office Receipt's line track 3 code                                           |
+| 32 | track4_code              | varchar(255)       |          | Office Receipt's line track 4 code                                           |
+| 33 | track5_code              | varchar(255)       |          | Office Receipt's line track 5 code                                           |
+| 34 | customfield1             | varchar(255)       |          | Office Receipt's line custom field 1                                         |
+| 35 | customfield2             | varchar(255)       |          | Office Receipt's line custom field 2                                         |
+| 36 | customfield3             | varchar(255)       |          | Office Receipt's line custom field 3                                         |
+| 37 | created                  | datetime           |          | Office Receipt's line created date in the system                             |
+| 38 | createdby                | varchar(50)        |          | Office Receipt's line creator                                                |
+| 39 | updated                  | datetime           |          | Office Receipt's line last updated date                                      |
+| 40 | updatedby                | varchar(50)        |          | Office Receipt's line last updated user                                      |
+| 41 | isprint                  | smallint(1) [1]    |          | Office Receipt's line is allow print out in the print format? (Yes[1]/No[0]) |
+| 42 | isremark                 | int(11)            |          | Is remark? (Yes[1]/No[0])                                                    |
+| 43 | inventorydebitacc_id     | varchar(50)        |          |                                                                              |
+| 44 | inventorycreditacc_id    | varchar(50)        |          |                                                                              |
+| 45 | syscalgstamt             | decimal(14,2)      |          |                                                                              |
+| 46 | taxupdatedby             | varchar(50)        |          |                                                                              |
+| 47 | inventorycost            | decimal(22,2) NULL |          | Office Receipt's line item's inventory cost                                  |
+| 48 | othercost                | decimal(22,2) NULL |          | Office Receipt's line item's landing cost                                    |
+| 49 | hscode_code              | varchar(50)        |          | Office Receipt's line item's HS code                                         |
+
 ### **Sample Data**
 ```
 "status": "OK",

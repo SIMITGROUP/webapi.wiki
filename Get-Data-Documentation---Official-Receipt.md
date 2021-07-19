@@ -100,6 +100,7 @@ Required field for calling API
 | 66 | process_auto_knockoff      | smallint(1)        |          | Option to procress auto knockoff with FIFO method     |
 
 Official Receipt line data
+
 | No                                   | Field Name                    | Data Type (Size)   | Required | Description                                                                                                                              |
 | 1                                    | DocumentLine ID               | varchar(50)        | Y        | Official Receipt's document line ID                                                                                                      |
 | 2                                    | Documentline Seq              | smallint(6)        |          | Official Receipt's document line sequence number                                                                                         |

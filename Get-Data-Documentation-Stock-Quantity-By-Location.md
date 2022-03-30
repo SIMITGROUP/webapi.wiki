@@ -15,11 +15,11 @@ curl --header "Content-Type: application/x-www-form-urlencoded"
 	"module" : "inventory",
 	"uid" : "user",
 	"token" : "simit_xxxxxxxxxxxxx-xxxxx",
-	"org":"LBL",
-	"branch":"LBL",
+	"org":"SIMIT",
+	"branch":"HQ",
 	"items":[
-		"FS-S018",
-		"STO-GETY0048"
+		"STO-0122",
+		"STO-0123"
 	],
 	"separatelocation": 1,
 }
@@ -38,9 +38,9 @@ The result will return as follow when separate by location
     "msg": "",
     "data": {
         "FS-S018": {
-            "item_id": "1",
-            "item_code": "FS-S018",
-            "item_name": "item1",
+            "item_id": "1-1-100",
+            "item_code": "STO-0122",
+            "item_name": "ITEM1",
             "baseuom_id": "",
             "baseuom_code": "",
             "location": {
@@ -54,8 +54,8 @@ The result will return as follow when separate by location
         },
         "STO-GETY0048": {
             "item_id": "1-1-1000",
-            "item_code": "STO-GETY0048",
-            "item_name": "ITem2",
+            "item_code": "STO-0123",
+            "item_name": "ITEM2",
             "baseuom_id": "233",
             "baseuom_code": "UNIT",
             "location": {
@@ -83,9 +83,9 @@ The result will return as follow when no separate by location
     "msg": "",
     "data": {
         "FS-S018": {
-            "item_id": "1",
-            "item_code": "FS-S018",
-            "item_name": "SHIPPING LINE (AGENCY/DOC/THC)",
+            "item_id": "1-1-100",
+            "item_code": "STO-0122",
+            "item_name": "ITEM1",
             "baseuom_id": "",
             "baseuom_code": "",
             "location": {
@@ -99,8 +99,8 @@ The result will return as follow when no separate by location
         },
         "STO-GETY0048": {
             "item_id": "1-1-1000",
-            "item_code": "STO-GETY0048",
-            "item_name": "NEW TYRE 295/80R 22.5  MA26",
+            "item_code": "STO-0123",
+            "item_name": "ITEM2",
             "baseuom_id": "233",
             "baseuom_code": "UNIT",
             "location": {

@@ -10,7 +10,7 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 	"module":"sales",
 	"token":"simit_5d6c867398a91-75539",
 	"uid":"admin",
-	"org":"INTEC",
+	"org":"SIMIT",
 	"branch":"HQ",
 	"data":
 	{

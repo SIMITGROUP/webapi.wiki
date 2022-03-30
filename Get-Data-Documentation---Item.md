@@ -15,7 +15,7 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 	"data":
 	{
 		"item_id":"",
-		"item_code":"CAMBRIDGE",
+		"item_code":"A0001",
 		"item_barcode":"",
 		"category_code":"",
 		"type_code":"",

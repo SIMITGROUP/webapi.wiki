@@ -15,7 +15,7 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 	"data":
 	{
 		"document_id":"",
-		"document_no":"JPA515",
+		"document_no":"SI001",
 		"bpartner_id":"",
 		"bpartner_no":"",
 		"date_from":"",

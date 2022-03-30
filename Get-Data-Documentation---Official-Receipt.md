@@ -16,7 +16,7 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 	"data":
 	{
 		"document_id":"",
-		"document_no":"DCR19010637",
+		"document_no":"RC-001",
 		"bpartner_id":"",
 		"bpartner_no":"",
 		"date_from":"",

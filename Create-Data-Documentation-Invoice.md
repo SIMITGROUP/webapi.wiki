@@ -10,7 +10,7 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
     "module": "sales",
     "token": "simit_5d6ce44404688-30487",
     "uid": "admin",
-    "org": "ORG",
+    "org": "SIMIT",
     "branch": "HQ",
     "data": {
         "headerarr": {
@@ -77,7 +77,7 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
             "createdby": "admin",
             "updated": "2019-08-06 12:04:36",
             "updatedby": "admin",
-            "organization_code": "ORG",
+            "organization_code": "SIMIT",
             "branch_code": "HQ",
             "rounding_amount": "0.00"
         },

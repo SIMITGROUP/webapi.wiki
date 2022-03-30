@@ -15,7 +15,7 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 	"data":
 	{
 		"bpartner_id":"",
-		"bpartner_no":"1711171137"
+		"bpartner_no":"S0001"
 	}
 }
 ' \
@@ -176,7 +176,7 @@ The available field for retrieve Business Partner Data
     "data": {
         "Business Partner Profile": {
             "Business Partner ID": "1-1-2332",
-            "Business Partner No": "BP-001",
+            "Business Partner No": "S0001",
             "Business Partner Name": "SIMIT SDN BHD",
             "URL": "",
             "Business Partner Group": "GROUP A",
@@ -201,7 +201,7 @@ The available field for retrieve Business Partner Data
             "Created": "2019-02-07 16:24:18",
             "Created By": "admin",
             "Updated": "2019-04-26 11:50:05",
-            "Updated By": "diyana",
+            "Updated By": "admin",
             "Business Partner Logo": "",
             "Business Partner IC": "",
             "Member Group": null,

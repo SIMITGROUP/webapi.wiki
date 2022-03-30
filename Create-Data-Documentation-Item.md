@@ -11,7 +11,7 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
     "module": "inventory",
     "token": null,
     "uid": "admin",
-    "org": "INTEC",
+    "org": "ORG",
     "branch": "HQ",
     "data": {
         "header": {

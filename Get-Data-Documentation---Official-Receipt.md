@@ -98,8 +98,8 @@ Official Receipt Header Data
 | 51 | Created By                    | varchar(50)      |          | Official Receipt's creator                                               |
 | 52 | Updated                       | datetime         |          | Official Receipt's last updated date                                     |
 | 53 | Updated By                    | varchar(50)      |          | Official Receipt's last updated user                                     |
-| 54 | Organization                  | int(11)          |          | Official Receipt was created under which organization                    |
-| 55 | Branch                        | int(11)          |          | Official Receipt was created under which branch                          |
+| 54 | Organization                  | varchar(200)          |          | Official Receipt was created under which organization                    |
+| 55 | Branch                        | varchar(50)          |          | Official Receipt was created under which branch                          |
 | 56 | isautoexchangegainloss        | smallint(1)      |          | is the document using auto exchange gain loss? (yes[1]/no[0])            |
 | 57 | Exchange Gain Loss Account ID | varchar(50)      |          | Auto exchange gain loss account ID                                       |
 | 58 | Exchange Gain Loss Tax ID     | varchar(50)      |          | Auto exchange gain loss tax ID                                           |
@@ -267,7 +267,7 @@ Official Receipt line knock off data
                 "Updated": "2019-05-30 12:50:37",
                 "Updated By": "admin",
                 "Organization": "SIMIT SDN BHD",
-                "Branch": null,
+                "Branch": "HQ",
                 "isautoexchangegainloss": null,
                 "Exchange Gain Loss Account ID": "",
                 "Exchange Gain Loss Tax ID": "",
@@ -425,7 +425,7 @@ Official Receipt line knock off data
                     "Created By": "admin",
                     "Updated": "2022-04-25 10:58:29",
                     "Updated By": "admin",
-                    "Organization": "SIMIT",
+                    "Organization": "SIMIT SDN BHD",
                     "Branch": "HQ",
                     "Rounding Account ID":"",
                     "Rounding Amount": "0.00",

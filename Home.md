@@ -31,3 +31,5 @@ Below is some guide line for our API:
 12. [Create Data - Debtor Debit Note](./Create-Debtor-Debit-Note)
 13. [Get Data - Debtor Credit Note](./Get-Debtor-Credit-Note-Data)
 14. [Create Data - Debtor Credit Note](./Create-Debtor-Credit-Note)
+14. [Get Debtors Aging Detail](./Get-Debtors-Aging-Detail)
+14. [Get Creditors Aging Detail](./Get-Creditors-Aging-Detail)

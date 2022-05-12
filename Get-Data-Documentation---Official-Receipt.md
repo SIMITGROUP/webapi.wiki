@@ -99,7 +99,7 @@ Official Receipt Header Data
 | 52 | Updated                       | datetime         |          | Official Receipt's last updated date                                     |
 | 53 | Updated By                    | varchar(50)      |          | Official Receipt's last updated user                                     |
 | 54 | Organization                  | varchar(200)          |          | Official Receipt was created under which organization                    |
-| 55 | Branch                        | varchar(50)          |          | Official Receipt was created under which branch                          |
+| 55 | Branch                        | varchar(200)          |          | Official Receipt was created under which branch                          |
 | 56 | isautoexchangegainloss        | smallint(1)      |          | is the document using auto exchange gain loss? (yes[1]/no[0])            |
 | 57 | Exchange Gain Loss Account ID | varchar(50)      |          | Auto exchange gain loss account ID                                       |
 | 58 | Exchange Gain Loss Tax ID     | varchar(50)      |          | Auto exchange gain loss tax ID                                           |

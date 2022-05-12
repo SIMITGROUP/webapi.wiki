@@ -11,9 +11,9 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 	"action":"getSalesInvoiceData",
 	"module":"sales",
 	"token":"{yourtoken}",
-    "uid":"{youruid}",
-    "org":"{yourorg}",
-    "branch":"{yourbranch}",
+	"uid":"{youruid}",
+	"org":"{yourorg}",
+	"branch":"{yourbranch}",
 	"data":
 	{
 		"document_id":"",

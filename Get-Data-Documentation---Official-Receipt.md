@@ -2,6 +2,7 @@
 
 Using CURL in terminal console to retrieve the Official Receipt data. (* If there is no data in the data column, user may direct remove the column from the get data array.)
 
+Get your Token [here](https://github.com/SIMITGROUP/webapi/wiki/Login-Obtain-Token) 
 ```
 curl --header "Content-Type: application/x-www-form-urlencoded" \
 --request POST \
@@ -9,7 +10,7 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 {
 	"action":"getOfficialReceiptData",
 	"module":"accounting",
-	"token":"simit_5d6c867398a91-75539",
+	"token":"yourtoken",
 	"uid":"admin",
 	"org":"SIMIT",
 	"branch":"HQ",
@@ -36,17 +37,19 @@ Required field for calling API
 |  2 | document_no | varchar(255)     | Y        | Document Number (* will pick either one between document_id and document_no, document_id will be the first priority)                     |
 |  3 | bpartner_id | varchar(50)      |          | Business Partner ID                                                                                                                      |
 |  4 | bpartner_no | varchar(50)      |          | Business Partner No                                                                                                                      |
-|  5 | date_from   | date             |          | Official Receipt date from (document_date)                                                                                               |
-|  6 | date_to     | date             |          | Offiical Receipt date to (document_date)                                                                                                 |
+|  5 | date_from   | date             |          | Official Receipt date from (Document Date)                                                                                               |
+|  6 | date_to     | date             |          | Offiical Receipt date to (Document Data)                                                                                                 |
+|  7 | show_knockoffinvoice | smallint(1) |      | Show the KnockOff Invoice Details. The return data can refer [here](https://github.com/SIMITGROUP/webapi/wiki/Get-Data-Documentation---Invoice). |
 
 Official Receipt Header Data
+
 | No | Field Name                    | Data Type (Size) | Required | Description                                                              |
 |----|-------------------------------|------------------|----------|--------------------------------------------------------------------------|
 |  1 | Document No                   | varchar(255)     |          | Official Receipt's document number                                       |
-|  2 | Document Type                 | varchar(10)      |          | IN : PV,ARCN; OUT : OR,APDN,CB                                           |
+|  2 | Document Type                 | varchar(10)      |          | RC (Official Receipt)                                           |
 |  3 | Document Reference No         | varchar(255)     |          | Official Receipt's reference number                                      |
 |  4 | Document Date                 | date             |          | Official Receipt's document date                                         |
-|  5 | Document Status               | varchar(30)      |          | D : Draft; CO : Confirm;                                                 |
+|  5 | Document Status               | varchar(30)      |          | D : Draft; CO : Confirmed; V : Voided.                                                |
 |  6 | Document PreparedBy           | varchar(50)      |          | Official Receipt's prepare user                                          |
 |  7 | Document Description          | text             |          | Official Receipt's description                                           |
 |  8 | Document Note                 | text             |          | Official Receipt's Note                                                  |
@@ -86,50 +89,36 @@ Official Receipt Header Data
 | 42 | Track4 Value                  | varchar(200)     |          | Official Receipt's Track 4 Name                                          |
 | 43 | Track5                        | varchar(50)      |          | Official Receipt's Track 5 ID                                            |
 | 44 | Track5 Value                  | varchar(200)     |          | Official Receipt's Track 5 Name                                          |
-| 45 | Draw ID                       | varchar(50)      |          | Signature ID                                                             |
-| 46 | Track Date                    | date             |          | Official Receipt's track date                                            |
-| 47 | Track Type                    | varchar(100)     |          | Official Receipt's track type                                            |
-| 48 | Track Remark                  | text             |          | Official Receipt's track remark                                          |
-| 49 | Track Updated                 | datetime NULL    |          | Official Receipt's track last updated date                               |
-| 50 | Track Updated_By              | varchar(50)      |          | Official Receipt's track last updated user                               |
-| 51 | Is Print                      | int(11)          |          | Official Receipt's is allow print out in the print format (yes[1]/no[0]) |
-| 52 | Is OP                         | smallint(1)      |          |                                                                          |
-| 53 | Is Deposit                    | int(11)          |          |                                                                          |
-| 54 | Is Refund                     | int(11)          |          |                                                                          |
-| 55 | Is Knock_Off                  | smallint(1) [0]  |          | Is the document knock off (yes[1]/no[0])                                 |
-| 56 | Knock Off ID                  | varchar(50) NULL |          | Knock off ID (if any)                                                    |
-| 57 | Revision From                 | varchar(50)      |          |                                                                          |
-| 58 | From Opportunity              | varchar(50)      |          | The official receipt is from which opportunity                           |
-| 59 | From Invoice                  | varchar(50)      |          | Official Receipt's generate from invoice                                 |
-| 60 | Duty Daily Rate               | decimal(12,4)    |          |                                                                          |
-| 61 | Filling Date                  | date             |          | Official Receipt's filling Date                                          |
-| 62 | Filling Date Last Change      | varchar(50)      |          | Official Receipt's filling Date last updated user                        |
-| 63 | Created                       | datetime         |          | Official Receipt's created date in the system                            |
-| 64 | Created By                    | varchar(50)      |          | Official Receipt's creator                                               |
-| 65 | Updated                       | datetime         |          | Official Receipt's last updated date                                     |
-| 66 | Updated By                    | varchar(50)      |          | Official Receipt's last updated user                                     |
-| 67 | Organization                  | int(11)          |          | Official Receipt was created under which organization                    |
-| 68 | Branch                        | int(11)          |          | Official Receipt was created under which branch                          |
-| 69 | isautoexchangegainloss        | smallint(1)      |          | is the document using auto exchange gain loss? (yes[1]/no[0])            |
-| 70 | Exchange Gain Loss Account ID | varchar(50)      |          | Auto exchange gain loss account ID                                       |
-| 71 | Exchange Gain Loss Tax ID     | varchar(50)      |          | Auto exchange gain loss tax ID                                           |
-| 72 | BPartner Debtor Account       | varchar(50)      |          | Business Partner's debtor account                                        |
-| 73 | Rounding Account ID           | varchar(50)      |          | Official Receipt's rounding account ID                                   |
-| 74 | Rounding Amount               | decimal(22,2)    |          | Official Receipt's rounding amount                                       |
-| 75 | Is Show All Tax               | smallint(1) NULL |          |                                                                          |
-| 76 | Document Tracking Sent Date   | date             |          | Official Receipt's document tracking's sent date                         |
-| 77 | Document Tracking Type        | varchar(60)      |          | Official Receipt's document tracking type                                |
-| 78 | Document Tracking Remark      | text             |          | Official Receipt's document tracking remoark                             |
-| 79 | Document Tracking Updated     | datetime         |          | Official Receipt's document tracking last update date time               |
-| 80 | Document Tracking Updated By  | varchar(50)      |          | Official Receipt's document tracking last update by                      |
-| 81 | Table No                      | varchar(10)      |          | Customer's table number (POS)                                            |
-| 82 | From Branch                   | int(11)          |          |                                                                          |
-| 83 | Discount                      | varchar(100)     |          | Official Receipt's discount rate                                         |
-| 84 | Overall Discount              | decimal(22,2)    |          | Official Receipt's overall discount                                      |
-| 85 | Bounce Cheque JE ID           | varchar(100)     |          | Official Receipt's bounce cheque JE's document ID                        |
-| 86 | Discount Accounts ID          | varchar(50)      |          | Official Receipt's discount account ID                                   |
+| 45 | Is Print                      | int(11)          |          | Official Receipt's is allow print out in the print format (yes[1]/no[0]) |
+| 46 | From Opportunity              | varchar(50)      |          | The official receipt is from which opportunity                           |
+| 47 | From Invoice                  | varchar(50)      |          | Official Receipt's generate from invoice                                 |
+| 48 | Filling Date                  | date             |          | Official Receipt's filling Date                                          |
+| 49 | Filling Date Last Change      | varchar(50)      |          | Official Receipt's filling Date last updated user                        |
+| 50 | Created                       | datetime         |          | Official Receipt's created date in the system                            |
+| 51 | Created By                    | varchar(50)      |          | Official Receipt's creator                                               |
+| 52 | Updated                       | datetime         |          | Official Receipt's last updated date                                     |
+| 53 | Updated By                    | varchar(50)      |          | Official Receipt's last updated user                                     |
+| 54 | Organization                  | int(11)          |          | Official Receipt was created under which organization                    |
+| 55 | Branch                        | int(11)          |          | Official Receipt was created under which branch                          |
+| 56 | isautoexchangegainloss        | smallint(1)      |          | is the document using auto exchange gain loss? (yes[1]/no[0])            |
+| 57 | Exchange Gain Loss Account ID | varchar(50)      |          | Auto exchange gain loss account ID                                       |
+| 58 | Exchange Gain Loss Tax ID     | varchar(50)      |          | Auto exchange gain loss tax ID                                           |
+| 59 | BPartner Debtor Account       | varchar(50)      |          | Business Partner's debtor account                                        |
+| 60 | Rounding Account ID           | varchar(50)      |          | Official Receipt's rounding account ID                                   |
+| 61 | Rounding Amount               | decimal(22,2)    |          | Official Receipt's rounding amount                                       |
+| 62 | Document Tracking Sent Date   | date             |          | Official Receipt's document tracking's sent date                         |
+| 63 | Document Tracking Type        | varchar(60)      |          | Official Receipt's document tracking type                                |
+| 64 | Document Tracking Remark      | text             |          | Official Receipt's document tracking remoark                             |
+| 65 | Document Tracking Updated     | datetime         |          | Official Receipt's document tracking last update date time               |
+| 66 | Document Tracking Updated By  | varchar(50)      |          | Official Receipt's document tracking last update by                      |
+| 67 | Table No                      | varchar(10)      |          | Customer's table number (POS)                                            |
+| 68 | From Branch                   | int(11)          |          |                                                                          |
+| 69 | Discount                      | varchar(100)     |          | Official Receipt's discount rate                                         |
+| 70 | Overall Discount              | decimal(22,2)    |          | Official Receipt's overall discount                                      |
+| 71 | Bounce Cheque JE ID           | varchar(100)     |          | Official Receipt's bounce cheque JE's document ID                        |
 
 Official Receipt line data
+
 | No | Field Name               | Data Type (Size)   | Required | Description                                              |
 |----|--------------------------|--------------------|----------|----------------------------------------------------------|
 |  1 | DocumentLine ID          | varchar(50)        | Y        | Official Receipt's document line ID                      |
@@ -161,53 +150,33 @@ Official Receipt line data
 | 27 | Msic ID                  | varchar(50)        |          | document line item MSIC ID                               |
 | 28 | Msic Code                | varchar(30)        |          | document line item MSIC code                             |
 | 29 | Serial No                | text               |          | document line item serial number                         |
-| 30 | Batch No                 | varchar(255)       |          | document line item batch number                          |
-| 31 | Lot No                   | varchar(255)       |          | document line item lot number                            |
-| 32 | Location ID              | varchar(50)        |          | document line item location ID                           |
-| 33 | Acc ID                   | varchar(50) [0]    |          | document line item account ID                            |
-| 34 | Acc Code                 | varchar(100)       |          | document line item account code                          |
-| 35 | Acc Name                 | varchar(50)        |          | document line item account name                          |
-| 36 | Bpartner ID              | varchar(50) [0]    |          | document line business partner ID                        |
-| 37 | Track1                   | varchar(50)        |          | document line track 1                                    |
-| 38 | Track2                   | varchar(50)        |          | document line track 2                                    |
-| 39 | Track3                   | varchar(50)        |          | document line track 3                                    |
-| 40 | Track4                   | varchar(50)        |          | document line track 4                                    |
-| 41 | Track5                   | varchar(50)        |          | document line track 5                                    |
-| 42 | Customfield1             | varchar(255)       |          | document line custom field 1                             |
-| 43 | Customfield2             | varchar(255)       |          | document line custom field 2                             |
-| 44 | Customfield3             | varchar(255)       |          | document line custom field 3                             |
-| 45 | Created                  | datetime           |          | document line created date in the system                 |
-| 46 | Created By               | varchar(50)        |          | document line creator                                    |
-| 47 | Updated                  | datetime           |          | document line last updated date                          |
-| 48 | Updated By               | varchar(50)        |          | document line last updated user                          |
-| 49 | Invoice ID               | varchar(50)        |          | document line from invoice ID                            |
-| 50 | Order ID                 | varchar(50)        |          | document line from order ID                              |
-| 51 | BpartnerAccounts ID      | varchar(50)        |          | document line business partner account ID                |
-| 52 | Product ID               | varchar(50)        |          | document line product ID                                 |
-| 53 | Trans ID                 | varchar(50)        |          | document line transaction ID                             |
-| 54 | RejectInvoiceline ID     | varchar(50)        |          | Rejected Invoice line ID                                 |
-| 55 | RejectOrderline ID       | varchar(50)        |          | Rejected Order line ID                                   |
-| 56 | HeadPaymentLine ID       | varchar(50)        |          | Rejected payment line ID                                 |
-| 57 | Invoice NO               | varchar(50)        |          | document line invoice number                             |
-| 58 | From Oppo Doc Line       | varchar(50)        |          | document line from opening ID                            |
-| 59 | Remark                   | int(11)            |          | document line remark                                     |
-| 60 | Syscalgstamt             | decimal(22,2)      |          | System calculate's GST amount                            |
-| 61 | From Order ID            | varchar(255)       |          | document line from order ID                              |
-| 62 | From Order Line ID       | varchar(255)       |          | document line from order line ID                         |
-| 63 | Taxable Amount           | decimal(22,2)      |          | document line taxable amount                             |
-| 64 | Tax Updated By           | varchar(50)        |          | document line tax last update by                         |
-| 65 | Inventory Debit Acc ID   | varchar(50)        |          | document line inventory debit account ID                 |
-| 66 | Inventory Credit Acc ID  | varchar(50)        |          | document line inventory credit account ID                |
-| 67 | Inventory Cost           | decimal(14,2) NULL |          | document line inventory cost                             |
-| 68 | From Staff Claim ID      | varchar(50)        |          | document line generate from which staff claim ID         |
-| 69 | From Staff Claim Line ID | varchar(50)        |          | document line generate from which staff claim line ID    |
-| 70 | From Branch ID           | int(11)            |          | document line generate from which branch                 |
-| 71 | HS Code ID               | varchar(50)        |          | document line item HS code ID                            |
-| 72 | HS Code Code             | varchar(50)        |          | document line item HS code Code                          |
-| 73 | Promotion ID             | varchar(50)        |          | document line promotion ID (POS)                         |
-| 74 | Is Promotion Line        | smallint(1)        |          | is the document line for promotion? (yes[1]/no[0]) (POS) |
+| 30 | Location ID              | varchar(50)        |          | document line item location ID                           |
+| 31 | Acc ID                   | varchar(50) [0]    |          | document line item account ID                            |
+| 32 | Acc Code                 | varchar(100)       |          | document line item account code                          |
+| 33 | Acc Name                 | varchar(50)        |          | document line item account name                          |
+| 34 | Bpartner ID              | varchar(50) [0]    |          | document line business partner ID                        |
+| 35 | Track1                   | varchar(50)        |          | document line track 1                                    |
+| 36 | Track2                   | varchar(50)        |          | document line track 2                                    |
+| 37 | Track3                   | varchar(50)        |          | document line track 3                                    |
+| 38 | Track4                   | varchar(50)        |          | document line track 4                                    |
+| 39 | Track5                   | varchar(50)        |          | document line track 5                                    |
+| 40 | Customfield1             | varchar(255)       |          | document line custom field 1                             |
+| 41 | Customfield2             | varchar(255)       |          | document line custom field 2                             |
+| 42 | Customfield3             | varchar(255)       |          | document line custom field 3                             |
+| 43 | Created                  | datetime           |          | document line created date in the system                 |
+| 44 | Created By               | varchar(50)        |          | document line creator                                    |
+| 45 | Updated                  | datetime           |          | document line last updated date                          |
+| 46 | Updated By               | varchar(50)        |          | document line last updated user                          |
+| 47 | BpartnerAccounts ID      | varchar(50)        |          | document line business partner account ID                |
+| 48 | Remark                   | int(11)            |          | document line remark                                     |
+| 49 | Inventory Cost           | decimal(14,2) NULL |          | document line inventory cost                             |
+| 50 | HS Code ID               | varchar(50)        |          | document line item HS code ID                            |
+| 51 | HS Code Code             | varchar(50)        |          | document line item HS code Code                          |
+| 52 | Promotion ID             | varchar(50)        |          | document line promotion ID (POS)                         |
+| 53 | Is Promotion Line        | smallint(1)        |          | is the document line for promotion? (yes[1]/no[0]) (POS) |
 
 Official Receipt line knock off data
+
 | No | Field Name                | Data Type (Size) | Required | Description                            |
 |----|---------------------------|------------------|----------|----------------------------------------|
 |  1 | Paymentline Knockoff ID   | varchar(255)     |          | Payment Knockoff document ID           |
@@ -233,6 +202,9 @@ Official Receipt line knock off data
 | 21 | Track4 Value              | varchar(200)     |          | Knock off's Track 4 Name               |
 | 22 | Track5                    | varchar(50) NULL |          | Knock off's Track 5 ID                 |
 | 23 | Track5 Value              | varchar(200)     |          | Knock off's Track 5 Name               |
+
+**Official Receipt knock off Invoice Header and Line Data please refer [here](https://github.com/SIMITGROUP/webapi/wiki/Get-Data-Documentation---Invoice) **
+
 
 ### **Sample Data**
 ```
@@ -285,22 +257,9 @@ Official Receipt line knock off data
                 "Track4 Value": "",
                 "Track5": "",
                 "Track5 Value": "",
-                "Draw ID": "",
-                "Track Date": "0000-00-00",
-                "Track Type": "",
-                "Track Remark": "",
-                "Track Updated": "0000-00-00 00:00:00",
-                "Track Updated_By": "",
                 "Is Print": "0",
-                "Is OP": "0",
-                "Is Deposit": "0",
-                "Is Refund": "0",
-                "Is Knock_Off": "0",
-                "Knock Off ID": "",
-                "Revision From": "",
                 "From Opportunity": null,
                 "From Invoice": null,
-                "Duty Daily Rate": "0.0000",
                 "Filling Date": "0.0000",
                 "Filling Date Last Change": "",
                 "Created": "2019-05-15 14:20:20",
@@ -315,7 +274,6 @@ Official Receipt line knock off data
                 "BPartner Debtor Account": "DEBTOR ACCOUNT",
                 "Rounding Account ID": "",
                 "Rounding Amount": "0.00",
-                "Is Show All Tax": "0",
                 "Document Tracking Sent Date": null,
                 "Document Tracking Type": null,
                 "Document Tracking Remark": null,
@@ -326,7 +284,6 @@ Official Receipt line knock off data
                 "Discount": "0",
                 "Overall Discount": "0.00",
                 "Bounce Cheque JE ID": "",
-                "Discount Accounts ID": ""
             },
             "LineDetail": [
                 {
@@ -359,8 +316,6 @@ Official Receipt line knock off data
                     "Msic ID": "",
                     "Msic Code": "",
                     "Serial No": "",
-                    "Batch No": "",
-                    "Lot No": "",
                     "Location ID": "0-0-0",
                     "Acc ID": "1-1-529",
                     "Acc Code": "7006\/005",
@@ -378,49 +333,158 @@ Official Receipt line knock off data
                     "Created By": "admin",
                     "Updated": "2019-05-30 12:50:37",
                     "Updated By": "admin",
-                    "Invoice ID": "",
-                    "Order ID": "",
                     "BpartnerAccounts ID": "",
-                    "Product ID": "",
-                    "Trans ID": "",
-                    "RejectInvoiceline ID": "",
-                    "RejectOrderline ID": "",
-                    "HeadPaymentLine ID": "",
-                    "Invoice NO": "",
-                    "From Oppo Doc Line": "",
                     "Remark": "0",
-                    "Syscalgstamt": "0.00",
-                    "From Order ID": "",
-                    "From Order Line ID": "",
-                    "Taxable Amount": "0.00",
                     "Tax Updated By": "",
-                    "Inventory Debit Acc ID": "",
-                    "Inventory Credit Acc ID": "",
                     "Inventory Cost": "0.00",
-                    "From Staff Claim ID": "",
-                    "From Staff Claim Line ID": "",
-                    "From Branch ID": "",
                     "HS Code ID": "",
                     "HS Code Code": "",
                     "Promotion ID": "",
                     "Is Promotion Line": "0"
                 }
             ],
-            "KnockOffDetails": []
+            "KnockOffDetails": [
+                "Paymentline Knockoff ID": "1-1-2488",
+                "Paymentline ID": "1-1-7824-0",
+                "Knock Doc Type": "SI",
+                "Knock Doc ID": "1-1-335",
+                "Knock Doc No": "TEST 00005",
+                "Knock Amt": "360.00",
+                "Knock Amt Local": "360.00",
+                "Description": "",
+                "Created": "2022-04-25 15:28:11",
+                "Created By": "admin",
+                "Updated": "2022-04-25 15:28:11",
+                "Updated By": "admin",
+                "Exchange Gain Loss Amount": "0.00",
+                "Track1": "",
+                "Track1 Value": "",
+                "Track2": "",
+                "Track2 Value": "",
+                "Track3": "",
+                "Track3 Value": "",
+                "Track4": "",
+                "Track4 Value": "",
+                "Track5": "",
+                "Track5 Value": ""
+                "KnockOffInvoiceHeader":[
+                    "Document ID": "1-1-335",
+                    "Document No": "TEST 00005",
+                    "Document Type": "SI",
+                    "Document Reference No": "",
+                    "Document Date": "2022-04-25",
+                    "Document Status": "CO",
+                    "Document Prepared By": "admin",
+                    "Document Description": "",
+                    "Document Note": "",
+                    "Document Reason": "",
+                    "Document GLMemo": "",
+                    "BPartner No": "B-001",
+                    "BPartner Name": "Simit",
+                    "BPartner Account": "Trade Debtors",
+                    "Bill Contact Name": "",
+                    "Bill Conatct HP": "",
+                    "Bill Address": "",
+                    "Ship Address": "",
+                    "Shipping Info": "",
+                    "Ship Contact Name": "",
+                    "Ship Contact HP": "",
+                    "Delivery Method": "",
+                    "Delivery Term": "",
+                    "Total Amount": "360.00",
+                    "Total Amount Local": "360.00",
+                    "Total Tax Amount": "0.00",
+                    "Total Tax Amount Local": "0.00",
+                    "Total Nett Amount": "360.00",
+                    "Total Nett Amount Local": "360.00",
+                    "Sales Agent": "",
+                    "Terms Name": "",
+                    "Terms Day": "0",
+                    "Currency Code": "MYR",
+                    "Currency Rate": "1.00000000",
+                    "Track 1": "",
+                    "Track 1 Value": "",
+                    "Track 2": "",
+                    "Track 2 Value": "",
+                    "Track 3": "",
+                    "Track 3 Value": "",
+                    "Track 4": "",
+                    "Track 4 Value": "",
+                    "Track 5": "",
+                    "Track 5 Value": "",
+                    "Is Print": "0",
+                    "From Order": "",
+                    "Filling Date": "2022-04-25",
+                    "Filling Date Last Change": "admin",
+                    "IT Sent Date": "0000-00-00",
+                    "IT Type": "",
+                    "IT Remark": "",
+                    "IT Updated": "0000-00-00 00:00:00",
+                    "IT Updated By": "",
+                    "Created": "2022-04-25 10:58:29",
+                    "Created By": "admin",
+                    "Updated": "2022-04-25 10:58:29",
+                    "Updated By": "admin",
+                    "Organization": "SIMIT",
+                    "Branch": "HQ",
+                    "Rounding Account ID":"",
+                    "Rounding Amount": "0.00",
+                    "Outstanding": "0.00"
+                ],
+                "KnockOffInvoiceLine":[
+                    "Document Line ID": "1-1-335-1650855492680",
+                    "Line Seq No": "10",
+                    "Line Description": "",
+                    "Line Promise Date": "0000-00-00",
+                    "Item Code": "001",
+                    "Item Name": "earphone",
+                    "Quantity": "1.00000000",
+                    "Base Quantity": "1.00000000",
+                    "UOM": "Unit(s)",
+                    "Base UOM": "Unit(s)",
+                    "Unit Price": "360.000000",
+                    "Unit Price Local": "360.000000",
+                    "Discount": "",
+                    "Discount Amount": "0.00",
+                    "Sub Amount": "360.00",
+                    "Sub Amount Local": "360.00",
+                    "Tax Amount": "0.00",
+                    "Tax Amount Local": "0.00",
+                    "Nett Total": "360.00",
+                    "Nett Total Local": "360.00",
+                    "Is Inclusive": "0",
+                    "Tax Name": "",
+                    "Tax Rate": "0.0000",
+                    "Tax Account": "Cash Sales",
+                    "MSIC": "",
+                    "Serial No": "",
+                    "Location Name": "Default",
+                    "Account": "Cash Sales",
+                    "Track 1": "",
+                    "Track 2": "",
+                    "Track 3": "",
+                    "Track 4": "",
+                    "Track 5": "",
+                    "Custom Field 1": "",
+                    "Custom Field 2": "",
+                    "Custom Field 3": "",
+                    "From Order": "",
+                    "From Order Line": "",
+                    "Created": "2022-04-25 10:58:29",
+                    "Created By": "admin",
+                    "Updated": "2022-04-25 10:58:29",
+                    "Updated By": "admin",
+                    "Is Print": "0",
+                    "Line Document No": "",
+                    "Inventory Debit Account": "",
+                    "Inventory Credit Account": "",
+                    "Tax Updated By": "",
+                    "Inventory Cost": "0.00",
+                    "HS Code": "",
+                    "HS Code Name": ""
+                ]
+            ]
         }
     ]
 }
 ```
-
-Office Receipt Header Data              
-|No  |Field Name  |Data Type (Size)    |Required    |Description|
-| --- | --- | --- | --- | --- |
-|1   |document_no| varchar(255)|    Y   |Office Receipt document number|
-|2   |document_refno|  varchar(255)|        |Office Receipt reference number|
-|3   |document_date|   date|        |Office Receipt document date|
-|4   |document_status| varchar(30)|     |Office Receipt document status|
-|5   |document_prepareby|  varchar(50)|     |Preparer of the document|
-|6   |document_desc|   text|        |Office Receipt description|
-|7   |document_note|   text|        |Office Receipt document note|
-|8   |document_reason| varchar(255)|        |Office Receipt Void reason|
-|9   |document_glmemo| varchar(255)|        |Office Receipt document GL memo|

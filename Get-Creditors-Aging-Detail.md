@@ -1,4 +1,4 @@
-## **GET Creditors Aging Detail**
+## **Get Creditors Aging Detail**
 
 Using CURL in terminal console to retrieve the Creditors Aging Detail. (* If there is no data in the data column, user may direct remove the column from the get data array.)
 

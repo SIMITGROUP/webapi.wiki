@@ -251,7 +251,7 @@ Office Receipt Header Data
 | 52 | track3_code                | varchar(255)       |          | Office Receipt track 3 code                           |
 | 53 | track4_code                | varchar(255)       |          | Office Receipt track 4 code                           |
 | 54 | track5_code                | varchar(255)       |          | Office Receipt track 5 code                           |
-| 55 | isprinted                  | smallint(1)        |          | Office Receipt is allow print out in the print format |
+| 55 | isprinted                  | smallint(1)        |          | Office Receipt is allow print out in the print format (Yes[1]/No[0]) |
 | 56 | isop                       | smallint(1) [0]    |          |                                                       |
 | 57 | isimport                   | smallint(1)        |          |                                                       |
 | 58 | filling_date               | date               |          | Office Receipt filling Date                           |

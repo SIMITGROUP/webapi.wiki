@@ -10,14 +10,14 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 	"action":"getBpartnerData",
 	"module":"bpartner",
 	"token":"{yourtoken}",
-    "uid":"{youruid}",
-    "org":"{yourorg}",
-    "branch":"{yourbranch}",
+	"uid":"{youruid}",
+	"org":"{yourorg}",
+	"branch":"{yourbranch}",
 	"data":
 	{
 		"bpartner_id":"",
 		"bpartner_no":"",
-        "fetchall_bp":""
+        	"fetchall_bp":""
 	}
 }
 ' \

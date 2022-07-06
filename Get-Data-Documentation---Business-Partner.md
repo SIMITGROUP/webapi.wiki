@@ -1,6 +1,7 @@
 ## **GET Business Partner Data**
 
 Using CURL in terminal console to retrieve the Business Partner data. (* If there is no data in the data column, user may direct remove the column from the get data array.)
+{yourtoken} : Get your Token [here](https://github.com/SIMITGROUP/webapi/wiki/Login-Obtain-Token) 
 ```
 curl --header "Content-Type: application/x-www-form-urlencoded" \
 --request POST \
@@ -8,14 +9,15 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 {
 	"action":"getBpartnerData",
 	"module":"bpartner",
-	"token":"simit_5d6c867398a91-75539",
-	"uid":"admin",
-	"org":"SIMIT",
-	"branch":"HQ",
+	"token":"{yourtoken}",
+    "uid":"{youruid}",
+    "org":"{yourorg}",
+    "branch":"{yourbranch}",
 	"data":
 	{
 		"bpartner_id":"",
-		"bpartner_no":"S0001"
+		"bpartner_no":"",
+        "fetchall_bp":""
 	}
 }
 ' \
@@ -27,7 +29,8 @@ The available field for retrieve Business Partner Data
 |--------------------------------|---------------------------|--------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------|
 | No                             | Field Name                | Data Type (Size)   | Required | Description                                                                                                                              |
 | 1                              | bpartner_id               | varchar (50)       | Y        | Backend ID for the business partner (* will pick either one between bpartner_id and bpartner_no, bpartner_id will be the first priority) |
-| 2                              | bpartner_no               | varchar (50)       | Y        | Business Partner No (* will pick either one between bpartner_id and bpartner_no, bpartner_id will be the first priority)                 |
+| 2                              | bpartner_no               | varchar (50)       | Y        | Business Partner No (* will pick either one between bpartner_id and bpartner_no, bpartner_no will be the second priority)                |
+| 3                              | fetchall_bp               | smallint (1)	      |          | Fetch all Business Partner (put value 1 for turn on,fetchall_bp will be the third priority)                                              |
 |                                |                           |                    |          |                                                                                                                                          |
 | Business Partner Header Data   |                           |                    |          |                                                                                                                                          |
 | No                             | Field Name                | Data Type (Size)   | Required | Description                                                                                                                              |
@@ -45,27 +48,22 @@ The available field for retrieve Business Partner Data
 | 12                             | Company No                | varchar(20)        |          | Business Partner's register number                                                                                                       |
 | 13                             | Remarks                   | varchar(40)        |          | Business Partner's remark                                                                                                                |
 | 14                             | Description               | text               |          | Business Partner's description                                                                                                           |
-| 15                             | Tool Tips                 | varchar(255)       |          |                                                                                                                                          |
-| 16                             | GST No                    | varchar(50)        |          | Business Partner's GST number                                                                                                            |
-| 17                             | Total Number of Employee  | int(11)            |          | Number of employee in the company                                                                                                        |
-| 18                             | Registered Date           | date               |          | The date of register in the system                                                                                                       |
-| 19                             | Document Date             | date               |          |                                                                                                                                          |
-| 20                             | Username                  | varchar(255)       |          |                                                                                                                                          |
-| 21                             | Pass                      | varchar(255)       |          |                                                                                                                                          |
-| 22                             | In Charge Person          | varchar(50)        |          | Business Partner's In charge person                                                                                                      |
-| 23                             | Seq No                    | int(11)            |          | Sequence Number                                                                                                                          |
-| 24                             | Is Active                 | smallint(1)        |          | (Active[1]/not active [0])                                                                                                               |
-| 25                             | Created                   | datetime           |          | Business Partner's created date in the system                                                                                            |
-| 26                             | Created By                | varchar(50)        |          | Business Partner's creator                                                                                                               |
-| 27                             | Updated                   | datetime           |          | Business Partner's last updated date                                                                                                     |
-| 28                             | Updated By                | varchar(50)        |          | Business Partner's last updated user                                                                                                     |
-| 29                             | Organization              | int(11)            |          | Business Partner was created under which organization                                                                                    |
-| 30                             | Branch                    | int(11)            |          | Business Partner was created under which branch                                                                                          |
-| 31                             | Business Partner Logo     | text               |          | Business Partner's logo                                                                                                                  |
-| 32                             | Business Partner IC       | varchar(50)        |          | Business Partner's IC number                                                                                                             |
-| 33                             | Member Group              | varchar(50)        |          | Business Partner's membership group (for membership function)                                                                            |
-| 34                             | Giro Bank                 | varchar(100)       |          | Business Partner's GIRO bank's name                                                                                                      |
-| 35                             | Giro Account No           | varchar(30)        |          | Business Partner's GIRO bank's account number                                                                                            |
+| 15                             | GST No                    | varchar(50)        |          | Business Partner's GST number                                                                                                            |
+| 16                             | Registered Date           | date               |          | The date of register in the system                                                                                                       |
+| 17                             | Document Date             | date               |          |                                                                                                                                          |
+| 18                             | Seq No                    | int(11)            |          | Sequence Number                                                                                                                          |
+| 19                             | Is Active                 | smallint(1)        |          | (Active[1]/not active [0])                                                                                                               |
+| 20                             | Created                   | datetime           |          | Business Partner's created date in the system                                                                                            |
+| 21                             | Created By                | varchar(50)        |          | Business Partner's creator                                                                                                               |
+| 22                             | Updated                   | datetime           |          | Business Partner's last updated date                                                                                                     |
+| 23                             | Updated By                | varchar(50)        |          | Business Partner's last updated user                                                                                                     |
+| 24                             | Organization              | int(11)            |          | Business Partner was created under which organization                                                                                    |
+| 25                             | Branch                    | int(11)            |          | Business Partner was created under which branch                                                                                          |
+| 26                             | Business Partner Logo     | text               |          | Business Partner's logo                                                                                                                  |
+| 27                             | Business Partner IC       | varchar(50)        |          | Business Partner's IC number                                                                                                             |
+| 28                             | Member Group              | varchar(50)        |          | Business Partner's membership group (for membership function)                                                                            |
+| 29                             | Giro Bank                 | varchar(100)       |          | Business Partner's GIRO bank's name                                                                                                      |
+| 30                             | Giro Account No           | varchar(30)        |          | Business Partner's GIRO bank's account number                                                                                            |
 |                                |                           |                    |          |                                                                                                                                          |
 | Business Partner Line Data     |                           |                    |          |                                                                                                                                          |
 | No                             | Field Name                | Data Type (Size)   | Required | Description                                                                                                                              |
@@ -85,28 +83,25 @@ The available field for retrieve Business Partner Data
 | 14                             | Creditor Account          | varchar(255)       |          | Business Partner's Creditor account                                                                                                      |
 | 15                             | Sales Agent               | varchar(255)       |          | Sales person who bring in the business partner                                                                                           |
 | 16                             | Employee                  | varchar(255)       |          |                                                                                                                                          |
-| 17                             | Is Transporter            | varchar(255)       |          |                                                                                                                                          |
-| 18                             | Is Prospect               | varchar(255)       |          |                                                                                                                                          |
-| 19                             | Is Dealer                 | varchar(255)       |          |                                                                                                                                          |
-| 20                             | Term Control              | varchar(255)       |          | Business Partner's term control                                                                                                          |
-| 21                             | Link Organization         | varchar(255)       |          | Link business partner to another organization (generate opposite function)                                                               |
-| 22                             | Link Branch               | varchar(255)       |          | Link business partner to another organization's branch (generate opposite function)                                                      |
-| 23                             | Created                   | datetime           |          | Business Partner's details created date in the system                                                                                    |
-| 24                             | Created By                | varchar(255)       |          | Business Partner's details creator                                                                                                       |
-| 25                             | Updated                   | varchar(255)       |          | Business Partner's details last updated date                                                                                             |
-| 26                             | Updated By                | datetime           |          | Business Partner's details last updated user                                                                                             |
-| 27                             | Organization              | int(11)            |          | Business Partner details was created under which organization                                                                            |
-| 28                             | Branch                    | int(11)            |          | Business Partner details was created under which branch                                                                                  |
-| 29                             | Sell Price List           | varchar(255)       |          | Sell price list that assign to the business partner                                                                                      |
-| 30                             | Purchase Price List       | varchar(255)       |          | Purchase price list that assign to the business partner                                                                                  |
-| 31                             | Purchase Limit            | decimal(12,2) NULL |          | Purchase limit set on the business partner                                                                                               |
-| 32                             | Sales Limit               | decimal(12,2) NULL |          | Sales limit set on the business partner                                                                                                  |
-| 33                             | Is Control Sales Limit    | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                                         |
-| 34                             | Is Control Sales Term     | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                                         |
-| 35                             | Is Control Purchase Limit | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                                         |
-| 36                             | Is Control Purchase Term  | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                                         |
-| 37                             | Current Sales Amount      | decimal(12,2) NULL |          | Business Partner's current sales amount                                                                                                  |
-| 38                             | Current Purchase Amount   | decimal(12,2) NULL |          | Business Partner's current purchase amount                                                                                               |
+| 17                             | Term Control              | varchar(255)       |          | Business Partner's term control                                                                                                          |
+| 18                             | Link Organization         | varchar(255)       |          | Link business partner to another organization (generate opposite function)                                                               |
+| 19                             | Link Branch               | varchar(255)       |          | Link business partner to another organization's branch (generate opposite function)                                                      |
+| 20                             | Created                   | datetime           |          | Business Partner's details created date in the system                                                                                    |
+| 21                             | Created By                | varchar(255)       |          | Business Partner's details creator                                                                                                       |
+| 22                             | Updated                   | varchar(255)       |          | Business Partner's details last updated date                                                                                             |
+| 23                             | Updated By                | datetime           |          | Business Partner's details last updated user                                                                                             |
+| 24                             | Organization              | int(11)            |          | Business Partner details was created under which organization                                                                            |
+| 25                             | Branch                    | int(11)            |          | Business Partner details was created under which branch                                                                                  |
+| 26                             | Sell Price List           | varchar(255)       |          | Sell price list that assign to the business partner                                                                                      |
+| 27                             | Purchase Price List       | varchar(255)       |          | Purchase price list that assign to the business partner                                                                                  |
+| 28                             | Purchase Limit            | decimal(12,2) NULL |          | Purchase limit set on the business partner                                                                                               |
+| 29                             | Sales Limit               | decimal(12,2) NULL |          | Sales limit set on the business partner                                                                                                  |
+| 30                             | Is Control Sales Limit    | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                                         |
+| 31                             | Is Control Sales Term     | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                                         |
+| 32                             | Is Control Purchase Limit | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                                         |
+| 33                             | Is Control Purchase Term  | smallint(1) NULL   |          | Yes [1] / No [0]                                                                                                                         |
+| 34                             | Current Sales Amount      | decimal(12,2) NULL |          | Business Partner's current sales amount                                                                                                  |
+| 35                             | Current Purchase Amount   | decimal(12,2) NULL |          | Business Partner's current purchase amount                                                                                               |
 |                                |                           |                    |          |                                                                                                                                          |
 | Business Partner Address data  |                           |                    |          |                                                                                                                                          |
 | No                             | Field Name                | Data Type (Size)   | Required | Description                                                                                                                              |
@@ -188,14 +183,9 @@ The available field for retrieve Business Partner Data
             "Company No": "",
             "Remarks": "",
             "Description": "",
-            "Tool Tips": "",
             "GST No": "",
-            "Total Number of Employee": "0",
             "Registered Date": "0000-00-00",
             "Document Date": "0000-00-00",
-            "Username": "",
-            "Pass": "",
-            "In Charge Person": "",
             "Seq No": "0",
             "Is Active": "1",
             "Created": "2019-02-07 16:24:18",
@@ -228,9 +218,6 @@ The available field for retrieve Business Partner Data
             "Creditor Account ID": "1-1-1006",
             "Creditor Account Code": "4000\/002",
             "Sales Agent": null,
-            "Is Transporter": null,
-            "Is Prospect": null,
-            "Is Dealer": null,
             "Term Control": "",
             "Link Organization": null,
             "Link Branch": null,

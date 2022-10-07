@@ -20,7 +20,8 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
                 "bpartner_id":"",
                 "bpartner_no":"",
                 "date_from":"",
-                "date_to":"2021-01-01"
+                "date_to":"2021-01-01",
+                "document_status":"CO"
         }
 }
 ' \
@@ -38,6 +39,7 @@ Required field for calling API, least one of the fields regarding the request yo
 |  4 | bpartner_no | varchar(50)      |          | Business Partner No                  |
 |  5 | date_from   | date             |          | Document date from (document_date)   |
 |  6 | date_to     | date             |          | Document date to (document_date)     |
+|  8 | document_status | varchar(30) |      | Document Status (CO = Confirmed, D = Draft, V = Voided, CL = Cancelled) |
 
 Debtor Debit Note Header Data
 | No | Field Name                     | Data Type (Size)   | Required | Description                                            |

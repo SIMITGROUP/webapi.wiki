@@ -21,7 +21,8 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 		"bpartner_id":"",
 		"bpartner_no":"",
 		"date_from":"",
-		"date_to":""
+		"date_to":"",
+		"document_status":"CO"
 	}
 }
 ' \
@@ -40,6 +41,7 @@ Required field for calling API
 |  5 | date_from   | date             |          | Official Receipt date from (Document Date)                                                                                               |
 |  6 | date_to     | date             |          | Offiical Receipt date to (Document Data)                                                                                                 |
 |  7 | show_knockoffinvoice | smallint(1) |      | Show the KnockOff Invoice Details. The return data can refer [here](https://github.com/SIMITGROUP/webapi/wiki/Get-Data-Documentation---Invoice). |
+|  8 | document_status | varchar(30) |      | Document Status (CO = Confirmed, D = Draft, V = Voided, CL = Cancelled) |
 
 Official Receipt Header Data
 

@@ -37,8 +37,8 @@ Required field for calling API, least one of the fields regarding the request yo
 |  2 | document_no | varchar(255)     |          | Document Number                      |
 |  3 | bpartner_id | varchar(50)      |          | Business Partner ID                  |
 |  4 | bpartner_no | varchar(50)      |          | Business Partner No                  |
-|  5 | date_from   | date             |          | Document date from (document_date)   |
-|  6 | date_to     | date             |          | Document date to (document_date)     |
+|  5 | date_from   | date             |          | Document date from (document_date) (Date format YYYY-MM-DD)   |
+|  6 | date_to     | date             |          | Document date to (document_date) (Date format YYYY-MM-DD)     |
 |  8 | document_status | varchar(30) |      | Document Status (CO = Confirmed, D = Draft, V = Voided, CL = Closed) |
 
 Debtor Debit Note Header Data

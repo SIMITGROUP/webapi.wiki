@@ -40,7 +40,7 @@ Required field for calling API
 | 4                              | bpartner_no                    | varchar(50)        |          | Business Partner No                                                                                                                   |
 | 5                              | date_from                      | date               |          | Sales Invoice date from (document_date)                                                                                               |
 | 6                              | date_to                        | date               |          | Sales Invoice date to (document_date)                                                                                                 |
-|  7 | document_status | varchar(30) |      | Document Status (CO = Confirmed, D = Draft, V = Voided, CL = Cancelled) |
+|  7 | document_status | varchar(30) |      | Document Status (CO = Confirmed, D = Draft, V = Voided, CL = Closed) |
 
 Sales Invoice Header Data
 

@@ -38,8 +38,8 @@ Required field for calling API
 | 2                              | document_no                    | varchar(255)       | Y        | Document Number (* will pick either one between document_id and document_no, document_id will be the first priority)                  |
 | 3                              | bpartner_id                    | varchar(50)        |          | Business Partner ID                                                                                                                   |
 | 4                              | bpartner_no                    | varchar(50)        |          | Business Partner No                                                                                                                   |
-| 5                              | date_from                      | date               |          | Sales Invoice date from (document_date)                                                                                               |
-| 6                              | date_to                        | date               |          | Sales Invoice date to (document_date)                                                                                                 |
+| 5                              | date_from                      | date               |          | Sales Invoice date from (document_date) (Date format YYYY-MM-DD)                                                                                               |
+| 6                              | date_to                        | date               |          | Sales Invoice date to (document_date) (Date format YYYY-MM-DD)                                                                                                 |
 |  7 | document_status | varchar(30) |      | Document Status (CO = Confirmed, D = Draft, V = Voided, CL = Closed) |
 
 Sales Invoice Header Data

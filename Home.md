@@ -21,7 +21,7 @@ Below is some guide line for our API:
 2. [Create Data - Official Receipt](./Create-Official-Receipt)
 3. [Get Data - Invoice](./Get-Data-Documentation---Invoice)
 4. [Create Data - Sales Invoice](./Create-Data-Documentation-Sales-Invoice)
-5. 4. [Create Data - Purchase Invoice](./Create-Data-Documentation-Purchase-Invoice)
+5. [Create Data - Purchase Invoice](./Create-Data-Documentation-Purchase-Invoice)
 6. [Get Data - Business Partner](./Get-Data-Documentation---Business-Partner)
 7. [Create Data - Business Partner](./Create-Data-Documentation---Business-Partner)
 8. [Update Data - Business Partner](./Update-Data-Documentation---Business-Partner)

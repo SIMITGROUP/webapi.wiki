@@ -1,4 +1,4 @@
-## **Create Invoice Data**
+## **Create Sales Invoice Data**
 
 Using CURL in terminal console to insert the Invoice data.(* If there is no data in the data column, user may direct remove the column from the insert data array.)
 ```

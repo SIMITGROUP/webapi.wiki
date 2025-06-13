@@ -8,11 +8,11 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 --request POST \
 --data '
 {
-	"action":"voidPaymentVoucher",
-	"module":"accounting",
-	"token":"yourtoken",
-	"uid":"admin",
-	"data":
+    "action":"voidPaymentVoucher",
+    "module":"accounting",
+    "token":"yourtoken",
+    "uid":"admin",
+    "data":
     {
         "document_id":"",
         "document_no":"API-PV-00019",

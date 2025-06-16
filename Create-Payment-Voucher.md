@@ -205,8 +205,8 @@ Payment Voucher Header Data
 |  2 | document_refno             | varchar(255)       |          | Payment Voucher reference number                       |
 |  3 | document_date              | date               |          | Payment Voucher document date                          |
 |  4 | document_status            | varchar(30)        |          | Payment Voucher document status                        |
-| 55 | isrefund                  | smallint(1)        |          | Payment Voucher is use as refund (Yes[1]/No[0]) |
-|  5 | document_prepareby         | varchar(50)        |          | Preparer of the document                              |
+|  5 | isrefund                  | smallint(1)        |          | Payment Voucher is use as refund (Yes[1]/No[0]) |
+|  6 | document_prepareby         | varchar(50)        |          | Preparer of the document                              |
 |  6 | document_desc              | text               |          | Payment Voucher description                            |
 |  7 | document_note              | text               |          | Payment Voucher document note                          |
 |  8 | document_reason            | varchar(255)       |          | Payment Voucher Void reason                            |

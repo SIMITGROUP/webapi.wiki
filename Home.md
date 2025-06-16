@@ -35,3 +35,4 @@ Below is some guide line for our API:
 16. [Get Debtors Aging Detail](./Get-Debtors-Aging-Detail)
 17. [Get Creditors Aging Detail](./Get-Creditors-Aging-Detail)
 18. [Create Data - Journal Entry](./Create-Journal-Entry)
+19. [Create Data - Payment Voucher](./Create-Payment-Voucher)

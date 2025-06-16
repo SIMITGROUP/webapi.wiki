@@ -207,69 +207,71 @@ Payment Voucher Header Data
 |  4 | document_status            | varchar(30)        |          | Payment Voucher document status                        |
 |  5 | isrefund                  | smallint(1)        |          | Payment Voucher is use as refund (Yes[1]/No[0]) |
 |  6 | document_prepareby         | varchar(50)        |          | Preparer of the document                              |
-|  6 | document_desc              | text               |          | Payment Voucher description                            |
-|  7 | document_note              | text               |          | Payment Voucher document note                          |
-|  8 | document_reason            | varchar(255)       |          | Payment Voucher Void reason                            |
-|  9 | document_glmemo            | varchar(255)       |          | Payment Voucher document GL memo                       |
-| 10 | accounts_code              | varchar(50)        | Y        | Payment Voucher Account Code                           |
-| 11 | bpartner_no                | varchar(50)        |          | Payment Voucher business partner number                |
-| 12 | bpartner_name              | varchar(255)       |          | Payment Voucher business partner name                  |
-| 13 | billcontacts_name          | varchar(255)       |          | Payment Voucher Bill Contact Name                      |
-| 14 | billcontacts_hp            | varchar(255)       |          | Payment Voucher bill contact handphone number          |
-| 15 | billaddress_street1        | varchar(255)       |          | Payment Voucher bill address street 1                  |
-| 16 | billaddress_street2        | varchar(255)       |          | Payment Voucher bill address street 2                  |
-| 17 | billaddress_street3        | varchar(255)       |          | Payment Voucher bill address street 3                  |
-| 18 | billaddress_street4        | varchar(255)       |          | Payment Voucher bill address street 4                  |
-| 19 | billaddress_postcode       | varchar(50)        |          | Payment Voucher bill address postcode                  |
-| 20 | billaddress_city           | varchar(50)        |          | Payment Voucher bill address city                      |
-| 21 | billaddress_area           | varchar(50)        |          | Payment Voucher bill address area                      |
-| 22 | billaddress_country        | varchar(50)        |          | Payment Voucher bill address country                   |
-| 23 | shipaddress_street1        | varchar(255)       |          | Payment Voucher ship address street 1                  |
-| 24 | shipaddress_street2        | varchar(255)       |          | Payment Voucher ship address street 2                  |
-| 25 | shipaddress_street3        | varchar(255)       |          | Payment Voucher ship address street 3                  |
-| 26 | shipaddress_street4        | varchar(255)       |          | Payment Voucher ship address street 4                  |
-| 27 | shipaddress_postcode       | varchar(50)        |          | Payment Voucher ship address postcode                  |
-| 28 | shipaddress_city           | varchar(50)        |          | Payment Voucher ship address city                      |
-| 29 | shipaddress_area           | varchar(50)        |          | Payment Voucher ship address area                      |
-| 30 | shipaddress_country        | varchar(50)        |          | Payment Voucher ship address country                   |
-| 31 | shippinginfo               | varchar(255)       |          | Payment Voucher shipping info                          |
-| 32 | shipcontacts_name          | varchar(255)       |          | Payment Voucher shipping contact name                  |
-| 33 | shipcontacts_hp            | varchar(50)        |          | Payment Voucher shipping contact handphone             |
-| 34 | totalamt                   | decimal(22,2)      |          | Payment Voucher total amount                           |
-| 35 | totalamt_local             | decimal(22,2)      |          | Payment Voucher total amount in local currency         |
-| 36 | totaltaxamt                | decimal(22,2)      |          | Payment Voucher total tax amount                       |
-| 37 | totaltaxamt_local          | decimal(22,2)      |          | Payment Voucher total tax amount in local currency     |
-| 38 | totalnetamt                | decimal(22,2)      |          | Payment Voucher total net amount (amt + tax)           |
-| 39 | totalnetamt_local          | decimal(22,2)      |          | Payment Voucher total net amount in local currency     |
-| 40 | salesagent_name            | varchar(255)       |          | Payment Voucher sales agent                            |
-| 41 | payment_method_code        | varchar(255)       |          | Payment Voucher payment method code                              |
-| 42 | terms_name                 | varchar(255)       |          | Payment Voucher term name                              |
-| 43 | terms_day                  | int(11)            |          | Payment Voucher term day                               |
-| 44 | currency_code              | varchar(255)       |          | Payment Voucher currency code                          |
-| 45 | currency_rate              | decimal(14,8) NULL |          | Payment Voucher currency rate                          |
-| 46 | document_trackdate         | date [1970-01-01]  |          | Payment Voucher track date                             |
-| 47 | document_tracktype         | varchar(100)       |          | Payment Voucher track type                             |
-| 48 | document_trackremark       | text               |          | Payment Voucher track remark                           |
-| 49 | document_trackupdated      | datetime           |          | Payment Voucher track last update date time            |
-| 50 | document_trackupdatedby    | varchar(50)        |          | Payment Voucher track last update by                   |
-| 51 | track1_code                | varchar(255)       |          | Payment Voucher track 1 code                           |
-| 52 | track2_code                | varchar(255)       |          | Payment Voucher track 2 code                           |
-| 53 | track3_code                | varchar(255)       |          | Payment Voucher track 3 code                           |
-| 54 | track4_code                | varchar(255)       |          | Payment Voucher track 4 code                           |
-| 55 | track5_code                | varchar(255)       |          | Payment Voucher track 5 code                           |
-| 56 | isprinted                  | smallint(1)        |          | Payment Voucher is allow print out in the print format (Yes[1]/No[0]) |
-| 57 | isop                       | smallint(1) [0]    |          |                                                       |
-| 58 | isimport                   | smallint(1)        |          |                                                       |
-| 59 | document_bankrefno         | varchar(255)       |          | Payment Voucher Ref No.                           |
-| 60 | filling_date               | date               |          | Payment Voucher filling Date                           |
-| 61 | filingdatelastchangebyuser | varchar(50)        |          | Payment Voucher filling Date last updated user         |
-| 62 | created                    | datetime           |          | Payment Voucher created date in the system             |
-| 63 | createdby                  | varchar(50)        |          | Payment Voucher creator                                |
-| 64 | updated                    | datetime           |          | Payment Voucher last updated date                      |
-| 65 | updatedby                  | varchar(50)        |          | Payment Voucher last updated user                      |
-| 66 | organization_code          | varchar(10)        |          | Payment Voucher was created under which organization   |
-| 67 | branch_code                | varchar(40)        |          | Payment Voucher was created under which branch         |
-| 68 | process_auto_knockoff      | smallint(1)        |          | Option to procress auto knockoff with FIFO method (1 for turn on / 0 for turn off)     |
+|  7 | document_desc              | text               |          | Payment Voucher description                            |
+|  8 | document_note              | text               |          | Payment Voucher document note                          |
+|  9 | document_reason            | varchar(255)       |          | Payment Voucher Void reason                            |
+| 10 | document_glmemo            | varchar(255)       |          | Payment Voucher document GL memo                       |
+| 11 | accounts_code              | varchar(50)        | Y        | Payment Voucher Account Code                           |
+| 12 | bpartner_no                | varchar(50)        |          | Payment Voucher business partner number                |
+| 13 | bpartner_name              | varchar(255)       |          | Payment Voucher business partner name                  |
+| 14 | payeetype                  | varchar(255)       |          | Payment Voucher payee type ("others"/"bpartner")       |
+| 15 | paidfrom_to                | varchar(255)       |          | Payment Voucher Paid From To                           |
+| 16 | billcontacts_name          | varchar(255)       |          | Payment Voucher Bill Contact Name                      |
+| 17 | billcontacts_hp            | varchar(255)       |          | Payment Voucher bill contact handphone number          |
+| 18 | billaddress_street1        | varchar(255)       |          | Payment Voucher bill address street 1                  |
+| 19 | billaddress_street2        | varchar(255)       |          | Payment Voucher bill address street 2                  |
+| 20 | billaddress_street3        | varchar(255)       |          | Payment Voucher bill address street 3                  |
+| 21 | billaddress_street4        | varchar(255)       |          | Payment Voucher bill address street 4                  |
+| 22 | billaddress_postcode       | varchar(50)        |          | Payment Voucher bill address postcode                  |
+| 23 | billaddress_city           | varchar(50)        |          | Payment Voucher bill address city                      |
+| 24 | billaddress_area           | varchar(50)        |          | Payment Voucher bill address area                      |
+| 25 | billaddress_country        | varchar(50)        |          | Payment Voucher bill address country                   |
+| 26 | shipaddress_street1        | varchar(255)       |          | Payment Voucher ship address street 1                  |
+| 27 | shipaddress_street2        | varchar(255)       |          | Payment Voucher ship address street 2                  |
+| 28 | shipaddress_street3        | varchar(255)       |          | Payment Voucher ship address street 3                  |
+| 29 | shipaddress_street4        | varchar(255)       |          | Payment Voucher ship address street 4                  |
+| 30 | shipaddress_postcode       | varchar(50)        |          | Payment Voucher ship address postcode                  |
+| 31 | shipaddress_city           | varchar(50)        |          | Payment Voucher ship address city                      |
+| 32 | shipaddress_area           | varchar(50)        |          | Payment Voucher ship address area                      |
+| 33 | shipaddress_country        | varchar(50)        |          | Payment Voucher ship address country                   |
+| 34 | shippinginfo               | varchar(255)       |          | Payment Voucher shipping info                          |
+| 35 | shipcontacts_name          | varchar(255)       |          | Payment Voucher shipping contact name                  |
+| 36 | shipcontacts_hp            | varchar(50)        |          | Payment Voucher shipping contact handphone             |
+| 37 | totalamt                   | decimal(22,2)      |          | Payment Voucher total amount                           |
+| 38 | totalamt_local             | decimal(22,2)      |          | Payment Voucher total amount in local currency         |
+| 39 | totaltaxamt                | decimal(22,2)      |          | Payment Voucher total tax amount                       |
+| 40 | totaltaxamt_local          | decimal(22,2)      |          | Payment Voucher total tax amount in local currency     |
+| 41 | totalnetamt                | decimal(22,2)      |          | Payment Voucher total net amount (amt + tax)           |
+| 42 | totalnetamt_local          | decimal(22,2)      |          | Payment Voucher total net amount in local currency     |
+| 43 | salesagent_name            | varchar(255)       |          | Payment Voucher sales agent                            |
+| 44 | payment_method_code        | varchar(255)       |          | Payment Voucher payment method code                              |
+| 45 | terms_name                 | varchar(255)       |          | Payment Voucher term name                              |
+| 46 | terms_day                  | int(11)            |          | Payment Voucher term day                               |
+| 47 | currency_code              | varchar(255)       |          | Payment Voucher currency code                          |
+| 48 | currency_rate              | decimal(14,8) NULL |          | Payment Voucher currency rate                          |
+| 49 | document_trackdate         | date [1970-01-01]  |          | Payment Voucher track date                             |
+| 50 | document_tracktype         | varchar(100)       |          | Payment Voucher track type                             |
+| 51 | document_trackremark       | text               |          | Payment Voucher track remark                           |
+| 52 | document_trackupdated      | datetime           |          | Payment Voucher track last update date time            |
+| 53 | document_trackupdatedby    | varchar(50)        |          | Payment Voucher track last update by                   |
+| 54 | track1_code                | varchar(255)       |          | Payment Voucher track 1 code                           |
+| 55 | track2_code                | varchar(255)       |          | Payment Voucher track 2 code                           |
+| 56 | track3_code                | varchar(255)       |          | Payment Voucher track 3 code                           |
+| 57 | track4_code                | varchar(255)       |          | Payment Voucher track 4 code                           |
+| 58 | track5_code                | varchar(255)       |          | Payment Voucher track 5 code                           |
+| 59 | isprinted                  | smallint(1)        |          | Payment Voucher is allow print out in the print format (Yes[1]/No[0]) |
+| 60 | isop                       | smallint(1) [0]    |          |                                                       |
+| 61 | isimport                   | smallint(1)        |          |                                                       |
+| 62 | document_bankrefno         | varchar(255)       |          | Payment Voucher Ref No.                           |
+| 63 | filling_date               | date               |          | Payment Voucher filling Date                           |
+| 64 | filingdatelastchangebyuser | varchar(50)        |          | Payment Voucher filling Date last updated user         |
+| 65 | created                    | datetime           |          | Payment Voucher created date in the system             |
+| 66 | createdby                  | varchar(50)        |          | Payment Voucher creator                                |
+| 67 | updated                    | datetime           |          | Payment Voucher last updated date                      |
+| 68 | updatedby                  | varchar(50)        |          | Payment Voucher last updated user                      |
+| 69 | organization_code          | varchar(10)        |          | Payment Voucher was created under which organization   |
+| 70 | branch_code                | varchar(40)        |          | Payment Voucher was created under which branch         |
+| 71 | process_auto_knockoff      | smallint(1)        |          | Option to procress auto knockoff with FIFO method (1 for turn on / 0 for turn off)     |
 
 Payment Voucher Line Data                
 | No | Field Name               | Data Type (Size)   | Required | Description                                                                  |

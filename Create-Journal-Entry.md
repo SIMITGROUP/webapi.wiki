@@ -12,8 +12,8 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
 	"module":"accounting",
 	"token":"{yourtoken}",
 	"uid":"{youruid}",
-	"org":"{yourorg}",
-	"branch":"{yourbranch}",
+	"organization_code":"{yourorg}",
+	"branch_code":"{yourbranch}",
     "data":
     {
         "headerarr":

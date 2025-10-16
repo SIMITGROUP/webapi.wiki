@@ -9,8 +9,8 @@ curl --header "Content-Type: application/x-www-form-urlencoded" \
     "module": "sales",
     "token": "simit_5d6ce44404688-30487",
     "uid": "admin",
-    "org": "SIMIT",
-    "branch": "HQ",
+    "organization_code": "SIMIT",
+    "branch_code": "HQ",
     "data": {
         "headerarr": {
             "document_no": "API-ARDN-00001",

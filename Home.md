@@ -37,3 +37,5 @@ Below is some guide line for our API:
 18. [Create Data - Journal Entry](./Create-Journal-Entry)
 19. [Create Data - Payment Voucher](./Create-Payment-Voucher)
 20. [Get Data - Payment Voucher](./Get-Data-Documentation---Payment-Voucher)
+20. [Create Data - Sales Order](./Create-Sales-Order)
+21. [Get Data - Sales Order](./Get-Data-Documentation---Sales-Order)

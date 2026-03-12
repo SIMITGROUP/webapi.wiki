@@ -217,8 +217,8 @@ Sales Order Line Data
 |  8 | uom_code                 | varchar(255)       |          | Sales Order's line item UOM                                               |
 |  9 | baseuom_code             | varchar(255)       |          | Sales Order's line item base UOM                                          |
 | 10 | accounts_code            | varchar(50)        | Y        | Sales Order's line item account code                                      |
-| 11 | tax_code                 | varchar(50)        | Y        | Sales Order's line tax code                                      |
-| 12 | tax_rate                 | varchar(50)        | Y        | Sales Order's line tax rate                                      |
+| 11 | tax_code                 | varchar(50)        |          | Sales Order's line tax code                                      |
+| 12 | tax_rate                 | varchar(50)        |          | Sales Order's line tax rate                                      |
 | 13 | unitprice                | decimal(24,4)      |          | Sales Order's line item unit price                                        |
 | 14 | unitprice_local          | decimal(24,4)      |          | Sales Order's line item unit price in local currency                      |
 | 15 | discount                 | varchar(255)       |          | Sales Order's line item discount percentage                               |
